@@ -1001,7 +1001,7 @@
     </Entry>
     <Entry>
       <ID>312</ID>
-      <DefaultText>Führt dazu, dass die Waffen des Mediums ein Feld parasitärer Energie erzeugen, die auf das Ziel ausschlagen und dabei den zugefügten Schaden erhöhen und Fokus für das Medium generieren.</DefaultText>
+      <DefaultText>Führt dazu, dass die Waffen des Mediums ein Feld parasitärer Energie erzeugen, das auf das Ziel ausschlägt und dabei den zugefügten Schaden erhöht und Fokus für das Medium generiert.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
