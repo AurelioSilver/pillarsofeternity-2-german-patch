@@ -711,7 +711,7 @@
     </Entry>
     <Entry>
       <ID>240</ID>
-      <DefaultText>Befiehlt einem einzelnen Feind, stehenzubleiben, wodurch es Bewegungsunfähig wird.</DefaultText>
+      <DefaultText>Befiehlt einem einzelnen Feind, stehenzubleiben, wodurch er Bewegungsunfähig wird.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
