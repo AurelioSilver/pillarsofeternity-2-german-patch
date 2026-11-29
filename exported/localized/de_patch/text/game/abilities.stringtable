@@ -11792,7 +11792,7 @@ Alle Wundfähigkeiten kosten +1 Wunde.</DefaultText>
     </Entry>
     <Entry>
       <ID>3435</ID>
-      <DefaultText>Lässt ein Echo von Aamiinas Warnung an den Blauwasserstamm erschallen. Gewährt den Verbündeten in der Nähe die Inspiration Resolut und verursacht bei nahen Feinde die Wirkung Geschockt.</DefaultText>
+      <DefaultText>Lässt ein Echo von Aamiinas Warnung an den Blauwasserstamm erschallen. Gewährt den Verbündeten in der Nähe die Inspiration Resolut und verursacht bei nahen Feinden die Wirkung Erschüttert.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
