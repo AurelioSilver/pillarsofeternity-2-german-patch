@@ -16808,7 +16808,7 @@ Keiner.</DefaultText>
     </Entry>
     <Entry>
       <ID>4780</ID>
-      <DefaultText>(Reinigender Flammenschild) – Feinde, die von den Vergeltungsangriff geschädigt werden, erleiden eine Verringerung der Dauer ihrer vorteilhaften Effekte.</DefaultText>
+      <DefaultText>(Reinigender Flammenschild) – Feinde, die von dem Vergeltungsangriff geschädigt werden, erleiden eine Verringerung der Dauer ihrer vorteilhaften Effekte.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
