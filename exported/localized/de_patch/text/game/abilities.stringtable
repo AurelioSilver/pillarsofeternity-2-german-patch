@@ -801,7 +801,7 @@
     </Entry>
     <Entry>
       <ID>260</ID>
-      <DefaultText>Ein Stromblitz springt von den Händen des Zauberwirkers auf den nächsten Feind und anschließend auf die umstehenden Feinde über, wobei diese abnehmenden Schockschaden erleiden.</DefaultText>
+      <DefaultText>Ein Stromblitz springt von den Händen des Zauberwirkers auf den nächsten Feind und springt danach auf den jeweils nächstgelegenen weiteren Feind über, wobei diese abnehmenden Schockschaden erleiden.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -866,7 +866,7 @@
     </Entry>
     <Entry>
       <ID>277</ID>
-      <DefaultText>Führt dazu, dass der Zauberwirker versetzt erscheint. Seine Abwehr und seine Reflexe werden für die Dauer erhöht. Außerdem werden viele Angriffe gegen Abwehr oder Reflexe, die Treffer landen würden, zu &lt;link="glossary://GlossaryEntry_Graze"&gt;leichten Treffern&lt;/link&gt; umgewandelt.</DefaultText>
+      <DefaultText>Führt dazu, dass der Zauberwirker versetzt erscheint. Seine Abwehr und seine Reflexe werden für die Dauer erhöht. Außerdem werden viele Angriffe, die auf Abwehr oder Reflexe zielen, bei einem Treffer, zu &lt;link="glossary://GlossaryEntry_Graze"&gt;leichten Treffern&lt;/link&gt; herabgestuft.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -956,7 +956,7 @@
     </Entry>
     <Entry>
       <ID>298</ID>
-      <DefaultText>Der Kämpfer übernimmt eine konservativere Kampfstrategie, die sich darauf konzentriert, Feinde abzuwehren, die sich zu nah heranwagen. Der Kämpfer erhöht die Anzahl seiner Angriffsbindungsziele und erleidet weniger Schaden für jedes Ziel in Angriffsbindung.</DefaultText>
+      <DefaultText>Der Kämpfer übernimmt eine konservativere Kampfstrategie, die sich darauf konzentriert, Feinde in Angriffsbindung zu halten, die sich zu nahe heranwagen. Der Kämpfer erhöht die Anzahl seiner Angriffsbindungsziele und erleidet weniger Schaden für jedes Ziel in Angriffsbindung.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -3131,7 +3131,7 @@
     </Entry>
     <Entry>
       <ID>975</ID>
-      <DefaultText>Führt dazu, dass eine Gruppe von Feinden umgehend einschläft und kurzzeitig Niedergestreckt werden solange bis der Effekt endet oder sie Schaden erleiden. Verschlummern wirkt nicht auf Gefäße.</DefaultText>
+      <DefaultText>Lässt eine Gruppe von Feinden kurzzeitig einschlafen und Niedergestreckt bleiben, bis der Effekt endet oder sie Schaden erleiden. Verschlummern wirkt nicht auf Gefäße.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -16216,7 +16216,7 @@ Trotz dieser Vorteile hat diese Beziehung auch Risiken. Waldläufer sind buchst�
     </Entry>
     <Entry>
       <ID>4564</ID>
-      <DefaultText>Jeder in deiner Gruppe erhält einen doppelten normalen Fertigkeits-Bonus ihrer Klasse.</DefaultText>
+      <DefaultText>Jeder in deiner Gruppe erhält einen doppelt so hohen Fertigkeits-Bonus wie üblich für seine Klasse.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -16261,7 +16261,7 @@ Trotz dieser Vorteile hat diese Beziehung auch Risiken. Waldläufer sind buchst�
     </Entry>
     <Entry>
       <ID>4578</ID>
-      <DefaultText>Wenn von jemandem in einen Kampf verwickelt, erhält man jeweils einen Bonus für Schaden und Abwehr.</DefaultText>
+      <DefaultText>Wenn man von jemandem in einen Kampf verwickelt wird, erhält man einen Bonus auf Schaden und Abwehr.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -16553,7 +16553,7 @@ Keiner.</DefaultText>
     </Entry>
     <Entry>
       <ID>4634</ID>
-      <DefaultText>Vereint deine Gedanken und kanalisiert deine Stärke in einen Zustand reiner fokussierter Disziplin, gewährt alle Stufe 1 Inspirationen für eine kurze Zeit. (Stark, Fit, Schnell, Einsichtig, Klug und Standhaft)</DefaultText>
+      <DefaultText>Vereint deine Gedanken und kanalisiert deine Stärke in einen Zustand reiner, fokussierter Disziplin. Dadurch erhältst du für kurze Zeit alle Inspirationen der Stufe 1. (Stark, Fit, Schnell, Einsichtig, Klug und Standhaft)</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
