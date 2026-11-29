@@ -821,7 +821,7 @@
     </Entry>
     <Entry>
       <ID>265</ID>
-      <DefaultText>Spinnt ein belastbares, teuflisches Netz im gesamten Wirkungsbereich, das jeden Bewegungsunfähig macht, der auf dessen Fäden tritt.</DefaultText>
+      <DefaultText>Spinnt ein widerstandsfähiges, klebriges Netz im Wirkungsbereich, das alle Bewegungsunfähig macht, die dem Effekt nicht widerstehen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -866,7 +866,7 @@
     </Entry>
     <Entry>
       <ID>277</ID>
-      <DefaultText>Führt dazu, dass der Zauberwirker versetzt erscheint. Seine Abwehr und seine Reflexe werden für die Dauer erhöht. Außerdem werden viele Abwehr- und Reflexe-Angriffe, die Treffer landen, zu &lt;link="glossary://GlossaryEntry_Graze"&gt;leichten Treffern&lt;/link&gt; umgewandelt.</DefaultText>
+      <DefaultText>Führt dazu, dass der Zauberwirker versetzt erscheint. Seine Abwehr und seine Reflexe werden für die Dauer erhöht. Außerdem werden viele Angriffe gegen Abwehr oder Reflexe, die Treffer landen würden, zu &lt;link="glossary://GlossaryEntry_Graze"&gt;leichten Treffern&lt;/link&gt; umgewandelt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -896,7 +896,7 @@
     </Entry>
     <Entry>
       <ID>286</ID>
-      <DefaultText>Verwandelt die äußere Hülle eines verbündeten Ziels vorübergehend in Energie und sondert einen Stromumschlag um sie herum ab. Gegner, die um das Ziel herumstehen, erleiden Schockschaden.</DefaultText>
+      <DefaultText>Verwandelt kurzzeitig die äußere Hülle der Seele eines verbündeten Ziels in Energie und löst eine elektrische Entladung um das Ziel herum aus. Gegner, die um das Ziel herumstehen, erleiden Schockschaden.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
