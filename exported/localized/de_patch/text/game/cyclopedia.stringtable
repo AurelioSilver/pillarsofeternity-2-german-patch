@@ -1209,11 +1209,7 @@ Das bedeutet, dass alle Statistiken der Waffen weiter gelten, insbesondere der S
     </Entry>
     <Entry>
       <ID>289</ID>
-      <DefaultText>Pillars of Eternity konnte nur durch die Großzügigkeit von tausenden von Unterstützern entwickelt werden. Viele dieser Unterstützer haben Inhalte zum Spiel beigetragen.
-
-NPCs mit goldenen Namensplaketten wurden von unseren Unterstützern entworfen. Interagiere mit ihnen, um mehr über ihre einzigartige Hintergrundgeschichte zu erfahren.
-
-Das Grabstein-Symbol weist auf ein Denkmal hin. Dabei handelt es sich um personalisierte Nachrichten, die unsere Unterstützer geschrieben haben. Viele von ihnen durchbrechen die „vierte Wand“. Spieler, die vollständig in die Spielwelt eintauchen wollen, sollten diese Nachrichten also nicht anklicken.</DefaultText>
+      <DefaultText>Pillars of Eternity konnte nur durch die Großzügigkeit von tausenden von Unterstützern entwickelt werden. Viele dieser Unterstützer haben Inhalte zum Spiel beigetragen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
