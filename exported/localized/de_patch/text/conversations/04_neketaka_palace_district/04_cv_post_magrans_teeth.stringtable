@@ -199,7 +199,7 @@ Er verneigt sich höflich, doch als er sich wieder aufrichtet, hält er in jeder
     </Entry>
     <Entry>
       <ID>100</ID>
-      <DefaultText>„Ihr angemalten Vagabunden seid eine Plage für meine Stämme. Nenn mir einen Grund, warum ich dich nicht am Zaun meines Gartens aufknüpfen sollte!“
+      <DefaultText>„Ihr angemalten Vagabunden seid eine Plage für meine Stämme. Warum sollte ich euch nicht an den Mauern meines Gartens aufhängen lassen?“
 
 Onekaza schließt ihre Hände so fest um die Armstützen des Throns, als wolle sie aufspringen und angreifen.</DefaultText>
       <FemaleText />
@@ -365,7 +365,7 @@ Pim deutet auf seine Augenklappe.</DefaultText>
     </Entry>
     <Entry>
       <ID>153</ID>
-      <DefaultText>„Anfangs vielleicht nicht, aber irgendwann wird es Eothas doch auch aufgehen, dass es dann immer weniger Leben auf Erden gibt.“</DefaultText>
+      <DefaultText>„Anfangs vielleicht nicht, aber irgendwann wird Eora des Lebens beraubt sein.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -422,7 +422,7 @@ Mit den Fingern der hölzernen Hand kratzt sie sich an der Wange.</DefaultText>
     </Entry>
     <Entry>
       <ID>176</ID>
-      <DefaultText>„Viel Glück dabei, ihn ohne mich zu finden. Ich kenne mich nun einmal aus, was sein Verhalten betrifft.“</DefaultText>
+      <DefaultText>„Viel Glück dabei, ihn ohne mich zu finden. Ich kenne zufällig seinen Kurs.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

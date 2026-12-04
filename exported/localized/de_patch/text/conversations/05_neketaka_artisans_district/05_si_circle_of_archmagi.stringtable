@@ -501,14 +501,14 @@ Arkemyr verstummt, als sich eine unwillkommene Idee in seinem Gesicht widerspieg
       <ID>129</ID>
       <DefaultText>„Könnte das sein …“
 
-Tayn lehnt sich nach vorne. Er schlängelt sich, als er seinen Hals ausstreckt, um einen Blick auf das Pergament zu erhaschen.
+Tayn lehnt sich vor und reckt den Hals, um einen Blick auf das Pergament zu erhaschen.
 
 Plötzlich hast du wieder die volle Aufmerksamkeit.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>130</ID>
-      <DefaultText>„Bist du ein Mitglied des Zirkels? Ich hoffe nicht, dass du denkst, dass wir unsere Geheimnisse mit einem dahergelaufenen Söldner teilten.“
+      <DefaultText>„Bist du ein Mitglied des Zirkels? Ich hoffe, du glaubst nicht, dass wir einem dahergelaufenen Söldner unsere Geheimnisse anvertrauen würden.“
 
 Arkemyrs Blick verhärtet sich. Ein Lächeln, als wollte er sich selbst gratulieren, zieht sich über sein Gesicht.</DefaultText>
       <FemaleText />
@@ -520,7 +520,7 @@ Arkemyrs Blick verhärtet sich. Ein Lächeln, als wollte er sich selbst gratulie
     </Entry>
     <Entry>
       <ID>132</ID>
-      <DefaultText>„Arkemyr, ich schwöre, dass sie mich auf Schritt und Tritt lockt! Du hast dieses Konklave einberufen. Ich hoffe, dass du bereit bist, verdammt noch mal etwas Höflichkeit einzufordern!“</DefaultText>
+      <DefaultText>„Arkemyr, ich schwöre, sie stichelt bei jeder Gelegenheit gegen mich! Du hast dieses Konklave einberufen. Ich hoffe, dass du bereit bist, verdammt noch mal etwas Höflichkeit einzufordern!“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -539,7 +539,7 @@ Minoletta legt ihr Kinn auf ihre Faust und fixiert Arkemyr mit einem strengen Bl
       <ID>135</ID>
       <DefaultText>„Dies war nicht unmittelbar erheblich. Nebenbei bemerkt, Concelhaut wurde wieder mal getötet, verehrte Herrin der Geschosse.“
 
-Arkemyr verbeugt sich steif vor seiner Minoletta.</DefaultText>
+Arkemyr verbeugt sich steif vor Minoletta.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

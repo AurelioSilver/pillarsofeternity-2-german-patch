@@ -56,7 +56,7 @@
     </Entry>
     <Entry>
       <ID>14</ID>
-      <DefaultText>„Ich war nur ein Gesicht in der Menge, aber ich weiß genau, wer lebendig aus Haus Hadret gelaufen ist.“
+      <DefaultText>„Ich war nur ein Gesicht in der Menge, aber ich erinnere mich an den, der lebendig aus Haus Hadret gelaufen ist.“
 
 Er klopft dir nochmal auf die Schulter – diesmal härter – und jetzt erkennst du die Trunkenheit hinter seiner Begeisterung.</DefaultText>
       <FemaleText />
@@ -164,7 +164,7 @@ Er winkt den Anderen zum Angriff.</DefaultText>
     </Entry>
     <Entry>
       <ID>47</ID>
-      <DefaultText>„Wenn dieser Vailianer keine Melodie halten kann, schneide ich ihm die Daumen ab.“</DefaultText>
+      <DefaultText>„Wenn dieser Vailianer keinen Ton treffen kann, schneide ich ihm die Daumen ab.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -252,12 +252,12 @@ Mit uneingeschränkter Freude wendet er sich zu seinen Gefährten.</DefaultText>
     </Entry>
     <Entry>
       <ID>70</ID>
-      <DefaultText>Die Seeleute schrecken zurück und ducken sich, als der Vorschlag und eine Brise sie davon überzeugen, dass sie von wütenden Geistern überfallen werden.</DefaultText>
+      <DefaultText>Die Seeleute schrecken zurück und ducken sich, als die Macht der Suggestion und eine vorbeiziehende Brise sie glauben lassen, wütende Geister griffen sie an.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>71</ID>
-      <DefaultText>„Zurück zum Schiff! Wir hätten nie hier herkommen sollen.“
+      <DefaultText>„Zurück zum Schiff! Wir hätten nie hierherkommen sollen.“
 
 Die Seeleute flüchten und stolpern bei der Eile über ihre Füße.</DefaultText>
       <FemaleText />
@@ -284,12 +284,12 @@ Die Seeleute flüchten und stolpern bei der Eile über ihre Füße.</DefaultText
     </Entry>
     <Entry>
       <ID>76</ID>
-      <DefaultText>Er schreckt zurück, als ihm ein kalter Schauer seinen Rücken hinaufläuft. Er blickt mit offenbarem Schrecken zu dir zurück.</DefaultText>
+      <DefaultText>Er schreckt zurück, als ihm ein kalter Schauer den Rücken hinaufläuft. Mit vor Entsetzen erstarrtem Gesicht blickt er zu dir zurück.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>77</ID>
-      <DefaultText>„Wir bewegen uns für niemanden. Freundchen.“
+      <DefaultText>„Wir weichen niemandem. Freundchen.“
 
 Sein Gesicht wird düster und er lässt die Hände an seinen Seiten hängen.</DefaultText>
       <FemaleText />

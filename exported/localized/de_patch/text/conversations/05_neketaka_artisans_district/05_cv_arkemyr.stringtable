@@ -6,7 +6,7 @@
   <Entries>
     <Entry>
       <ID>1</ID>
-      <DefaultText>„Ich vertraue darauf, dass du kein Problem hattest, herzufinden?“
+      <DefaultText>„Ich hoffe, du hattest keine Schwierigkeiten, den Ort zu finden?“
 
 Seufzend sieht Arkemyr von einer Pergamentrolle auf. Er nimmt eine Feder in die Hand und streicht einen Kalendereintrag mit mehreren Strichen durch, wobei er die Feder so hart aufdrückt, dass Kratzen die Stille zerschneidet.</DefaultText>
       <FemaleText />
@@ -28,12 +28,12 @@ Seufzend sieht Arkemyr von einer Pergamentrolle auf. Er nimmt eine Feder in die 
     </Entry>
     <Entry>
       <ID>19</ID>
-      <DefaultText>„Deine Kleider … Wie ähnlich sie doch denen sind, die ich in meinen Räumen aufbewahre.“ Er kneift seine Augen auf Stecknadelgröße zusammen.</DefaultText>
+      <DefaultText>„Deine Kleider … Wie ähnlich sie doch denen sind, die ich in meinen Räumen aufbewahre.“ Er kneift die Augen zu winzigen Schlitzen zusammen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>20</ID>
-      <DefaultText>„Die Kleider deiner Begleitung … So ähnlich den meinen. Wie faszinierend.“ Er kneift seine Augen auf Stecknadelgröße zusammen.</DefaultText>
+      <DefaultText>„Die Kleider deiner Begleitung … So ähnlich den meinen. Wie faszinierend.“ Er kneift die Augen zu winzigen Schlitzen zusammen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -163,7 +163,7 @@ Er hält inne und beobachtet deine Reaktion mit Interesse.</DefaultText>
     </Entry>
     <Entry>
       <ID>109</ID>
-      <DefaultText>„Warum in der Tat. Der Zirkel hat Interessen in der Region und jemand muss das alles überwachen.“</DefaultText>
+      <DefaultText>„Warum wohl? Der Zirkel hat Interessen in der Region und irgendjemand muss alles zugleich überwachen.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -472,7 +472,7 @@ Arkemyr zerquetscht mit seinem Daumen eine Spinne, die über seinen Schreibtisch
     </Entry>
     <Entry>
       <ID>259</ID>
-      <DefaultText>„Die Zauberin Bekarna hat nordöstlich von Neketaka ein Observatorium errichtet. Als ‚Absolution‘ will der Zirkel von dir, dass du ihre Forschung findest.“</DefaultText>
+      <DefaultText>„Die Zauberin Bekarna hat nordöstlich von Neketaka ein Observatorium errichtet. Als ‚Sühne‘ für deine Taten verlangt der Zirkel von dir, Bekarnas Forschung ausfindig zu machen.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

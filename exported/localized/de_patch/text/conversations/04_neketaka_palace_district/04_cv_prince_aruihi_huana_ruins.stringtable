@@ -622,7 +622,7 @@ Der Prinz stößt ein schweres Seufzen aus, nickt und entlässt dich.</DefaultTe
     </Entry>
     <Entry>
       <ID>298</ID>
-      <DefaultText>„Ich denke, das ist es eine heilige Insel irgendwo im Todesfeuer.“</DefaultText>
+      <DefaultText>„Ich glaube, es ist eine heilige Insel irgendwo im Todesfeuer.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -968,7 +968,7 @@ Seufzend neigt Aruihi den Kopf.</DefaultText>
     </Entry>
     <Entry>
       <ID>371</ID>
-      <DefaultText>„Rückschläge sind für den Thron der Kahanga nichts Neues. Ngati scheint sich sehr daran zu erfreuen, die Geduld meiner Schwester durch Prüfungen auf die Probe zu stellen.“
+      <DefaultText>„Rückschläge sind für den Thron der Kahanga nichts Neues. Ngati scheint es zu genießen, die Geduld meiner Schwester auf die Probe zu stellen.“
 
 Ganz gegen seinen Willen muss Aruihi lächeln.</DefaultText>
       <FemaleText />
