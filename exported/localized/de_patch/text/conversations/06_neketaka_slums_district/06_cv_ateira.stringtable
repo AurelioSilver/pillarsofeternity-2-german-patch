@@ -15,7 +15,7 @@ Sie werden von einer Orlanerin mit einem blutroten Pelz und langen geschärften 
       <ID>4</ID>
       <DefaultText>„Ich rieche das Parfüm dieses Mataruschnösels an dir. Du hast etwas, das ich will. Gib mir das Horn der Wellen.“
 
-Die Schläger nähern sich langsam; Hand auf der Waffe.</DefaultText>
+Die Schläger nähern sich langsam, die Hände an den Waffen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -80,7 +80,7 @@ Die Schläger nähern sich langsam; Hand auf der Waffe.</DefaultText>
     </Entry>
     <Entry>
       <ID>23</ID>
-      <DefaultText>„Genug! Sonst reiße ich dir ebenso die Gedärme heraus wie diesem Narren.“
+      <DefaultText>„Genug! Sonst reiße ich euch zusammen mit diesem Narren die Gedärme heraus.“
 
 Ateira fährt herum und schaut ihre Leute böse an.</DefaultText>
       <FemaleText />
@@ -126,7 +126,7 @@ Sie eilt hinfort, und die anderen Schläger folgen ihr zögerlich.</DefaultText>
     </Entry>
     <Entry>
       <ID>47</ID>
-      <DefaultText>„Was würde er dann damit wollen?“ Eine Hand legt sie in ihre Hüfte. In der anderen Hand hält sie ihre Klinge und dich in Schach.</DefaultText>
+      <DefaultText>„Was würde er dann damit wollen?“ Sie stemmt eine Hand in die Hüfte; mit der anderen hält sie ihre Klinge auf dich gerichtet.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

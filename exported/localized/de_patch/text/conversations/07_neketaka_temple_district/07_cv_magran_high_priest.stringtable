@@ -13,7 +13,7 @@ Er betrachtet dich mit gleichmäßigem, ruhigem Blick und nickt zur Begrüßung.
     </Entry>
     <Entry>
       <ID>2</ID>
-      <DefaultText>„Jedes Hindernis ist eine Herausforderung, die wir überstehen müssen. Dies sind die Wetzsteine, die uns zu scharfen Klingen schärfen.“</DefaultText>
+      <DefaultText>„Jedes Hindernis ist eine Herausforderung, die wir annehmen müssen. Es sind Wetzsteine, an denen wir zu scharfen Klingen geschliffen werden.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -42,7 +42,7 @@ Mit diesem gezischten Ausruf ist es um das gelassene Gebaren des Priesters gesch
     </Entry>
     <Entry>
       <ID>28</ID>
-      <DefaultText>„Klingt, als ob du sehr gehorsam wärst für einen Priester von Magran.“</DefaultText>
+      <DefaultText>„Klingt, als wärst du für einen Priester Magrans sehr gehorsam.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

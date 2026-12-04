@@ -6,7 +6,7 @@
   <Entries>
     <Entry>
       <ID>1</ID>
-      <DefaultText>Eine Frau reißt eine Reihe Tuniken und Sarongs von einem Dachsparren. Sie fletscht ihre spitzen Zähne frustriert und faucht.
+      <DefaultText>Eine Frau schlägt auf eine Reihe Tuniken und Sarongs ein, die an den Dachsparren hängen. Sie fletscht ihre spitzen Zähne frustriert und faucht.
 
 Die Kleider sind makellos, doch trotzdem klopft sie immer wieder mit einer Handvoll Schilfrohr dagegen. Sie grunzt mit jedem Schlag.
 
@@ -198,7 +198,7 @@ Die Kinder zucken zusammen. Sie sehen abwechselnd dich und die Frau an.</Default
     </Entry>
     <Entry>
       <ID>41</ID>
-      <DefaultText>„Jeder weiß doch, dass die Rauataianer im Geld schwimmen. Sie hören auf nichts und niemanden, nur auf ihre Kommandanten.“
+      <DefaultText>„Jeder weiß doch, dass die Rauataianer hart wie Messing sind. Sie hören nur auf ihre Kommandanten.“
 
 „Aber vielleicht läuft es für dich ja trotzdem anders.“</DefaultText>
       <FemaleText />

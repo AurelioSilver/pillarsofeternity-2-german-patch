@@ -52,12 +52,12 @@ Adaryc schenkt dir ein schiefes Lächeln. Das bringt den Soldaten neben ihm dazu
       <ID>9</ID>
       <DefaultText>„Ich habe mich freiwillig gemeldet, zusammen mit ein paar meiner Männer, als die Priester von Eothas’ Rückkehr gesprochen haben.“
 
-„Ich glaube, das Morgenkonzil war froh, dass ich ihnen aus dem Weg war.“</DefaultText>
+„Ich glaube, das Morgenkonzil war froh, mich los zu sein.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>10</ID>
-      <DefaultText>„Das ist doch ein wenig sehr vereinfacht ausgedrückt. Allerdings vermute ich, dass einige von uns eben sehr einfache Gründe dafür haben, zum Todesfeuer zu kommen.“
+      <DefaultText>„Das ist doch ein wenig sehr vereinfacht ausgedrückt. Allerdings vermute ich, dass nur wenige von uns einfache Gründe haben, ins Todesfeuer zu kommen.“
 
 Er schaut dich erwartungsvoll an.</DefaultText>
       <FemaleText />
@@ -96,7 +96,7 @@ Er schaut dich erwartungsvoll an.</DefaultText>
     </Entry>
     <Entry>
       <ID>17</ID>
-      <DefaultText>„Die Götter haben etwas ganz Bestimmtes mit dir vor. Das stand schon immer fest.“
+      <DefaultText>„Die Götter haben etwas ganz Bestimmtes mit dir vor. Das war schon immer klar.“
 
 Adaryc scheint es völlig ernst zu meinen. Aus seiner Stimme ist sogar eine Spur von Neid herauszuhören.</DefaultText>
       <FemaleText />

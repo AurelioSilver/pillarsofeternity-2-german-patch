@@ -31,7 +31,7 @@
     </Entry>
     <Entry>
       <ID>6</ID>
-      <DefaultText>„Sprich! Und dann krepiere. Selbst weit Geringere als du müssen Berath hier fürchten.“
+      <DefaultText>„Sprich! Und dann krepiere. Es sei denn, Berath hat dir einen Grund gegeben, hierherzukommen.“
 
 Der Todeswächter zieht den spitzen Schädel seines enormen Morgensterns über den Boden, der sich in den Stein zu seinen Füßen eingräbt. Dann hebt er sich die Kette des Morgensterns auf die knochigen Schultern.</DefaultText>
       <FemaleText />
@@ -90,7 +90,7 @@ Dann klappern seine Zähne laut, er hebt sich den Morgenstern von den Schultern 
     </Entry>
     <Entry>
       <ID>20</ID>
-      <DefaultText>„Ich habe aus deiner Geschichte gelernt und suche dich deshalb auf, dich den großen Yseyr, den aedyrischen Auserwählten von Berath, und den Töter von Lucia Rivan.“</DefaultText>
+      <DefaultText>„Ich habe von deiner Geschichte erfahren und dich deshalb aufgesucht: den großen Yseyr, Beraths aedyrischen Auserwählten und Bezwinger von Lucia Rivan.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

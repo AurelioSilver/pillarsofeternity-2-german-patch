@@ -110,7 +110,7 @@ Elette seufzt.</FemaleText>
     </Entry>
     <Entry>
       <ID>19</ID>
-      <DefaultText>„Betrachte dich einfach als gleichwertigen Partner auf der Suche nach Wissen. Die Dinge, die der Adra erreichen kann …“</DefaultText>
+      <DefaultText>„Betrachte dich einfach als gleichwertigen Partner auf der Suche nach Wissen. Was Adra alles vermag …“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -125,7 +125,7 @@ Elette seufzt.</FemaleText>
     </Entry>
     <Entry>
       <ID>22</ID>
-      <DefaultText>„[Player Name]! Du kommst gerade recht. Wir erhalten durchgehende Ergebnisse, und ich glaube, wir sind jetzt bereit, es erneut zu versuchen.“</DefaultText>
+      <DefaultText>„[Player Name]! Du kommst gerade recht. Wir erhalten gleichbleibende Messwerte und ich glaube, wir sind bereit für einen neuen Versuch.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

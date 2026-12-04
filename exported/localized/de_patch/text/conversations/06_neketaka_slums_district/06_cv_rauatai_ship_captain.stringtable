@@ -50,7 +50,7 @@ Ihre Augen suchen deinen Blick.</DefaultText>
     </Entry>
     <Entry>
       <ID>9</ID>
-      <DefaultText>Sie versteift sich. „Derjenige, der mich bedroht hat. Ich werde ihn sobald nicht vergessen.“
+      <DefaultText>Sie versteift sich. „Derjenige, der mich bedroht hat. Das werde ich so schnell nicht vergessen.“
 
 Sie hebt ihre Tasse und nippt erneut daran, sie sieht die Flüssigkeit stirnrunzelnd an.</DefaultText>
       <FemaleText />
@@ -74,7 +74,7 @@ Sie hebt ihre Tasse und nippt erneut daran, sie sieht die Flüssigkeit stirnrunz
       <ID>13</ID>
       <DefaultText>„Fast fertig, hoffe ich. Ich habe eine Lieferung Eisen und Zuchtkorallen verkauft und kehre mit Vorlas, Düsterbeeren und Ondras Sternen nach Rauatai zurück.“
 
-Sie rutscht auf ihrem Stuhl hin und her und zupft an ihrer verdächtig sauberen und hellen Kleidung.</DefaultText>
+Sie rutscht auf ihrem Stuhl hin und her und zupft an ihrer auffallend sauberen und grellen Kleidung.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -114,7 +114,7 @@ Sie rutscht auf ihrem Stuhl hin und her und zupft an ihrer verdächtig sauberen 
     </Entry>
     <Entry>
       <ID>23</ID>
-      <DefaultText>„Das muss das erste Mal sein, dass ich zivilisierte Sprache im Schlund höre.“ Sie nickt angesichts deiner Verwendung der respektvollen Endung.</DefaultText>
+      <DefaultText>„Das muss das erste Mal sein, dass ich im Schlund eine höfliche Anrede höre.“ Sie nickt angesichts deiner Verwendung der respektvollen Endung.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

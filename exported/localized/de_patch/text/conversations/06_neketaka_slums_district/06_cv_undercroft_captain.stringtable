@@ -33,7 +33,7 @@ Mit ihren muskulösen Beinen steht sie breitbeinig und fest auf dem Boden und ih
     </Entry>
     <Entry>
       <ID>7</ID>
-      <DefaultText>„Und obwohl es mir schwerfällt, das zu sagen, aber wenn die Mataru Blut sehen wollen, ist es wohl am besten, wenn ich mich zurückziehe. Ich kann die Roparu nicht direkt unter ihrer Nase durchfüttern.“</DefaultText>
+      <DefaultText>„Und auch wenn es mir schwerfällt, das zu sagen: Wenn die Mataru Blut sehen wollen, ziehe ich mich besser zurück. Ich kann die Roparu nicht direkt vor ihren Augen durchfüttern.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -125,7 +125,7 @@ Sie schüttelt den Kopf und lässt die Münze wieder in deine Hand fallen.</Defa
     </Entry>
     <Entry>
       <ID>25</ID>
-      <DefaultText>„Wir engagieren uns eine neue Kontaktperson und bald fließen die Lieferungen wieder. Keine Sorge.“</DefaultText>
+      <DefaultText>„Wir suchen uns eine neue Kontaktperson und nehmen die Lieferungen bald wieder auf. Keine Sorge.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
