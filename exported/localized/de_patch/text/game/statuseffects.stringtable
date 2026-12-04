@@ -51,7 +51,7 @@
     </Entry>
     <Entry>
       <ID>9</ID>
-      <DefaultText>{0:value:percent} Chance, einen siegreichen Gegenangriff mit Wuchtschaden zu starten, wenn beim Nahkampf verfehlt</DefaultText>
+      <DefaultText>{0:value:percent} Chance, einen Gegenangriff mit Wuchtschaden zu starten, wenn beim Nahkampf verfehlt</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -91,7 +91,7 @@
     </Entry>
     <Entry>
       <ID>17</ID>
-      <DefaultText>Wird gelöscht nach dem Erhalt von {0:extravalue:straight} Treffern</DefaultText>
+      <DefaultText>Erlischt nach {0:extravalue:straight} Treffern</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -206,7 +206,7 @@
     </Entry>
     <Entry>
       <ID>40</ID>
-      <DefaultText>Wirft den Zauber der Holzhaut, sobald derjenige, der die Waffe führt, Schwer verletzt ist.</DefaultText>
+      <DefaultText>Wirkt den Zauber der Holzhaut, sobald derjenige, der die Waffe führt, Schwer verletzt ist.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -216,12 +216,12 @@
     </Entry>
     <Entry>
       <ID>42</ID>
-      <DefaultText>Heimliche Angriffe sorgen dafür, dass das Ziel bis zum Ende des Kampfes wegen dem eingetretenen direkten Schaden blutet.</DefaultText>
+      <DefaultText>Heimliche Angriffe lassen das Ziel bis zum Ende des Kampfes fortlaufend direkten Schaden erleiden.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>43</ID>
-      <DefaultText>Bei &lt;link="glossary://GlossaryEntry_Critical_Hit"&gt;kritischem Treffer&lt;/link&gt;r {0:extravalue:duration} lang {0:value:straight} direkter Schaden alle {0:triggervalue:duration}</DefaultText>
+      <DefaultText>Bei &lt;link="glossary://GlossaryEntry_Critical_Hit"&gt;kritischem Treffer&lt;/link&gt; {0:extravalue:duration} lang {0:value:straight} direkter Schaden alle {0:triggervalue:duration}</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -286,7 +286,7 @@
     </Entry>
     <Entry>
       <ID>57</ID>
-      <DefaultText>{0:value:percent} Schaden bei flankierenden Zielen. Schaden erhöht sich mit der Fertigkeit Heimlichkeit.</DefaultText>
+      <DefaultText>{0:value:percent} Schaden bei flankierten Zielen. Schaden erhöht sich mit der Fertigkeit Heimlichkeit.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -311,12 +311,12 @@
     </Entry>
     <Entry>
       <ID>62</ID>
-      <DefaultText>Verringert bei einem Treffer die Wirkung sowohl der wohltätigen, als auch der feindlichen Wirkungen</DefaultText>
+      <DefaultText>Verringert bei einem Treffer die Dauer sowohl vorteilhafter als auch feindlicher Effekte</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>63</ID>
-      <DefaultText>{0:value:percent} Chance, dass das Ziel bei einem Treffer Abgelenkt wird</DefaultText>
+      <DefaultText>{0:value:percent} Chance, dass das Ziel bei einem Treffer für {0:extravalue:duration} Abgelenkt wird</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -381,7 +381,7 @@
     </Entry>
     <Entry>
       <ID>76</ID>
-      <DefaultText>{0:value:percent} Chance, bei einem gestarteten Angriff einen Stichschaden an sich selbst oder bei einem nahen Verbündeten hervorzurufen</DefaultText>
+      <DefaultText>{0:value:percent} Chance, sich selbst oder einem Verbündeten in der Nähe bei einem Angriff Stichschaden zuzufügen</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -1711,7 +1711,7 @@
     </Entry>
     <Entry>
       <ID>351</ID>
-      <DefaultText>{0:value:} Abwehr gegenüber Nahkampfwaffen</DefaultText>
+      <DefaultText>{0:value} Abwehr gegenüber Nahkampfwaffen</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -2356,7 +2356,7 @@
     </Entry>
     <Entry>
       <ID>503</ID>
-      <DefaultText>{0:value:percent} Chance, bei einem &lt;link="glossary://GlossaryEntry_Critical_Hit"&gt;kritischen Treffer&lt;/link&gt; auf ein männliches Ziel &lt;link="gamedata://dc8da24a-58d7-46c9-afae-90abea279b4f"&gt;Raserei&lt;/link&gt;auf sich selbst zu wirken</DefaultText>
+      <DefaultText>{0:value:percent} Chance, bei einem &lt;link="glossary://GlossaryEntry_Critical_Hit"&gt;kritischen Treffer&lt;/link&gt; auf ein männliches Ziel &lt;link="gamedata://dc8da24a-58d7-46c9-afae-90abea279b4f"&gt;Raserei&lt;/link&gt; auf sich selbst zu wirken</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -2461,7 +2461,7 @@
     </Entry>
     <Entry>
       <ID>535</ID>
-      <DefaultText>{0:value:percentbonus} Dauer feindliche Gewandtheits-Wirkung</DefaultText>
+      <DefaultText>{0:value:percentbonus} Dauer feindlicher Gewandtheits-Wirkung</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -2591,7 +2591,7 @@
     </Entry>
     <Entry>
       <ID>580</ID>
-      <DefaultText>{0:value:percent} des mit dieser Waffe verursachten Schaden stellt Gesundheit des Trägers wieder her</DefaultText>
+      <DefaultText>{0:value:percent} des mit dieser Waffe verursachten Schadens stellt Gesundheit des Trägers wieder her</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -2651,7 +2651,7 @@
     </Entry>
     <Entry>
       <ID>626</ID>
-      <DefaultText>Chance zu Geschockt zu wirken, wenn man mit Nahkampfwaffen angegriffen wird</DefaultText>
+      <DefaultText>Chance Geschockt zu wirken, wenn man mit Nahkampfwaffen angegriffen wird</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -2671,12 +2671,12 @@
     </Entry>
     <Entry>
       <ID>634</ID>
-      <DefaultText>Wenn der Träger über {0:value:straight} oder mehr Macht verfügt, verursachen &lt;link="glossary://GlossaryEntry_Critical_Hit"&gt;kritische Treffer&lt;/link&gt; mit dieser Waffe {0:extravalue:percent} grundlegenden Waffenschaden in einem Gebiet rings um den Träger</DefaultText>
+      <DefaultText>Wenn die Macht des Trägers mindestens {0:value:straight} beträgt, verursachen &lt;link="glossary://GlossaryEntry_Critical_Hit"&gt;kritische Treffer&lt;/link&gt; mit dieser Waffe {0:extravalue:percent} grundlegenden Waffenschaden in einem Gebiet rings um den Träger</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>635</ID>
-      <DefaultText>Wenn der Träger über {0:value:straight} oder mehr Macht verfügt, verursachen &lt;link="glossary://GlossaryEntry_Critical_Hit"&gt;kritische Treffer&lt;/link&gt; mit dieser Waffe {0:extravalue:percent} grundlegenden Waffenschaden in einem Gebiet rings um den Träger (Feinde unter {0:triggervalue:straight} Gesundheit werden sofort getötet)</DefaultText>
+      <DefaultText>Wenn die Macht des Trägers mindestens {0:value:straight} beträgt, verursachen &lt;link="glossary://GlossaryEntry_Critical_Hit"&gt;kritische Treffer&lt;/link&gt; mit dieser Waffe {0:extravalue:percent} grundlegenden Waffenschaden in einem Gebiet rings um den Träger (Feinde unter {0:triggervalue:straight} Gesundheit werden sofort getötet)</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -2761,12 +2761,12 @@
     </Entry>
     <Entry>
       <ID>685</ID>
-      <DefaultText>Anfällig bei Ende</DefaultText>
+      <DefaultText>Am Ende niedergestreckt</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>697</ID>
-      <DefaultText>{0:value:percent} Chance, beim Besitzer &lt;link="gamedata://179fdaea-68b2-4323-bde7-4193bc8d9ba7"&gt;Rückzug&lt;/link&gt; oder &lt;link="gamedata://5432fc17-3a73-42cc-9a64-fa09949ec031"&gt;Rückruf der Agonie&lt;/link&gt; zu wirken, wenn während Dem Tode nahe angegriffen.</DefaultText>
+      <DefaultText>{0:value:percent} Chance, beim Besitzer &lt;link="gamedata://179fdaea-68b2-4323-bde7-4193bc8d9ba7"&gt;Rückzug&lt;/link&gt; oder &lt;link="gamedata://5432fc17-3a73-42cc-9a64-fa09949ec031"&gt;Rückruf der Agonie&lt;/link&gt; zu wirken, wenn er angegriffen wird, während er Dem Tode nahe ist.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -2786,12 +2786,12 @@
     </Entry>
     <Entry>
       <ID>751</ID>
-      <DefaultText>{0:value:percent} Chance, bei einem im Nahkampf erlittenem &lt;link="glossary://GlossaryEntry_Critical_Hit"&gt;kritischen Treffer&lt;/link&gt;, die nächste Initiative des Trägers aufzuheben</DefaultText>
+      <DefaultText>{0:value:percent} Chance, bei einem im Nahkampf erlittenen &lt;link="glossary://GlossaryEntry_Critical_Hit"&gt;kritischen Treffer&lt;/link&gt; die nächste Initiative des Trägers aufzuheben</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>752</ID>
-      <DefaultText>{0:ExtraValue:PercentBonus} Satzakkumulation</DefaultText>
+      <DefaultText>{0:ExtraValue:PercentBonus} Phrasenakkumulation</DefaultText>
       <FemaleText />
     </Entry>
   </Entries>
