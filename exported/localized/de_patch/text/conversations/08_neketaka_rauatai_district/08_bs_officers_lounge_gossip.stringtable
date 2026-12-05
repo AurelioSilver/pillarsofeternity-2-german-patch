@@ -76,7 +76,7 @@
     </Entry>
     <Entry>
       <ID>19</ID>
-      <DefaultText>„Sie sind verräterische Freibeuter, die einander ohne Zögern für ein paar Münzen in den Rücken fallen würden! Sie –“</DefaultText>
+      <DefaultText>„Sie sind verräterische Freibeuter, die sich wegen jeder Kleinigkeit gegenseitig in den Rücken fallen würden! Sie –“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -96,7 +96,7 @@
     </Entry>
     <Entry>
       <ID>23</ID>
-      <DefaultText>„Siehst aus, als ob sich die Umstände für deinen Bruder und seine Familie bald ändern werden.“</DefaultText>
+      <DefaultText>„Es sieht aus, als würden sich die Umstände für die Familie deines Bruders bald ändern.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

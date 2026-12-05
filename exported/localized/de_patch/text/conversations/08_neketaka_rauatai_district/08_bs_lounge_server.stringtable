@@ -16,7 +16,7 @@
     </Entry>
     <Entry>
       <ID>4</ID>
-      <DefaultText>„Wenn es um das Hazatōha-Turnier geht, ich habe nichts damit zu tun, klar? Ich serviere nur die Getränke.“ Er hält seine Hände mit der resignierten Erschöpfung eines Mannes hoch, der sich schon viele Male erklären musste.</DefaultText>
+      <DefaultText>„Wenn es um das Hazatōha-Turnier geht, habe ich damit nichts zu tun, alles klar? Ich serviere nur die Getränke.“ Er hält seine Hände mit der resignierten Erschöpfung eines Mannes hoch, der sich schon viele Male erklären musste.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -41,7 +41,7 @@
     </Entry>
     <Entry>
       <ID>10</ID>
-      <DefaultText>„Manche der Soldaten und Seeleute machen … unkluge Wetten, wenn sie spielen.“ Er rollt seine Augen.</DefaultText>
+      <DefaultText>„Manche der Soldaten und Seeleute machen … unkluge Wetten, wenn sie spielen.“ Er verdreht die Augen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

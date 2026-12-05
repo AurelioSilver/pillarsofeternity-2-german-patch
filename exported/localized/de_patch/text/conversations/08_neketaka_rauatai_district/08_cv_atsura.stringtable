@@ -59,7 +59,7 @@ Er markiert eine Stelle auf deiner Karte und blickt dann wieder dich an.</Defaul
     </Entry>
     <Entry>
       <ID>13</ID>
-      <DefaultText>„Das erklärt die Gerüchte, dass die Vailianer sich beim Ankerplatz der Königin sammeln.“
+      <DefaultText>„Das erklärt die Gerüchte, dass die Vailianer ihre Aktivitäten am Ankerplatz der Königin ausweiten.“
 
 „Ich hatte gehofft, du würdest sie aufhalten.“ Sein Gesichtsausdruck bleibt unverändert, aber du spürst seine Unzufriedenheit wie eine Änderung der Temperatur im Raum.</DefaultText>
       <FemaleText />
@@ -103,7 +103,7 @@ Er beobachtet deinen Gesichtsausdruck, als er dir die Bezahlung überreicht, und
     </Entry>
     <Entry>
       <ID>49</ID>
-      <DefaultText>„Dein wahrer Lohn – die versprochene Überfahrt nach Ukaizo – ist fast bereit.“
+      <DefaultText>„Dein wahrer Lohn – die versprochene Überfahrt nach Ukaizo – steht kurz bevor.“
 
 „Karū benötigt nur noch bei einer letzten Sache deine Hilfe, bevor die Fahrt unternommen werden kann.“ Sein starrer Blick fixiert dich.</DefaultText>
       <FemaleText />

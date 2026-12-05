@@ -65,7 +65,7 @@ Die Händlerin rollt mit den Augen.</DefaultText>
     </Entry>
     <Entry>
       <ID>12</ID>
-      <DefaultText>„Die Königliche Todesfeuer-Gesellschaft ist ein Handelsunternehmen, oder etwa nicht? Und ihr befindet euch auf dem Boden der Kahanga. Du kannst mich nicht abweisen!“
+      <DefaultText>„Die Königliche Todesfeuer-Gesellschaft ist ein Handelsunternehmen, oder etwa nicht? Und du befindest dich auf dem Boden der Kahanga. Du kannst mich nicht abweisen!“
 
 Die Worte der Vailianerin verärgern die Wache nur noch mehr. Ihr Gesicht verfinstert sich und sie knirscht mit den Zähnen.</DefaultText>
       <FemaleText />
@@ -139,7 +139,7 @@ Sie strafft die Schultern und verschränkt in einer steifen Ehrenbezeugung die U
     </Entry>
     <Entry>
       <ID>27</ID>
-      <DefaultText>„Warum einen der größten Handelspartner im Todesfeuer verärgern? Gib diesmal nach und versuche es zu einem günstigeren Zeitpunkt erneut.“</DefaultText>
+      <DefaultText>„Warum eine der größten Handelsmächte im Todesfeuer verärgern? Gib diesmal nach und versuche es zu einem günstigeren Zeitpunkt erneut.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -149,7 +149,7 @@ Sie strafft die Schultern und verschränkt in einer steifen Ehrenbezeugung die U
     </Entry>
     <Entry>
       <ID>29</ID>
-      <DefaultText>[Flüstern] „Nicht jede Wache ist so standhaft wie sie. Versuche es später nochmal … mit ein wenig extra Münzen in der Tasche.“</DefaultText>
+      <DefaultText>[Flüstern] „Nicht jede Wache ist so standhaft wie sie. Versuche es später nochmal … mit ein paar Münzen extra.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

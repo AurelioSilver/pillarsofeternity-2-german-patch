@@ -126,7 +126,7 @@
     </Entry>
     <Entry>
       <ID>25</ID>
-      <DefaultText>„Rauatai allein war kühn, seine Kanonen vorbereitet und das Ziel ausgerichtet.“</DefaultText>
+      <DefaultText>„Rauatai allein war kühn, seine Kanonen geladen und auf das Ziel gerichtet.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -156,12 +156,12 @@
     </Entry>
     <Entry>
       <ID>31</ID>
-      <DefaultText>„Der Wächter warf sie von der Insel, um niemals zurückzukehren.“</DefaultText>
+      <DefaultText>„Der Wächter verbannte sie von der Insel, sodass sie nie zurückkehrten.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>32</ID>
-      <DefaultText>„Die Ruquapa warfen sie von der Insel, um niemals zurückzukehren.“</DefaultText>
+      <DefaultText>„Die Ruquapa verbannten sie von der Insel, sodass sie nie zurückkehrten.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -191,7 +191,7 @@
     </Entry>
     <Entry>
       <ID>39</ID>
-      <DefaultText>„Das ganze Todesfeuer kam zusammen, die kommende Morgendämmerung zu sehen.“</DefaultText>
+      <DefaultText>„Das ganze Todesfeuer vereinte sich, um der Morgendämmerung entgegenzugehen.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
