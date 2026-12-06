@@ -16,7 +16,7 @@
     </Entry>
     <Entry>
       <ID>3</ID>
-      <DefaultText>[Ihr den Reif zeigen.] „Sieh her! Ich habe es von deiner gefallenen Brenthís.“</DefaultText>
+      <DefaultText>[Ihr den Reif zeigen.] „Sieh her! Ich habe ihn bei deiner gefallenen Brenthís gefunden.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -129,7 +129,7 @@ Sie läuft abrupt in die Tiefen des Wachturms davon und bellt ihre Nachricht all
     </Entry>
     <Entry>
       <ID>24</ID>
-      <DefaultText>„Du wirst keine Gnaden in meinen Flammen finden.“</DefaultText>
+      <DefaultText>„Du wirst in meinen Flammen keine Gnade finden.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -176,7 +176,7 @@ Sie nickt entschlossen.</DefaultText>
     </Entry>
     <Entry>
       <ID>35</ID>
-      <DefaultText>Sie hält inne und die roten Zeichen auf ihrer Haut flackert, als sie dich grimmig mustert.</DefaultText>
+      <DefaultText>Sie hält inne und die roten Zeichen auf ihrer Haut flackern, als sie dich grimmig mustert.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

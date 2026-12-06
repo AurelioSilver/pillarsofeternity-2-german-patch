@@ -68,7 +68,7 @@ Ihr Rücken und ihre Rippen glimmen grell; so rot wie das Feuer, das gegen ihre 
     </Entry>
     <Entry>
       <ID>13</ID>
-      <DefaultText>&lt;ispeech&gt;Ach, du hast eins? Du bist in meinen Bau gekommen, um mich zu ersuchen?&lt;/ispeech&gt;
+      <DefaultText>&lt;ispeech&gt;Ach, du hast also ein Anliegen? Du bist in meinen Bau gekommen, um meine Aufmerksamkeit zu erbitten?&lt;/ispeech&gt;
 
 Sie schwenkt ihren Kopf zur Seite und beäugt dich mit tödlicher Absicht.</DefaultText>
       <FemaleText />
@@ -90,7 +90,7 @@ Sie schwenkt ihren Kopf zur Seite und beäugt dich mit tödlicher Absicht.</Defa
     </Entry>
     <Entry>
       <ID>17</ID>
-      <DefaultText>Weshalb riefen dich die Rathun während Eothas Invasion?</DefaultText>
+      <DefaultText>Weshalb riefen dich die Rathun während Eothas’ Invasion?</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -105,7 +105,7 @@ Sie schwenkt ihren Kopf zur Seite und beäugt dich mit tödlicher Absicht.</Defa
     </Entry>
     <Entry>
       <ID>20</ID>
-      <DefaultText>Der Drache spreizt, mit einem grollenden Knurren aus seinem geschuppten Hals, seine Flügel besitzergreifend über den Hort aus.</DefaultText>
+      <DefaultText>Die Drachin breitet ihre Flügel schützend über ihren Hort aus. Ein Knurren grollt aus ihrer geschuppten Kehle.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

@@ -38,7 +38,7 @@ Am Sockel der Statue ruht ein rechteckiger, in Eisen gehüllter Altar zwischen z
     </Entry>
     <Entry>
       <ID>7</ID>
-      <DefaultText>Mit dem Kreischen von Metall auf Metall senkt sich der gesamte Fußboden in einer schwindelerregnden Geschwindigkeit um etwa anderthalb Meter ab. Ketten klirren, als sie angezogen werden, schlagen gegen die im Laufe der Zeit abgenutzten Zahnräder. Das Geräusch erinnert an das Klingen von Glocken. Dann senkt sich der Schrein langsam, aber stetig in den Rachen hinab.</DefaultText>
+      <DefaultText>Mit einem metallischen Kreischen sackt der gesamte Boden mit einem magenverdrehenden Ruck etwa anderthalb Meter ab. Ketten klirren, als sie sich spannen, und schlagen gegen die vom Lauf der Zeit abgenutzten Zahnräder. Das Geräusch erinnert an das Klingen von Glocken. Dann senkt sich der Schrein langsam, aber stetig in den Rachen hinab.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -57,7 +57,7 @@ Lava brodelt unterhalb der eisernen Gitter im Boden. Deine Fußsohlen erhitzen s
       <ID>10</ID>
       <DefaultText>Die Schicht, die den oberen Teil des Altars bedeckt, wurde so glatt gehämmert, dass sie an Silberwasser erinnert. Es gibt nur eine einzige, kreisrunde, tiefe Kerbe in der Mitte der Platte.
 
-Verkohlte Teile Metall, Leder und Knochen haben sich in der kreisrunden Kerbe gesammelt. Es sind die Überreste früherer Opfergaben für die Göttin.</DefaultText>
+Verkohlte Metall-, Leder- und Knochenstücke haben sich in der kreisrunden Kerbe angesammelt. Es sind die Überreste früherer Opfergaben für die Göttin.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -76,7 +76,7 @@ Der Bathor verbrennt im Halsreif eine Opfergabe. Dann tritt er zurück und warte
       <ID>13</ID>
       <DefaultText>Lava brodelt unterhalb der eisernen Gitter im Boden, während der Schrein im heißen Feuer zum Leben erwacht. Deine Fußsohlen erhitzen sich.
 
-Der rathunische Krieger stürmt auf die Plattform, nähert sich der glühend heißen Statue Magrans.</DefaultText>
+Die rathunischen Krieger stürmen auf die Plattform und versammeln sich nahe Magrans glühender Statue</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -98,7 +98,7 @@ Am Sockel der Statue ruht ein rechteckiger, in Eisen gehüllter Altar zwischen z
     </Entry>
     <Entry>
       <ID>17</ID>
-      <DefaultText>Du hörst ihre Kriegsschreie. Als sich der Schrein wieder in den Wachturm zurückzieht, der Halsreif noch immer auf dem Altar ruhend, sind die Schreie nur noch gedämpft zu hören.</DefaultText>
+      <DefaultText>Du hörst ihre Kriegsschreie. Als sich der Schrein wieder in den Wachturm zurückzieht, sind die Schreie nur noch gedämpft zu hören. Der Halsreif liegt weiterhin auf dem Altar.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

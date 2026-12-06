@@ -6,7 +6,7 @@
   <Entries>
     <Entry>
       <ID>1</ID>
-      <DefaultText>Je näher du der schwach erleuchteten Essenz kommst, die über der verbrannten Brust der Rathun schwebt, desto stärker fühlst du die flackernde Verwirrung und den Kummer der Seele.</DefaultText>
+      <DefaultText>Je näher du der schwach glimmenden Essenz kommst, die über dem verbrannten Leichnam der Rathun schwebt, desto stärker fühlst du die flackernde Verwirrung und den Kummer der Seele.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -52,7 +52,7 @@ Nicht ich und meine Hände. Nicht sie, die von den Flammen geschwärzt, beschmut
     </Entry>
     <Entry>
       <ID>9</ID>
-      <DefaultText>Mit einem letzten Flackern, einem letzten schnellen und gewaltsamen Schaudern verblast die Seele … und löst sich auf.</DefaultText>
+      <DefaultText>Mit einem letzten Flackern, einem letzten schnellen und gewaltsamen Schaudern verblasst die Seele … und löst sich auf.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -123,12 +123,12 @@ Xoti redet der Seele mit leiser und beruhigender Stimme zu und schwenkt ihre Lat
     </Entry>
     <Entry>
       <ID>24</ID>
-      <DefaultText>Aschfahle, krumme Finger umklammern einen immer noch glühenden Reif und halten das Relikt noch im Tod fest umklammert.</DefaultText>
+      <DefaultText>Aschfahle, krumme Finger umklammern einen immer noch glühenden Reif und halten das Relikt selbst im Tod fest.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>25</ID>
-      <DefaultText>Aschfahle, krumme Finger umklammern einen immer noch glühenden Reif und halten das Relikt noch im Tod fest umklammert.</DefaultText>
+      <DefaultText>Aschfahle, krumme Finger umklammern einen immer noch glühenden Reif und halten das Relikt selbst im Tod fest.</DefaultText>
       <FemaleText />
     </Entry>
   </Entries>

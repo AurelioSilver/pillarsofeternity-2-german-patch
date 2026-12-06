@@ -202,7 +202,7 @@ Die Seele zittert und flackert wild, als sie dich abwartend beobachtet.
     </Entry>
     <Entry>
       <ID>26</ID>
-      <DefaultText>„Natürlich. Die Starken werden stärker. Dies ist, wie es sein sollte.“</DefaultText>
+      <DefaultText>„Natürlich. Die Starken werden stärker. So sollte es sein.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -384,7 +384,7 @@ Du übernimmst die Kontrolle über deinen Mund, öffnest ihn weit und nimmst ein
       <ID>60</ID>
       <DefaultText>Das Meer ist verschwunden, das Wasser aufgesaugt. Nur das nackte Meeresbett glitzert in einem unheilvollen Schweigen.
 
-Du sammelst die Stärke, die es braucht, um deinen Kopf zu wenden. Durch die Risse in den riesigen Fingern des Gottes siehst du eine Wand aus Wasser, größer als Neketaka, größer als Eothas – so groß wie der Mond. Es stürzt heran, mit dem Donnern einer gigantischen und schrecklichen Massenflucht.</DefaultText>
+Du sammelst die Stärke, die es braucht, um deinen Kopf zu wenden. Durch die Risse in den riesigen Fingern des Gottes siehst du eine Wand aus Wasser, größer als Neketaka, größer als Eothas – so groß wie der Mond. Es stürzt heran, mit dem Donnern einer schrecklichen, heranstürmenden Herde.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -398,7 +398,7 @@ Irgendwo in deinem Kopf hörst du Ondra schreien.</DefaultText>
       <ID>62</ID>
       <DefaultText>Deine Seele gleitet mitten unter die vielen anderen, die mit Eothas gefangen sind. Als deine glänzende Gestalt an ihnen vorbei schwebt, rufen sie um Hilfe, greifen nach dir.
 
-Unter Eothas’ Körper bricht der Vulkan aus. Geschmolzener Fels strömt über seinen riesigen Körper aus Adra, ohne den Fluss zu verlangsamen.
+Unter Eothas’ Körper bricht der Vulkan aus. Geschmolzener Fels strömt über seinen riesigen Körper aus Adra, wird aber davon nicht aufgehalten.
 
 Der große Wachturm, gerade erst von den Rathun verlassen, wird von der Lava rasch verschlungen.</DefaultText>
       <FemaleText />
