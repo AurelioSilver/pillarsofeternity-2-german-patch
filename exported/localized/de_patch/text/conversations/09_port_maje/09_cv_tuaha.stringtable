@@ -8,7 +8,7 @@
       <ID>2</ID>
       <DefaultText>Eine Aumauanerin hält die Hand um den Griff eines langen Säbels an ihrem Gürtel. Ihre Aufmerksamkeit richtet sich auf die Passanten, ohne zu lange an einer Stelle zu bleiben. Sie steht regungslos und wachsam wie eine Eule.
 
-Sie wendet sich zu Maia und weicht zurück. Sie schüttelt unterschwellig den Kopf.</DefaultText>
+Sie wendet sich zu Maia und weicht zurück. Sie schüttelt kaum merklich den Kopf.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -28,7 +28,7 @@ Sie wendet sich zu Maia und weicht zurück. Sie schüttelt unterschwellig den Ko
     </Entry>
     <Entry>
       <ID>6</ID>
-      <DefaultText>Ab und zu verdeckt ein Fußgänger deine Sicht, aber alle scheinen sich um ihre Angelegenheiten zu kümmern, ohne zu lange zu zögern.</DefaultText>
+      <DefaultText>Ab und zu verdeckt ein Fußgänger deine Sicht, aber alle scheinen sich um ihre Angelegenheiten zu kümmern, ohne lange zu verweilen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -48,7 +48,7 @@ Sie wendet sich zu Maia und weicht zurück. Sie schüttelt unterschwellig den Ko
     </Entry>
     <Entry>
       <ID>10</ID>
-      <DefaultText>„Ich wusste es doch.“ Ihr Griff auf den Säbel festigt sich.</DefaultText>
+      <DefaultText>„Ich wusste es doch.“ Ihr Griff um den Säbel wird fester.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -73,7 +73,7 @@ Sie wendet sich zu Maia und weicht zurück. Sie schüttelt unterschwellig den Ko
     </Entry>
     <Entry>
       <ID>16</ID>
-      <DefaultText>„Wie ein guter Beschatter lässt er sich von den anderen, die in Port Maje umherlaufen, nicht unterscheiden. Wahrscheinlich hat man ihn deswegen für diesen Auftrag ausgewählt.“ Tuaha kringelt die Lippen.</DefaultText>
+      <DefaultText>„Wie ein guter Beschatter lässt er sich von den anderen, die in Port Maje umherlaufen, nicht unterscheiden. Wahrscheinlich hat man ihn deswegen für diesen Auftrag ausgewählt.“ Tuaha verzieht spöttisch den Mund.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -83,12 +83,12 @@ Sie wendet sich zu Maia und weicht zurück. Sie schüttelt unterschwellig den Ko
     </Entry>
     <Entry>
       <ID>18</ID>
-      <DefaultText>„Ich werde perfekt stillstehen und mein Herz mit den Worten unserer Nationalhymne füllen.“ Tuaha nickt entschlossen.</DefaultText>
+      <DefaultText>„Ich werde vollkommen stillstehen und mein Herz mit den Worten unserer Nationalhymne füllen.“ Tuaha nickt entschlossen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>19</ID>
-      <DefaultText>„Das ist… ja, das ist genau, was ich gemeint habe.“</DefaultText>
+      <DefaultText>„Das ist … ja, das ist genau das, was ich meinte.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

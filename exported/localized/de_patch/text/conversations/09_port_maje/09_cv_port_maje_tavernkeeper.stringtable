@@ -81,7 +81,7 @@ Er schiebt einen trüben Humpen Ale über die Theke zu dir.</FemaleText>
     </Entry>
     <Entry>
       <ID>16</ID>
-      <DefaultText>„Hätte nicht gedacht, dass du zurückkommen würdest. Sag bloß nicht, dass du schon wieder dein Schiff zerlegt hast.“
+      <DefaultText>„Hätte nicht gedacht, dass du zurückkommen würdest. Sag bloß nicht, dass du schon wieder Schiffbruch erlitten hast.“
 
 Er grinst dich schief an, bevor er sich wieder dem Glas widmet, das er gerade reinigt.</DefaultText>
       <FemaleText />
@@ -154,7 +154,7 @@ Thorel fährt sich mit dem Handrücken über die schweißnasse Stirn.</DefaultTe
     </Entry>
     <Entry>
       <ID>30</ID>
-      <DefaultText>„Lass uns nicht so tun, als hättest du nur getan, um was ich dich gebeten habe. Allerdings bist du vermutlich der Einzige, an den ich dieses Zimmer je wieder vermieten kann. So bekomme ich wenigstens noch was dafür.“</DefaultText>
+      <DefaultText>„Lass uns nicht so tun, als hättest du nur das getan, worum ich dich gebeten habe. Allerdings bist du vermutlich der Einzige, an den ich dieses Zimmer je wieder vermieten kann. So bekomme ich wenigstens noch was dafür.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
