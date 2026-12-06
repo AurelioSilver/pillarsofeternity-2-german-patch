@@ -8,7 +8,7 @@
       <ID>1</ID>
       <DefaultText>In einem Stuhl vor dem Feuer in ihrem Heimatdorf wirkt Ikawha wesentlich entspannter. Sie stochert gedankenverloren mit einem langen Stock in den Kohlen herum.
 
-Ikawha Gesicht ist voller Falten und verblassender Narben, aber sie sieht dich ruhig und ohne Feindseligkeit an, als du näherkommst.</DefaultText>
+Ikawhas Gesicht ist voller Falten und verblassender Narben, aber sie sieht dich ruhig und ohne Feindseligkeit an, als du näherkommst.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -64,7 +64,7 @@ Ikawhas Mundwinkel zucken in einem unterdrückten Lächeln.</DefaultText>
     </Entry>
     <Entry>
       <ID>12</ID>
-      <DefaultText>„Ich frage mich, ob du dir am Tag, als du diese Inseln verlassen hast, träumen hättest lassen, dass du eines Tages zurückkehren würdest.“
+      <DefaultText>„Ich frage mich, ob du dir am Tag, als du diese Inseln verlassen hast, hättest vorstellen können, eines Tages zurückzukehren.“
 
 Ihre Mundwinkel zucken belustigt.</DefaultText>
       <FemaleText />
