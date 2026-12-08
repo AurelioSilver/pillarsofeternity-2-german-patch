@@ -137,7 +137,7 @@ Das Adra-Leuchtfeuer leuchtet hell und ist bis hier sichtbar.</DefaultText>
     </Entry>
     <Entry>
       <ID>24</ID>
-      <DefaultText>„Bitte, lass uns das ein andermal bereden. Wenn wir uns mehr Privatsphäre erfreuen.“
+      <DefaultText>„Bitte, lass uns das ein andermal bereden. Wenn wir mehr Privatsphäre haben.“
 
 Er räuspert sich.</DefaultText>
       <FemaleText />
@@ -267,9 +267,9 @@ Mit einem schwachen Lächeln, das seine Augen nicht erreicht, wendet er sich wie
     </Entry>
     <Entry>
       <ID>126</ID>
-      <DefaultText>„Vergib meinen Landsleuten. Magrans Zähne, das ist eine Kette Vulkane entlang der nordöstlichen Küste des Todesfeuers.
+      <DefaultText>„Vergib meinen Landsleuten. Magrans Zähne sind eine Vulkankette entlang der nordöstlichen Küste des Todesfeuers.
 
-Darüber hinaus ist es einer der trügerischsten Orte des gesamten Archipels.“ Er wirft einen Blick zurück auf die Seeleute, denen man ihre Furcht noch immer ansieht.</DefaultText>
+Darüber hinaus ist es einer der gefährlichsten Orte des gesamten Archipels.“ Er wirft einen Blick zurück auf die Seeleute, denen man ihre Furcht noch immer ansieht.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -279,7 +279,7 @@ Darüber hinaus ist es einer der trügerischsten Orte des gesamten Archipels.“
     </Entry>
     <Entry>
       <ID>128</ID>
-      <DefaultText>„Aber ich vermute mal, Königin Onekaza könnte euch die Richtung zum Aschgrauen Rachen weisen, falls ihr so versessen darauf seid, dorthin zu segeln. Umso mehr Grund, ihren Palast aufzusuchen.“ Er lächelt hintergründig.</DefaultText>
+      <DefaultText>„Aber ich vermute mal, Königin Onekaza könnte dir die Richtung zum Aschgrauen Rachen weisen, falls du so versessen darauf bist, dorthin zu segeln. Umso mehr Grund, ihren Palast aufzusuchen.“ Er lächelt hintergründig.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

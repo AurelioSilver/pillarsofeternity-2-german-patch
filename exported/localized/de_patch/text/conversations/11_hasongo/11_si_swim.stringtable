@@ -67,7 +67,7 @@ Nach mehreren kräftigen Zügen fliegt sie auf und gibt eine Treppe zur Oberflä
     </Entry>
     <Entry>
       <ID>17</ID>
-      <DefaultText>[Ein Brecheisen benutzen, um die Tür aufbrechen.]</DefaultText>
+      <DefaultText>[Ein Brecheisen verwenden, um die Tür aufzubrechen.]</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -167,7 +167,7 @@ Die Treppe führt in einen dunklen, überfluteten Durchgang hinab. Du bist zuver
     </Entry>
     <Entry>
       <ID>38</ID>
-      <DefaultText>Nach wenigen Metern erreichst du eine holzgetäfelten Wand mit einem grünen Banner, das sanft in der Strömung wabert.
+      <DefaultText>Nach wenigen Metern erreichst du eine holzgetäfelte Wand mit einem grünen Banner, das sanft in der Strömung wabert.
 
 Der Flur geht zu deiner Linken weiter – der Teil zu deiner Rechten ist eingestürzt. Der Weg ist dunkel und scheint durch Schutt eingeengt zu sein.</DefaultText>
       <FemaleText />

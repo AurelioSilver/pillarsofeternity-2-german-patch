@@ -13,7 +13,7 @@ Von hier hast du eine gute Übersicht über die geflutete Festung.</DefaultText>
     </Entry>
     <Entry>
       <ID>3</ID>
-      <DefaultText>[Die Bombarde sein lassen.]</DefaultText>
+      <DefaultText>[Die Bombarde in Ruhe lassen.]</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -33,12 +33,12 @@ Von hier hast du eine gute Übersicht über die geflutete Festung.</DefaultText>
     </Entry>
     <Entry>
       <ID>20</ID>
-      <DefaultText>„Kennst du diesen väterlichen Stolz beim Anblick eines Neugeborenen, der einem die Brust anschwellen lässt?“
+      <DefaultText>„Kennst du dieses Gefühl väterlichen Stolzes, wenn du ein Neugeborenes siehst?“
 
 „Den fühle ich auch gerade.“
 
 Maia tätschelt die Oberfläche der Waffe.</DefaultText>
-      <FemaleText>„Kennst du diesen mütterlichen Stolz beim Anblick eines Neugeborenen, der einem die Brust anschwellen lässt?“
+      <FemaleText>„Kennst du dieses Gefühl mütterlichen Stolzes, wenn du ein Neugeborenes siehst?“
 
 „Den fühle ich auch gerade.“
 
@@ -213,21 +213,21 @@ Eine große Gruppe Nāga hat sich im Mittelgang versammelt.</DefaultText>
       <ID>104</ID>
       <DefaultText>Du drückst gegen die Bombarde, aber sie bewegt sich kaum.
 
-Aber die Anstrengung ist so groß, dass du dir die Schulter zerrst.</DefaultText>
+Trotzdem ist die Anstrengung so groß, dass du dir die Schulter zerrst.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>105</ID>
       <DefaultText>Du drückst gegen die Bombarde, aber sie bewegt sich kaum.
 
-Aber die Anstrengung ist so groß, dass du dir die Schulter zerrst.</DefaultText>
+Trotzdem ist die Anstrengung so groß, dass du dir die Schulter zerrst.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>106</ID>
       <DefaultText>[Specified 0] drückt gegen die Bombarde, aber sie bewegt sich kaum.
 
-Aber die Anstrengung ist so groß, dass sich [Specified 0] die Schulter zerrt.</DefaultText>
+Trotzdem ist die Anstrengung so groß, dass sich [Specified 0] die Schulter zerrt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
