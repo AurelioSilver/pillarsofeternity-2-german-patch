@@ -43,7 +43,7 @@
     </Entry>
     <Entry>
       <ID>8</ID>
-      <DefaultText>Der stärker werdende Wind tut nichts, um den alles verdunkelnden, erstickenden Rauch zu vertreiben. Gewehrschüsse unterbrechen ab und an die rollenden Salven der Kanonen und die Rufe verzweifelter Seeleute mischen sich mit den Schreiben der Sterbenden.
+      <DefaultText>Der stärker werdende Wind tut nichts, um den alles verdunkelnden, erstickenden Rauch zu vertreiben. Gewehrschüsse unterbrechen ab und an die rollenden Salven der Kanonen und die Rufe verzweifelter Seeleute mischen sich mit den Schreien der Sterbenden.
 
 Feinde und Verbündete gleichermaßen verschwinden in dem Sumpf, der von innen heraus erstrahlt, erhellt von brennenden Wracks.</DefaultText>
       <FemaleText />
@@ -60,7 +60,7 @@ Feinde und Verbündete gleichermaßen verschwinden in dem Sumpf, der von innen h
     </Entry>
     <Entry>
       <ID>15</ID>
-      <DefaultText>Die Kanonen von [Player Ship] eröffnen das Feuer auf das Monster und deine Kugeln treffen ihr Ziel. Die Bestie stöhnt unter diesem Sperrfeuer auf und sein Kopf peitscht herum, um sich auf dich zu konzentrieren.</DefaultText>
+      <DefaultText>Die Kanonen von [Player Ship] eröffnen das Feuer auf das Monster und deine Kugeln treffen ihr Ziel. Die Bestie stöhnt unter diesem Sperrfeuer auf und ihr Kopf peitscht herum, um sich auf dich zu konzentrieren.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -77,7 +77,7 @@ Feinde und Verbündete gleichermaßen verschwinden in dem Sumpf, der von innen h
     </Entry>
     <Entry>
       <ID>23</ID>
-      <DefaultText>Ein kleines, schnelles Schiff hat sich aus den Reihen der rauataianischen Flotte gelöst und hält direkt auf dich zu. Schwer bewaffnete Aumauaner-Krieger stehen auf dem Deck der Schiffe bereit, ihre Blicke auf dein Schiff gerichtet.</DefaultText>
+      <DefaultText>Ein kleines, schnelles Schiff hat sich aus den Reihen der rauataianischen Flotte gelöst und hält direkt auf dich zu. Schwer bewaffnete Aumauaner-Krieger stehen auf dem Deck des Schiffs bereit, ihre Blicke auf dein Schiff gerichtet.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -87,7 +87,7 @@ Feinde und Verbündete gleichermaßen verschwinden in dem Sumpf, der von innen h
     </Entry>
     <Entry>
       <ID>32</ID>
-      <DefaultText>[Specified 0] runzelt die Stirn gegen den Wind. „Die Flotte wendet, Kapitän! Richten ihre Geschützpforten gegen den Feind!“</DefaultText>
+      <DefaultText>[Specified 0] runzelt die Stirn gegen den Wind. „Die Flotte wendet, Kapitän! Sie richtet ihre Geschützpforten auf den Feind!“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -112,9 +112,9 @@ Feinde und Verbündete gleichermaßen verschwinden in dem Sumpf, der von innen h
     </Entry>
     <Entry>
       <ID>51</ID>
-      <DefaultText>Eine alte Schaluppe hält auf dich zu und schließt schnell auf, sie ist mit bunt gemischten Flaggen geschmückt und strotzt nur so vor Kanonen. Die vom Kampf gezeichnete Príncipi-Mannschaft schreit über die Spalte hinweg, wedelt mit Entermessern und spuckt Bier über die Reling.
+      <DefaultText>Eine schwerfällige Dhau hält mit hoher Geschwindigkeit auf dich zu. Sie ist mit bunten Flaggen geschmückt und strotzt nur so vor Kanonen. Die kampferprobte Príncipi-Mannschaft schreit über die Spalte hinweg, wedelt mit Entermessern und spuckt Bier über die Reling.
 
-Am Steuer verrät ein aufblinkender Goldzahn entweder das triumphierende Lächeln des Kapitäns oder sein wildes Grinsen. Du kannst nicht sagen, was schlimmer ist.</DefaultText>
+Am Steuerrad spiegelt das ferne Blitzen eines Goldzahns entweder das triumphierende Lächeln des Kapitäns oder eine grimmige Grimasse wider. Du kannst nicht sagen, was schlimmer ist.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -146,7 +146,7 @@ Ondras Mörser tobt im Osten. Die sich jagenden Wolken und schimmernde Regenwän
     </Entry>
     <Entry>
       <ID>60</ID>
-      <DefaultText>„Bring uns längsseits, [Specified 1]! [Specified 0], lass die Kanonen bereitmachen! Wir nehmen uns eine dieser Galeonen vor!“</DefaultText>
+      <DefaultText>„Wende, [Specified 1]! [Specified 0], lass die Kanonen bereitmachen! Wir nehmen uns eine dieser Galeonen vor!“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

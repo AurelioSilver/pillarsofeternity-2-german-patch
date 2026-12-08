@@ -53,7 +53,7 @@ Erleichtert atmest du aus.</DefaultText>
     </Entry>
     <Entry>
       <ID>9</ID>
-      <DefaultText>Welle um Welle erhebt sich zu etwas, das einer bewussten Form gleicht – zunächst eine Mauer, dann ein Bogen, der sich in einer makellosen Kurve tief in den Sturm erstreckt.
+      <DefaultText>Welle um Welle erhebt sich und nimmt allmählich Gestalt an – zunächst als  Mauer, dann als Bogen, der sich in einer makellosen Kurve tief in den Sturm erstreckt.
 
 Einer der Wasserformer ruft in den Himmel hinauf. Die anderen schließen mit einer einzigen, flüssigen Bewegung das Ritual ab – sie klatschen in die Hände und strecken ihre Handflächen aus, um ihr Werk zu festigen.</DefaultText>
       <FemaleText />
@@ -94,7 +94,7 @@ Trotz des chaotischen Zustands deiner Besatzung sind Jubelrufe dir zu Ehren zu h
     </Entry>
     <Entry>
       <ID>17</ID>
-      <DefaultText>Panik breitet sich in deiner Besatzung schneller aus, als sie einer deiner Befehlsrufe einzudämmen vermag. Diejenigen, die vor Schrecken nicht erstarren, verlassen ihre Posten und suchen hastig am Heck Schutz.</DefaultText>
+      <DefaultText>Panik breitet sich in deiner Besatzung schneller aus, als sie einer deiner Befehlsrufe einzudämmen vermag. Diejenigen, die vor Schrecken nicht erstarren, verlassen ihre Posten und suchen hastig am Heck Halt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -167,7 +167,7 @@ Bevor du versinkst, kannst du am Horizont entfernte Umrisse ausmachen. Doch mehr
       <ID>33</ID>
       <DefaultText>Zwei Dinge geschehen nahezu gleichzeitig – das Geräusch von zersplitterndem Holz füllt deine Ohren und das Schiff beginnt, lethargisch dahin zu driften.
 
-Ohne dem Verdacht auf den Grund gehen zu müssen, ist dir sofort klar, dass Wasser in das Schiff eindringt.</DefaultText>
+Ohne es überprüfen zu müssen, ist dir sofort klar, dass Wasser ins Schiff eindringt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -191,7 +191,7 @@ Du entschließt dich, für den Rest des Weges auf ein Beiboot umzusteigen.</Defa
     </Entry>
     <Entry>
       <ID>41</ID>
-      <DefaultText>Der Tunnel bleibt intakt. Deine Mitstreiter jubeln glückwünschend, während dein Schiff sich seinen Weg unter dem Himmel des Meeres bahnt.</DefaultText>
+      <DefaultText>Der Tunnel bleibt intakt. Deine Mitstreiter stoßen einen Jubelschrei aus, als dein Schiff unter dem Dach des Meeres hindurchfährt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -213,7 +213,7 @@ Dann wird der letzte Hebel betätigt.</DefaultText>
     </Entry>
     <Entry>
       <ID>46</ID>
-      <DefaultText>Im selben Moment erwacht die Maschine unter Spulendrehen zum Leben, und die Adrasäule scheint darauf zu reagieren.
+      <DefaultText>Im selben Moment erwacht die Maschine surrend zum Leben, und die Adrasäule scheint darauf zu reagieren.
 
 Die Realität wird nun um dich herum verzerrt. An der Spitze deines Schiffes bildet sich ein Riss, der es augenblicklich verschlingt. Daraufhin wächst der Riss so weit, bis er auch den Rest des Schiffes in sich aufnehmen kann. Du segelst problemlos durch ihn hindurch.</DefaultText>
       <FemaleText />
@@ -385,7 +385,7 @@ Kurz darauf ist da nichts mehr.</DefaultText>
     </Entry>
     <Entry>
       <ID>88</ID>
-      <DefaultText>Dein Steuermann kann nicht schnell genug steuern, um der Säule auszuweichen. Das Deck bebt und ein ohrenbetäubendes Knirschen übertönt den Lärm des Sturmes als die [Player Ship] entlangstreift.</DefaultText>
+      <DefaultText>Dein Steuermann kann nicht schnell genug steuern, um der Säule auszuweichen. Das Deck bebt und ein ohrenbetäubendes Knirschen übertönt den Lärm des Sturmes, als die [Player Ship] entlangstreift.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -430,7 +430,7 @@ Dir bleibt keine Zeit zum Trauern und du konzentrierst dich auf das Überleben d
     </Entry>
     <Entry>
       <ID>96</ID>
-      <DefaultText>Kaum dass die [Player Ship] in turbulentere Gewässer gekommen ist bemerkst du ein Schiff, das dir mit hohem Tempo folgt. Seine Segel flattern wild im Wind.
+      <DefaultText>Kaum dass die [Player Ship] in turbulentere Gewässer gekommen ist, bemerkst du ein Schiff, das dir mit hohem Tempo folgt. Seine Segel flattern wild im Wind.
 
 Jemand ist dir gefolgt. Es wird sich zeigen, ob deine Verfolger mit dir mithalten können, aber jetzt macht dir erst einmal der Sturm genug Sorgen.</DefaultText>
       <FemaleText />
@@ -501,7 +501,7 @@ Das Lächeln des Matrosen balanciert auf Messers Schneide zwischen beruhigend un
     </Entry>
     <Entry>
       <ID>118</ID>
-      <DefaultText>„Wir haben es schon so weit geschafft … Es gibt es kein Zurück mehr.“</DefaultText>
+      <DefaultText>„Wir haben es schon so weit geschafft … Jetzt gibt es kein Zurück mehr.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -511,7 +511,7 @@ Das Lächeln des Matrosen balanciert auf Messers Schneide zwischen beruhigend un
     </Entry>
     <Entry>
       <ID>120</ID>
-      <DefaultText>Serafen nickt. „Der Kapitän labert keine heiße Luft. Ich habe schon auf dem einem oder anderen Schiffchen gedient und ihr seid die beste Truppe Matrosen, mit denen ein Freibeuter hoffen kann zu sterben.“</DefaultText>
+      <DefaultText>Serafen nickt. „Der Kapitän labert keine heiße Luft. Ich habe schon auf dem einen oder anderen Schiffchen gedient und ihr seid die beste Truppe Matrosen, mit denen ein Freibeuter hoffen kann zu sterben.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

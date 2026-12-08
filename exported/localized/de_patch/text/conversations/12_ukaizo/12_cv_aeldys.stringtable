@@ -67,7 +67,7 @@ Sie neigt den Kopf zur Seite wie ein neugieriger Vogel.</DefaultText>
     </Entry>
     <Entry>
       <ID>13</ID>
-      <DefaultText>„Noch ist genug Zeit, die Reliquie zu stehlen, auf die dein verrückt gewordener Gott so scharf ist. Und die allen den Untergang bringen wird. Worum auch immer es sich dabei genau handeln mag. Soll er doch versuchen, sie sich von uns zu holen, während meine Flotte zum Ende aller Meere segelt.“</DefaultText>
+      <DefaultText>„Noch ist genug Zeit, die Reliquie zu stehlen, auf die dein verrückt gewordener Gott so scharf ist. Und die allen den Untergang bringen wird. Worum auch immer es sich dabei genau handeln mag. Soll er doch versuchen, sie sich von uns zu holen, während sich meine Flotte in alle Winkel der Meere zerstreut.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -131,7 +131,7 @@ Aeldys grinst ungezügelt.</DefaultText>
     </Entry>
     <Entry>
       <ID>25</ID>
-      <DefaultText>„Davon einmal abgesehen … Wir werden das Gold der verlorenen Stadt plündern und bis zum Ende in Saus und Braus leben, wie die Könige.“
+      <DefaultText>„Falls das nicht klappt, … plündern wir die verlorene Stadt des Goldes und leben bis zum Ende in Saus und Braus wie die Könige.“
 
 „Falls das wirklich mein letztes Leben sein sollte, werde ich verdammt sichergehen, dass es ein gutes ist.“</DefaultText>
       <FemaleText />

@@ -139,12 +139,12 @@ Aus dem tobenden Chaos des Sturms landet ein einziger Wassertropfen auf Tekēhus
     </Entry>
     <Entry>
       <ID>30</ID>
-      <DefaultText>„Bis heute war es unmöglich, dass wir die Insel meiner Vorfahren erreichen würden. Ekera, hier sind wir … Erweitern das Mögliche.“ Er öffnet seine Hände und zuckt mit den Schultern.</DefaultText>
+      <DefaultText>„Bis heute war es unmöglich, dass wir die Insel meiner Vorfahren erreichen würden. Ekera, hier sind wir nun – und erweitern die Grenzen des Möglichen.“ Er öffnet seine Hände und zuckt mit den Schultern.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>31</ID>
-      <DefaultText>„Wir haben keine Zeit für so etwas. Tu was du tun musst, damit wir diesen Ort verlassen können.“</DefaultText>
+      <DefaultText>„Wir haben keine Zeit für so etwas. Tu, was du tun musst, damit wir diesen Ort verlassen können.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -242,7 +242,7 @@ Schließlich bläst der Wind wieder mit seiner bisherigen Wut. Tekēhu öffnet s
     </Entry>
     <Entry>
       <ID>51</ID>
-      <DefaultText>„Die Stämme haben immer gesagt, dass Ngatis Auserwählter ihnen den Weg zur Vergangenheit weisen würden.“</DefaultText>
+      <DefaultText>„Die Stämme haben immer gesagt, dass Ngatis Auserwählter ihnen den Weg zur Vergangenheit weisen würde.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

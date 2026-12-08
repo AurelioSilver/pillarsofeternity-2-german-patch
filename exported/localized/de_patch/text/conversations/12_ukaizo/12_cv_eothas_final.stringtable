@@ -121,7 +121,7 @@
     </Entry>
     <Entry>
       <ID>24</ID>
-      <DefaultText>„Die Leiche von Ukaizo ist wunderschön, mein Gott. Dies – sein jetziger Zustand – ist nur eine Speiche im sich ewig drehenden Rad von Leben und Tod. Deshalb ist er nicht weniger Wert als sein Zustand bei seiner Geburt.“
+      <DefaultText>„Die Leiche von Ukaizo ist wunderschön, mein Gott. Dies – sein jetziger Zustand – ist nur eine Speiche im sich ewig drehenden Rad von Leben und Tod und daher nicht weniger wertvoll als seine Inkarnation bei der Geburt.“
 
 Wie ein Signal schwenkt Xoti ihre Laterne über dem Kopf, um die Aufmerksamkeit des Gottes auf sich zu ziehen.</DefaultText>
       <FemaleText />
@@ -155,7 +155,7 @@ Tekēhu sieht dich an und schluckt.</DefaultText>
     </Entry>
     <Entry>
       <ID>30</ID>
-      <DefaultText>„Außerdem werden auch Menschen mit großartigen Seelen gebraucht; Seelen wie deine, Xoti. Menschen, die in Zeiten voller Angst und Verzweiflung die Bedürfnisse der Welt erfüllen können.“</DefaultText>
+      <DefaultText>„Außerdem werden auch Menschen mit großartigen Seelen gebraucht; Seelen wie deine, Xoti. Menschen, die in Zeiten voller Angst und Verzweiflung die spirituellen Bedürfnisse der Welt erfüllen können.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

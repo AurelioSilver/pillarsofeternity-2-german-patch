@@ -13,8 +13,8 @@ Seine Rüstung ist blutig und ein leichtes Keuchen entfährt ihm mit jedem Atemz
     </Entry>
     <Entry>
       <ID>2</ID>
-      <DefaultText>„Ich kann immer noch dein Verbündeter sein, wenn du Ukaizo den Republiken überschreiben möchtest.“</DefaultText>
-      <FemaleText>„Ich kann immer noch deine Verbündete sein, wenn du Ukaizo den Republiken überschreiben möchtest.“</FemaleText>
+      <DefaultText>„Ich kann immer noch dein Verbündeter sein, wenn du Ukaizo den Republiken abtreten möchtest.“</DefaultText>
+      <FemaleText>„Ich kann immer noch deine Verbündete sein, wenn du Ukaizo den Republiken abtreten möchtest.“</FemaleText>
     </Entry>
     <Entry>
       <ID>5</ID>
