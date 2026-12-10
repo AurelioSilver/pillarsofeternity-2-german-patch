@@ -35,13 +35,13 @@ Der bullige Oger mustert dich mit verschränkten Armen von Kopf bis Fuß. Er spu
       <ID>6</ID>
       <DefaultText>„Deine Beharrlichkeit ist beeindruckend. Und nervig. Du kannst dich meiner Mannschaft nicht anschließen.“
 
-Der Oger wedelt dich mit einer fleischigen Hand weg, du sollst gehen.</DefaultText>
+Der Oger winkt dich mit einer fleischigen Hand davon.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>7</ID>
-      <DefaultText>„Es ist nett von dir, dich mir anzukündigen, Kopfgeldjäger. Jetzt könntest du mir noch den Gefallen tun, dich zügig umbringen zu lassen.“</DefaultText>
-      <FemaleText>„Es ist nett von dir, dich mir anzukündigen, Kopfgeldjägerin. Jetzt könntest du mir noch den Gefallen tun, dich zügig umbringen zu lassen.“</FemaleText>
+      <DefaultText>„Es ist nett von dir, dich mir anzukündigen, Kopfgeldjäger. Jetzt könntest du mir noch den Gefallen tun, durch meine Hand zu sterben.“</DefaultText>
+      <FemaleText>„Es ist nett von dir, dich mir anzukündigen, Kopfgeldjägerin. Jetzt könntest du mir noch den Gefallen tun, durch meine Hand zu sterben.“</FemaleText>
     </Entry>
     <Entry>
       <ID>8</ID>

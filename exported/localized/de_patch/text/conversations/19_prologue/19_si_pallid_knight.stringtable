@@ -46,17 +46,17 @@
     </Entry>
     <Entry>
       <ID>9</ID>
-      <DefaultText>Bleiche Ritterin erklärt, dass der Wächter am Rande des Todes war.</DefaultText>
+      <DefaultText>Die Bleiche Ritterin erklärt, dass der Wächter am Rande des Todes war.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>10</ID>
-      <DefaultText>Bleiche Ritterin fragt den Spieler, ob alle Karten richtig geordnet wurden.</DefaultText>
+      <DefaultText>Die Bleiche Ritterin fragt den Spieler, ob alle Karten richtig geordnet wurden.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>11</ID>
-      <DefaultText>Bleiche Ritterin führt in die Charaktererstellung über.</DefaultText>
+      <DefaultText>Die Bleiche Ritterin leitet zur Charaktererstellung über.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -81,12 +81,12 @@
     </Entry>
     <Entry>
       <ID>17</ID>
-      <DefaultText>Bleiche Ritterin fragt den Spieler, ob alle Karten richtig geordnet wurden.</DefaultText>
+      <DefaultText>Die Bleiche Ritterin fragt den Spieler, ob alle Karten richtig geordnet wurden.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>18</ID>
-      <DefaultText>Bleiche Ritterin fragt den Spieler, ob alle Karten richtig geordnet wurden.</DefaultText>
+      <DefaultText>Die Bleiche Ritterin fragt den Spieler, ob alle Karten richtig geordnet wurden.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
