@@ -193,7 +193,7 @@ Maia grinst Kana an.</FemaleText>
     </Entry>
     <Entry>
       <ID>32</ID>
-      <DefaultText>„Wann? Nach der Flucht aus der einstürzenden Eishöhle?“</DefaultText>
+      <DefaultText>„Nach was? Der Flucht aus der einstürzenden Eishöhle?“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -208,7 +208,7 @@ Maia grinst Kana an.</FemaleText>
     </Entry>
     <Entry>
       <ID>35</ID>
-      <DefaultText>„Die &lt;i&gt;Götter selbst&lt;/i&gt; hintertrieben!“</DefaultText>
+      <DefaultText>„Die Pläne der &lt;i&gt;Götter selbst&lt;/i&gt; durchkreuzen!“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -266,7 +266,7 @@ Maia zwinkert dir zu.</DefaultText>
     </Entry>
     <Entry>
       <ID>48</ID>
-      <DefaultText>Der Kapitän boxt sich schließlich bis zur Reling durch, und beugt sich steif nach vorne.
+      <DefaultText>Der Kapitän boxt sich schließlich bis zur Reling durch und beugt sich steif nach vorne.
 
 „Klare Himmel, [Player Name], und gut gemacht. Wir kümmern uns um die Verteidigungsanlagen des Hafens.“
 

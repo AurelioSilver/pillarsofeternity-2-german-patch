@@ -7,7 +7,7 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>„Psst! Wir dürfen mit niemandem reden … Wer bist du, ein entflohener Sklave?“ „I-ich will keine Schwierigkeiten!“</DefaultText>
-      <FemaleText />
+      <FemaleText>„Psst! Wir dürfen mit niemandem reden … Wer bist du, eine entflohener Sklavin?“ „I-ich will keine Schwierigkeiten!“</FemaleText>
     </Entry>
     <Entry>
       <ID>2</ID>
@@ -51,7 +51,7 @@
     </Entry>
     <Entry>
       <ID>10</ID>
-      <DefaultText>Mit einem sichtbaren Schlucken bedeutet der befreite Sklave den anderen, ihm zu folgen.</DefaultText>
+      <DefaultText>Mit einem sichtbaren Schlucken bedeutet die befreite Sklavin den anderen, ihr zu folgen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

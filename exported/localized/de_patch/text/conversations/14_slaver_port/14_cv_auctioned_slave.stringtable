@@ -174,8 +174,8 @@ Steif verbeugt er sich zum Abschied.</DefaultText>
     </Entry>
     <Entry>
       <ID>31</ID>
-      <DefaultText>„Das würde ich und werde ich. Ich danke dir für deine Güte, mein Fürst.“</DefaultText>
-      <FemaleText>„Das würde ich und werde ich. Ich danke dir für deine Güte, meine Fürstin.“</FemaleText>
+      <DefaultText>„Ich danke dir für deine Güte, mein Fürst.“</DefaultText>
+      <FemaleText>„Ich danke dir für deine Güte, meine Fürstin.“</FemaleText>
     </Entry>
   </Entries>
 </StringTableFile>

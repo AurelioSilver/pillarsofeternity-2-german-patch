@@ -99,7 +99,7 @@ Die Auktionatorin deutet mit einer Handbewegung auf die Menge und wartet auf das
     </Entry>
     <Entry>
       <ID>21</ID>
-      <DefaultText>Falls das überhaupt noch möglich ist, rattert die Auktionatorin ihre Zahlen nur noch schneller herunter. Sie verbreitet Aufregung wie von einem Trommelwirbel. Mit jedem Wort bewegt ihre Hand sich, als ob diese auf dem Rhythmus der Worte reiten würde.
+      <DefaultText>Falls das überhaupt möglich ist, wird der weitschweifige Singsang der Auktionatorin noch schneller. Die Spannung baut sich wie bei einem Trommelwirbel auf. Ihre Hand hüpft im Takt ihrer Worte.
 
 Der Preis ist jetzt auf eintausend Pires gestiegen.</DefaultText>
       <FemaleText />
@@ -587,7 +587,7 @@ Serafen fixiert dich mit seinem grünen Starren.</FemaleText>
     </Entry>
     <Entry>
       <ID>121</ID>
-      <DefaultText>„Du wirst den Anblick dieser barmastigen, von Skorbut gezeichneten Hundesöhne genießen – und mit Kupfer für ihr Fleisch bezahlen. Ich nehme an, wir sind nicht hier, um ihre Seelen zurück zu ihrer bleichen gepanzerten Herrin zurückzuschicken?“
+      <DefaultText>„Du wirst den Anblick dieser abgetakelten, von Skorbut gezeichneten Hundesöhne genießen – und mit Kupfer für ihr Fleisch bezahlen. Ich nehme an, wir sind nicht hier, um ihre Seelen zurück zu ihrer bleichen gepanzerten Herrin zurückzuschicken?“
 
 Seine Finger schließen sich fest um den Griff seiner Waffe.</DefaultText>
       <FemaleText />

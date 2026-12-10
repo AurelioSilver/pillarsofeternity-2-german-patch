@@ -60,7 +60,7 @@ Eine mit Schmutz und abblätternder Kriegsbemalung bedeckte Frau streckt den Arm
     </Entry>
     <Entry>
       <ID>12</ID>
-      <DefaultText>„Ich und die anderen, wir haben genau darauf geachtet, was die Wachen machen. Ich kenne ihre Wachpläne und ihre Schwächen.“</DefaultText>
+      <DefaultText>„Die anderen und ich, wir haben genau darauf geachtet, was die Wachen machen. Ich kenne ihre Wachpläne und ihre Schwächen.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -75,7 +75,7 @@ Eine mit Schmutz und abblätternder Kriegsbemalung bedeckte Frau streckt den Arm
     </Entry>
     <Entry>
       <ID>15</ID>
-      <DefaultText>„Auch ohne Waffen haben ich und meine Jäger zwölf ihrer Leute umgebracht. Sie werden unsere Rache nicht überleben.“</DefaultText>
+      <DefaultText>„Auch ohne Waffen haben meine Jäger und ich zwölf ihrer Leute umgebracht. Sie werden unsere Rache nicht überleben.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

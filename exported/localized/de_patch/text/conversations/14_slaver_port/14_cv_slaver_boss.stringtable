@@ -449,7 +449,7 @@ Kua greift über die weite Fläche des Schreibtischs, um mit den Fingern über e
     </Entry>
     <Entry>
       <ID>90</ID>
-      <DefaultText>„Ich glaube, ich kann deine … Vorlieben zufriedenstellen.“ Er lächelnd wissend, mit kaltem Gesichtsausdruck.</DefaultText>
+      <DefaultText>„Ich glaube, ich kann deine … Vorlieben zufriedenstellen.“ Er lächelt wissend, mit kaltem Gesichtsausdruck.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -531,7 +531,7 @@ In seinem Kiefer zuckt ein Muskel, als er seine Aufmerksamkeit wieder dir zuwend
     </Entry>
     <Entry>
       <ID>114</ID>
-      <DefaultText>„Ich habe einen Käufer gefunden, mit dem du vielleicht interessiert bist, Geschäfte zu machen.“</DefaultText>
+      <DefaultText>„Ich habe einen Käufer gefunden, mit dem du vielleicht gerne Geschäfte machen würdest.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -631,7 +631,7 @@ In seinem Kiefer zuckt ein Muskel, als er seine Aufmerksamkeit wieder dir zuwend
     </Entry>
     <Entry>
       <ID>134</ID>
-      <DefaultText>„Du hattest also mein seltenstes und wertvollstes Angebot erworben. Du bist sichtlich ein Kunde mit einem erlesenen Geschmack. Aber jetzt wird es Zeit zu bezahlen.“</DefaultText>
+      <DefaultText>„Du hast also mein seltenstes und wertvollstes Angebot erworben. Du bist sichtlich ein Kunde mit einem erlesenen Geschmack. Aber jetzt wird es Zeit zu bezahlen.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -661,7 +661,7 @@ In seinem Kiefer zuckt ein Muskel, als er seine Aufmerksamkeit wieder dir zuwend
     </Entry>
     <Entry>
       <ID>140</ID>
-      <DefaultText>„Ein Geschäft ist ein Geschäft. Glaub’ ja nicht, dass du unseres rückgängig machen kannst.“ Zornig schlägt er mit den Fingern gegen die dunkle Holzoberfläche seines Schreibtischs.</DefaultText>
+      <DefaultText>„Ein Geschäft ist ein Geschäft. Glaub ja nicht, dass du unseres rückgängig machen kannst.“ Zornig schlägt er mit den Fingern gegen die dunkle Holzoberfläche seines Schreibtischs.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -721,7 +721,7 @@ In seinem Kiefer zuckt ein Muskel, als er seine Aufmerksamkeit wieder dir zuwend
     </Entry>
     <Entry>
       <ID>152</ID>
-      <DefaultText>„Wenn es dir sowohl an Münzen fehlt, als auch an der Bereitschaft, für mich zu arbeiten, lässt du mir keine Wahl, was ich mit dir anzufangen habe.“</DefaultText>
+      <DefaultText>„Wenn es dir sowohl an Münzen als auch an der Bereitschaft fehlt, für mich zu arbeiten, lässt du mir keine Wahl, was ich mit dir anzufangen habe.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
