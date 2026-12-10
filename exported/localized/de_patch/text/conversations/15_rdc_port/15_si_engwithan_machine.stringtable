@@ -116,8 +116,8 @@ Du erfährst auch, dass die Maschine Essenz von einer leuchtenden Adrasäule tie
     </Entry>
     <Entry>
       <ID>22</ID>
-      <DefaultText>„Entscheide dich schnell, Wächter. Mein Kreaturen werden unruhig.“</DefaultText>
-      <FemaleText>„Entscheide dich schnell, Wächterin. Mein Kreaturen werden unruhig.“</FemaleText>
+      <DefaultText>„Entscheide dich schnell, Wächter. Meine Kreaturen werden unruhig.“</DefaultText>
+      <FemaleText>„Entscheide dich schnell, Wächterin. Meine Kreaturen werden unruhig.“</FemaleText>
     </Entry>
     <Entry>
       <ID>23</ID>
@@ -245,7 +245,7 @@ Ein Lufthauch trägt das Rascheln gefallenen Laubes und den Geruch von vermodern
     </Entry>
     <Entry>
       <ID>49</ID>
-      <DefaultText>„An deiner Stelle würde ich zweimal überlegen, bevor du dich mit mir anlegst.“</DefaultText>
+      <DefaultText>„Du solltest dir zweimal überlegen, ob du dich mit mir anlegst.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

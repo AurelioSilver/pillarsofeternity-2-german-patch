@@ -200,7 +200,7 @@ Nach einem Augenblick des Schweigens dringt ein tiefes Brummen aus ihrer Kehle. 
     </Entry>
     <Entry>
       <ID>65</ID>
-      <DefaultText>„Eine Menge. Ich bin ein Rauataianer.“</DefaultText>
+      <DefaultText>„Eine Menge. Ich bin eine Rauataianerin.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -392,7 +392,7 @@ Tekēhu wendet sich angeekelt ab.</DefaultText>
     </Entry>
     <Entry>
       <ID>109</ID>
-      <DefaultText>„ich denke nur selten daran.“</DefaultText>
+      <DefaultText>„Ich denke nur selten daran.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -560,12 +560,12 @@ Tekēhu wendet sich angeekelt ab.</DefaultText>
     </Entry>
     <Entry>
       <ID>149</ID>
-      <DefaultText>„Wir müssen uns vieles von dem, das wir brauchen, durch Handel besorgen, und die Huana sind willige Partner.“</DefaultText>
+      <DefaultText>„Vieles von dem, was wir brauchen, müssen wir durch Handel beschaffen, und die Huana sind willige Partner.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>150</ID>
-      <DefaultText>„Wir müssen uns vieles von dem, das wir brauchen, durch Handel besorgen, und die Huana haben sich als wertvolle Partner erwiesen. Das Todesfeuer ist erheblich … angenehmer als Rauatai.“</DefaultText>
+      <DefaultText>„Vieles von dem, was wir brauchen, müssen wir durch Handel beschaffen, und die Huana haben sich als wertvolle Partner erwiesen. Das Todesfeuer ist erheblich … angenehmer als Rauatai.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -647,7 +647,7 @@ Tekēhu wendet sich angeekelt ab.</DefaultText>
       <ID>198</ID>
       <DefaultText>„Was deine Belohnung betrifft …“
 
-„Wir haben ein Waffenlager einer Piratenbande beschlagnahmt, die sich in Sayuka herumgetrieben haben.“</DefaultText>
+„Wir haben ein Waffenlager einer Piratenbande beschlagnahmt, die sich in Sayuka herumgetrieben hat.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
