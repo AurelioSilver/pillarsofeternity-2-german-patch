@@ -66,7 +66,7 @@
     </Entry>
     <Entry>
       <ID>13</ID>
-      <DefaultText>„Ich werde ihnen bei lebendigem Leib die Haut vom Gesicht abziehen!“</DefaultText>
+      <DefaultText>„Ich werde dir bei lebendigem Leib die Haut vom Gesicht abziehen!“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -135,7 +135,7 @@ Nach einer Verstärkung, die es nicht gibt.</DefaultText>
     </Entry>
     <Entry>
       <ID>26</ID>
-      <DefaultText>„Dir ist doch hoffentlich klar, dass wir uns gerade an dem Ort befinden, der im gesamten Todesfeuer am besten bewacht ist?“</DefaultText>
+      <DefaultText>„Dir ist doch hoffentlich klar, dass wir uns gerade an dem Ort befinden, der im gesamten Fort Todeslicht am besten bewacht ist?“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -160,7 +160,7 @@ Nach einer Verstärkung, die es nicht gibt.</DefaultText>
     </Entry>
     <Entry>
       <ID>31</ID>
-      <DefaultText>„Ich bin gekommen, um dich zu umzubringen.“</DefaultText>
+      <DefaultText>„Ich bin gekommen, um dich umzubringen.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

@@ -8,7 +8,7 @@
       <ID>1</ID>
       <DefaultText>„Wie kann ich dich um ein bisschen von deinem Geld erleichtern, Täubchen? Willst du dich uns anschließen und Spaß haben? Oder bist du hinter Gesöff und Informationen her?“
 
-Der Pirat betrachtet dich von Kopf bis Fuß und begutachtet dich. Seine Lippen verziehen sich in einem listigen Lächeln. Er wirft zwei Würfel, die über den Boden mit seinem Kopfsteinpflaster klappern.</DefaultText>
+Der Pirat mustert dich von Kopf bis Fuß. Seine Lippen verziehen sich zu einem listigen Lächeln. Er wirft zwei Würfel, die über das Kopfsteinpflaster klappern.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -334,7 +334,7 @@ Die Würfel, die er kurz darauf in Händen hält, sehen beinahe genauso aus wie 
     </Entry>
     <Entry>
       <ID>73</ID>
-      <DefaultText>„Sei vorsichtig, Kumpel. Ich glaube du, du hast mehr Glück, als es gut für dich ist.“ Mit einem schweren Seufzer schiebt er dir das Vierfache des Einsatzes zu.</DefaultText>
+      <DefaultText>„Sei vorsichtig, Kumpel. Ich glaube, du hast mehr Glück, als gut für dich ist.“ Mit einem schweren Seufzer schiebt er dir das Vierfache des Einsatzes zu.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

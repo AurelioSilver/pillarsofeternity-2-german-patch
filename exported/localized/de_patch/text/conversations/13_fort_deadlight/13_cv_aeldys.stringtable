@@ -72,7 +72,7 @@ Sie reibt sich mit dem Daumen über die Unterlippe. In ihren schwarzen und blaue
     </Entry>
     <Entry>
       <ID>13</ID>
-      <DefaultText>„So nennst du die also? Ich habe dich nicht &lt;i&gt;nur&lt;/i&gt; für Kampf und Mord ausgesendet, mein Täubchen. Ich habe dich geschickt, um die Sklaven zu befreien.“ Sie schaut dich böse an und kneift dabei ihre Augen zusammen, die unterschiedlicher Farbe sind.</DefaultText>
+      <DefaultText>„So nennst du das also? Ich habe dich nicht &lt;i&gt;nur&lt;/i&gt; für Kampf und Mord ausgesendet, mein Täubchen. Ich habe dich geschickt, um die Sklaven zu befreien.“ Sie schaut dich böse an und kneift dabei ihre Augen zusammen, die unterschiedlicher Farbe sind.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -347,7 +347,7 @@ Sie reibt mit dem Daumen über das Suolenet um ihren Hals. Ihre Augen, die unter
     </Entry>
     <Entry>
       <ID>66</ID>
-      <DefaultText>„Verschaffe mir den Fliegende Henker, und ich verschaffe dir die Príncipi.“</DefaultText>
+      <DefaultText>„Verschaffe mir den Fliegenden Henker, und ich verschaffe dir die Príncipi.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -508,7 +508,7 @@ Trotz der drohenden Gewalt, die in ihren Worten mitschwingt, hält sie sich noch
     </Entry>
     <Entry>
       <ID>95</ID>
-      <DefaultText>„Und ob ich das kann! Der Kapitän einer gesamten Flotte zu sein bedeutet, du kannst tun und lassen, was dir gerade in den Sinn kommt.“
+      <DefaultText>„Und ob ich das kann! Der Kapitän einer gesamten Flotte zu sein bedeutet, dass du tun und lassen kannst, was dir gerade in den Sinn kommt.“
 
 Sie hebt selbstbewusst das Kinn. Ihr schwarzes und ihr blaues Auge betrachten dich intensiv, doch um ihre Lippen zuckt ein Lächeln – allerdings ein knallhartes.</DefaultText>
       <FemaleText />
@@ -1727,12 +1727,12 @@ Im Vorbeugen zieht sie eine Geldbörse zwischen ihren Brüsten hervor und stopft
     </Entry>
     <Entry>
       <ID>327</ID>
-      <DefaultText>„Zu deinem und meinem Glück, habe ich herausgefunden, wie man den Fliegenden Henker herbeibeschwört.“</DefaultText>
+      <DefaultText>„Zu deinem und meinem Glück habe ich herausgefunden, wie man den Fliegenden Henker herbeibeschwört.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>328</ID>
-      <DefaultText>„Natürlich kann ein Pirat nie vorsichtig genug sein. Deshalb vernichtete ich die Information, sofort nachdem ich sie mir gemerkt habe. Ohne mich wirst du sie nie erfahren.“</DefaultText>
+      <DefaultText>„Natürlich kann ein Pirat nie vorsichtig genug sein. Deshalb vernichtete ich die Information sofort, nachdem ich sie mir gemerkt hatte. Ohne mich wirst du sie nie erfahren.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
