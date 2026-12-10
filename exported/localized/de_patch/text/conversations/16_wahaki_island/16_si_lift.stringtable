@@ -87,7 +87,7 @@ Blut tropft stetig auf den fernen Boden unter dir.</DefaultText>
     </Entry>
     <Entry>
       <ID>17</ID>
-      <DefaultText>Du beschleunigst deinen Aufstieg und es gelingt dir, das Seil so schnell hinaufklettern, dass die Schützen deine Bewegungen nicht vorhersehen können.</DefaultText>
+      <DefaultText>Du beschleunigst deinen Aufstieg und es gelingt dir, das Seil so schnell hinaufzuklettern, dass die Schützen deine Bewegungen nicht vorhersehen können.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -97,7 +97,7 @@ Blut tropft stetig auf den fernen Boden unter dir.</DefaultText>
     </Entry>
     <Entry>
       <ID>19</ID>
-      <DefaultText>Das Knarzen von Holz und Seil begleiten den Aufzug auf dem Weg nach oben.</DefaultText>
+      <DefaultText>Das Knarzen von Holz und Seil begleitet den Aufzug auf dem Weg nach oben.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

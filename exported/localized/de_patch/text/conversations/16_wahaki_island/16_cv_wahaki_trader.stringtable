@@ -106,7 +106,7 @@
     </Entry>
     <Entry>
       <ID>24</ID>
-      <DefaultText>„Ekera, Ruāsare wird das lieben, sage ich! Wir haben solch närrische Possen nicht mehr erlebt, seit Saupōru fermentierten Koīki-Saft getrunken und sich die Fälle hinuntergeworfen hat.“</DefaultText>
+      <DefaultText>„Ekera, Ruāsare wird das lieben, sage ich! Wir haben solch närrische Possen nicht mehr erlebt, seit Saupōru fermentierten Koīki-Saft getrunken und sich die Wasserfälle hinuntergestürzt hat.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -203,7 +203,7 @@ Es scheint ihr immer noch unangenehm zu sein, die Münzen anzunehmen.</DefaultTe
     </Entry>
     <Entry>
       <ID>51</ID>
-      <DefaultText>„Du hast du Oberhand. Ich bin nicht in der Lage, meine Haut riskieren zu können.“</DefaultText>
+      <DefaultText>„Du hast die Oberhand. Ich kann es mir nicht leisten, meine Haut zu riskieren.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -380,7 +380,7 @@ Sie nimmt ihren Jagdbogen und legt einen Pfeil an, mit dem sie in deine Richtung
     </Entry>
     <Entry>
       <ID>102</ID>
-      <DefaultText>„Ich führe eine Chronik über all die Kulturen, denen ich begegne. Aus reiner Neugierde.“</DefaultText>
+      <DefaultText>„Ich führe eine Chronik über all die Kulturen, denen ich begegne. Aus reinem Eigeninteresse.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

@@ -268,7 +268,7 @@ Die Ranga bringt ihn mit einem Blick zum Schweigen.</DefaultText>
     </Entry>
     <Entry>
       <ID>116</ID>
-      <DefaultText>„Brutal? Nicht unbedingt ein Wort, dass einem Diplomaten leicht über die Lippen kommt.“ Sie kratzt ihr Kinn und sieht dich interessiert an.</DefaultText>
+      <DefaultText>„Brutal? Nicht unbedingt ein Wort, das einem Diplomaten leicht über die Lippen kommt.“ Sie kratzt ihr Kinn und sieht dich interessiert an.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -385,7 +385,7 @@ Der Orlaner grinst und fährt mit seiner Zunge über die obere Reihe seiner schi
     </Entry>
     <Entry>
       <ID>151</ID>
-      <DefaultText>„Was sagst du? Wenn diese Parasiten ihre letzten Atemzüge getan hätten, will ich davon hören.“</DefaultText>
+      <DefaultText>„Was sagst du? Wenn diese Parasiten ihren letzten Atemzug getan hätten, hätte ich davon gehört.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -415,7 +415,7 @@ Der Orlaner grinst und fährt mit seiner Zunge über die obere Reihe seiner schi
     </Entry>
     <Entry>
       <ID>171</ID>
-      <DefaultText>Tangara ballt seine Hände zu Fäusten. Burapo verschränkt seine Finger und beginnt fieberhaft zu beten.
+      <DefaultText>Tangara ballt seine Hände zu Fäusten. Burapo legt die Fingerspitzen aneinander und beginnt fieberhaft zu beten.
 
 Ruāsare signalisiert beiden, dass sie sich zurückhalten sollen.</DefaultText>
       <FemaleText />
