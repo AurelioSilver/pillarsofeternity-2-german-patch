@@ -45,7 +45,7 @@ Von hier aus ist es schwer zu beurteilen, ob der Schließmechanismus der Tür fr
     </Entry>
     <Entry>
       <ID>8</ID>
-      <DefaultText>Außerdem entdeckst du Abschürfungen unter der Tür, ein Zeichen dafür, dass jemand eine Stange benutzt hat, um es aufzubrechen. Die Beschädigung des Steins sieht frisch aus.</DefaultText>
+      <DefaultText>Außerdem entdeckst du Abschürfungen unter der Tür, ein Zeichen dafür, dass jemand eine Stange benutzt hat, um sie aufzubrechen. Die Beschädigung des Steins sieht frisch aus.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -69,7 +69,7 @@ Die Tür fällt wieder herunter und erzeugt beim Aufprall einen Riss im umliegen
       <ID>13</ID>
       <DefaultText>Du kannst den groben Umriss von Zahnrädern erkennen, die derart mit Sand und Geröll verschmutzt sind, dass sie nahezu unbrauchbar sind.
 
-Du glaubst, dass die gezackte Ecke eines Enterhakens möglicherweise den inneren Ring des Zahnrads greifen könnte.</DefaultText>
+Du glaubst, dass der Widerhaken eines Enterhakens den inneren Zahnkranz greifen könnte.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

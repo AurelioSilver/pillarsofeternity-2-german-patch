@@ -21,12 +21,12 @@
     </Entry>
     <Entry>
       <ID>150</ID>
-      <DefaultText>„Wir sind die Toten.“ Seine Stimme trifft deinen Verstand wie ein Schwengel eine Glocke.</DefaultText>
+      <DefaultText>„Wir sind die Toten.“ Seine Stimme trifft deinen Verstand wie der Klöppel eine Glocke.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>186</ID>
-      <DefaultText>Eine Kraft von innerhalb des Adra zieht deine Seele aus deinem Körper und in einen Raum aus purer Essenz.
+      <DefaultText>Eine Kraft im Adra zieht deine Seele aus deinem Körper und in einen Raum aus purer Essenz.
 
 Du siehst eine fragmentierte, traumähnliche Landschaft. Es ist kein physischer Ort, sondern etwas, das dein Verstand aus der Energie um dich herum geformt hat.
 
@@ -155,7 +155,7 @@ Seine Gestalt wird schärfer. Ob seine Worte wahr sind oder nicht, er glaubt zum
     </Entry>
     <Entry>
       <ID>245</ID>
-      <DefaultText>„Ngati hält unsere Seelen in diesem Sumpf gefangen, getrennt vom Meer. Der Fluss der Essenzen hört hier auf.“ Er blickt auf die wechselnde Landschaft jenseits deiner schwebenden Plattform aus etwas, dass nur so aussieht wie Stein.</DefaultText>
+      <DefaultText>„Ngati hält unsere Seelen in diesem Sumpf gefangen, getrennt vom Meer. Der Fluss der Essenzen hört hier auf.“ Er blickt auf die wechselnde Landschaft jenseits deiner schwebenden Plattform aus etwas, das nur so aussieht wie Stein.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -668,7 +668,7 @@ Anahāru bringt sie mit einem wütenden Blick zum Verstummen.</DefaultText>
     </Entry>
     <Entry>
       <ID>351</ID>
-      <DefaultText>„Was tut man nicht alles für die Songretta.“ Sie seufzt und senkt ihre Augenbraue, dann wendet sie sich wieder an den Huana.</DefaultText>
+      <DefaultText>„Was tut man nicht alles für die Songretta.“ Sie seufzt, fährt sich über die Stirn und wendet sich wieder dem Huana zu.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -695,7 +695,7 @@ Er ballt die Fäuste an seinen Seiten und kommt langsam näher.</DefaultText>
     </Entry>
     <Entry>
       <ID>358</ID>
-      <DefaultText>„Hier ist es, wo alle Sachen aufhören. Niemand geht, sage ich.“ Er ballt seine Hände zu Fäusten und verkrampft angespannt die Schultern.</DefaultText>
+      <DefaultText>„Hier endet alles. Niemand verlässt diesen Ort, sage ich.“ Er ballt seine Hände zu Fäusten und verkrampft angespannt die Schultern.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -970,7 +970,7 @@ Sie hält sich die Schläfen mit beiden Händen.</DefaultText>
     </Entry>
     <Entry>
       <ID>423</ID>
-      <DefaultText>„Würdest du … es zerstören? Sodass keine vailianischen Hände den Adra berühren. Dann schickst du mich weiter in ein anderes Leben?“
+      <DefaultText>„Würdest du … es zerstören? Lass keine vailianischen Hände das Adra berühren. Und dann schickst du mich in ein anderes Leben?“
 
 Die Haut wirft Falten um seine Augenwinkel.</DefaultText>
       <FemaleText />
@@ -1007,7 +1007,7 @@ Die Haut wirft Falten um seine Augenwinkel.</DefaultText>
     </Entry>
     <Entry>
       <ID>431</ID>
-      <DefaultText>„Du kommst als ein Geschenk deiner Mutter, sage ich.“ Er nickt Tekēhu zu.</DefaultText>
+      <DefaultText>„Du kommst auf Empfehlung deiner Mutter, würde ich sagen.“ Er nickt Tekēhu zu.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
