@@ -90,7 +90,7 @@ Sie blickt mit zusammengekniffenen Augen zur Anlegestelle und nickt deinem Boot 
     </Entry>
     <Entry>
       <ID>17</ID>
-      <DefaultText>Sie hebt einen Finger und deutet auf eine getrocknete Klaue, die an ihrem Gürtel hängt.
+      <DefaultText>Sie hebt einen Finger und deutet auf einen getrockneten Huf, der an ihrem Gürtel hängt.
 
 Dann tut sie so, als würde sie einen Bogen mehrmals hintereinander schnell spannen und abfeuern.</DefaultText>
       <FemaleText />
@@ -156,14 +156,14 @@ Sie sieht die Trommel an, als würde sie sie zum ersten Mal sehen und streichelt
     </Entry>
     <Entry>
       <ID>31</ID>
-      <DefaultText>Sie lehnt sich näher, eure Schultern berühren sich, und sie schlägt die Trommel schnell genug, um Tempo aufzubauen, ohne dich zu überholen.
+      <DefaultText>Sie rückt näher, sodass sich eure Schultern berühren, und schlägt die Trommel schnell genug, um das Tempo zu steigern, ohne dich zu überholen.
 
 Ihre rhythmische Antwort ändert das Lied und macht es komplexer, behält aber die Stimmung des Originals bei.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>32</ID>
-      <DefaultText>Sie stemmt eine Hand in die Hüfte, und blickt dich skeptisch an, während du langsam einen Rhythmus aufbaust. Schließlich wippt sie den Kopf und ihr Lächeln wird breiter.</DefaultText>
+      <DefaultText>Sie stemmt eine Hand in die Hüfte und blickt dich skeptisch an, während du langsam einen Rhythmus aufbaust. Schließlich wippt sie den Kopf und ihr Lächeln wird breiter.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

@@ -40,7 +40,7 @@ Die junge Priesterin an der Seite Ruānus tritt nach vorn, ihre Schultern sind h
     </Entry>
     <Entry>
       <ID>8</ID>
-      <DefaultText>„Jetzt gibt es keinen Hafen, um uns zu versorgen! Keine Soldaten der Vailianer, um uns zu verteidigen! Für was hast du uns so ruiniert?“</DefaultText>
+      <DefaultText>„Jetzt gibt es keinen Hafen, um uns zu versorgen! Keine Soldaten der Vailianer, um uns zu verteidigen! Wofür hast du uns so zugrunde gerichtet?“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -68,7 +68,7 @@ Er schluckt und sieht die anderen Dorfbewohner an, in seinem Blick liegt etwas V
 
 Er wirft dir einen hoffnungsvollen Blick zu.
 
-Ruānu verzieht sein Gesicht angesichts dessen leicht finster und wendet sich dann an dich.</DefaultText>
+Ruānu verzieht daraufhin finster das Gesicht und wendet sich dann an dich.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -107,7 +107,7 @@ Sie sieht Ruānu an, hat aber ihre Stimme so erhoben, als ob sie zu dem Rest der
     </Entry>
     <Entry>
       <ID>24</ID>
-      <DefaultText>„Dies wurde in der Schrift der Vailianer festgehalten.“
+      <DefaultText>„Das wurde in der eigenen Handschrift der Vailianer festgehalten.“
 
 Nairi hält die zerrissenen Seiten, die du ihr gegeben hast, in die Höhe und die Menge schnappt nach Luft.</DefaultText>
       <FemaleText />
