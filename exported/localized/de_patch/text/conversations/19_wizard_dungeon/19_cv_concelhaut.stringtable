@@ -38,7 +38,7 @@ Die geringen Überreste seiner Lippen enthüllen lange Zähne ohne Zahnfleisch, 
     </Entry>
     <Entry>
       <ID>8</ID>
-      <DefaultText>„Dieser arkane Emporkömmling Bekarna war möglicherweise doch nicht ganz so verrückt, wie wir das zuerst vermutet haben.“</DefaultText>
+      <DefaultText>„Diese arkane Emporkömmlingin Bekarna war möglicherweise doch nicht ganz so verrückt, wie wir das zuerst vermutet haben.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -68,7 +68,7 @@ Die geringen Überreste seiner Lippen enthüllen lange Zähne ohne Zahnfleisch, 
     </Entry>
     <Entry>
       <ID>16</ID>
-      <DefaultText>„Gehst du etwa jedem, der dir über den Weg läuft, mit einer Beschreibung deiner Wünsche und Prioritäten auf die Nerven? Also ich bin dazu momentan nicht in Stimmung.“</DefaultText>
+      <DefaultText>„Gehst du etwa jedem, der dir über den Weg läuft, mit einer Beschreibung deiner Wünsche und Prioritäten auf die Nerven? Dafür bin ich gerade nicht in Stimmung.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -85,7 +85,7 @@ Er schaut auf. Seine Augen sind ernst und brennen vor Intensität.</DefaultText>
     </Entry>
     <Entry>
       <ID>25</ID>
-      <DefaultText>„Die Tage, in denen ich in deinem Schatten getanzt oder mich von Speeren und Dolchen habe herumstoßen lassen sind jetzt vorbei.“
+      <DefaultText>„Die Tage, in denen ich in deinem Schatten getanzt oder mich von Speeren und Dolchen habe herumstoßen lassen, sind jetzt vorbei.“
 
 „Dies ist das Ende unserer schmutzigen … &lt;i&gt;Kameradschaft&lt;/i&gt;.“</DefaultText>
       <FemaleText />

@@ -33,7 +33,7 @@
       <ID>7</ID>
       <DefaultText>&lt;i&gt;Bekarna,
 
-Wenn du dies hier liest, hast du es erneut vergessen. Du hast deinen Verstand zum Explodieren gebracht, als du versucht hast, Bekarnas Klarheit der Gedanken aufzuschreiben. Es tut mir leid.&lt;/i&gt;</DefaultText>
+wenn du dies hier liest, hast du es erneut vergessen. Du hast deinen Verstand zum Explodieren gebracht, als du versucht hast, Bekarnas Klarheit der Gedanken aufzuschreiben. Es tut mir leid.&lt;/i&gt;</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -97,7 +97,7 @@ Du bringst selbst mit nur einem halben Gehirn mehr zustande als die meisten fäh
     </Entry>
     <Entry>
       <ID>20</ID>
-      <DefaultText>Was auch immer dieser Mechanismus bewirken soll – es funktioniert nur, wenn du die richtige Zusammenstellung an Koordinaten eingibst.</DefaultText>
+      <DefaultText>Was auch immer dieser Mechanismus bewirken soll – es funktioniert nur, wenn du den richtigen Satz von Koordinaten eingibst.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -112,7 +112,7 @@ Du bringst selbst mit nur einem halben Gehirn mehr zustande als die meisten fäh
     </Entry>
     <Entry>
       <ID>23</ID>
-      <DefaultText>Es fehlt noch die letzte Zusammenstellung an Koordinaten.</DefaultText>
+      <DefaultText>Es fehlt noch der letzte Satz von Koordinaten.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -123,7 +123,7 @@ Bekarna&lt;/i&gt;</DefaultText>
     </Entry>
     <Entry>
       <ID>25</ID>
-      <DefaultText>Es können vier Zusammenstellungen von Koordinaten auf einmal angegeben werden. Wenn es die richtigen sind, setzt sich der innere Mechanismus des Globus in einer exakten Kombination an Drehungen in Bewegung.</DefaultText>
+      <DefaultText>Es können vier Sätze von Koordinaten auf einmal angegeben werden. Wenn es die richtigen sind, setzt sich der innere Mechanismus des Globus mit einer genau festgelegten Folge von Drehungen in Bewegung.</DefaultText>
       <FemaleText />
     </Entry>
   </Entries>

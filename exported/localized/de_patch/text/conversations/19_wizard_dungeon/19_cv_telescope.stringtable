@@ -31,12 +31,12 @@
     </Entry>
     <Entry>
       <ID>6</ID>
-      <DefaultText>Das blendende Tageslicht macht es dir unmöglich, irgendeinen Stern zu sehen. Du wirst bist zum Einbruch der Nacht warten müssen.</DefaultText>
+      <DefaultText>Das blendende Tageslicht macht es dir unmöglich, irgendeinen Stern zu sehen. Du wirst bis zum Einbruch der Nacht warten müssen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>7</ID>
-      <DefaultText>Du findest die Jägerin mit ihrem Waffenbandolier aus einem Band von Sternen mit Leichtigkeit.</DefaultText>
+      <DefaultText>Du erkennst die Jägerin mühelos – ihr Waffengurt sticht als ein Band aus Sternen hervor.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
