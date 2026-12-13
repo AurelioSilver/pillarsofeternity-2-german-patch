@@ -97,7 +97,7 @@ Der Mann vor dir – oder vielleicht die Kreatur, der grauen und verhutzelten Ha
     </Entry>
     <Entry>
       <ID>16</ID>
-      <DefaultText>„Aber du nicht, hm? Du stichst hervor wie ein Kamel im Zwinger.“
+      <DefaultText>„Aber du nicht, hm? Du stichst hervor wie eine Katze im Zwinger.“
 
 Er kichert aufgeregt und sein Blick huscht nach links und rechts.</DefaultText>
       <FemaleText />
@@ -212,7 +212,7 @@ Kupferkopf klammert sich an seinen Helm und drückt ihn bis zu seinen Ohren heru
     </Entry>
     <Entry>
       <ID>37</ID>
-      <DefaultText>Es ist kein würdevoller Kampf. Du rangelst kurz mit Kupferkopf und reißt ihm dann den Helm vom Kopf, während wild um sich schlägt.
+      <DefaultText>Es ist kein würdevoller Kampf. Du ringst kurz mit Kupferkopf und reißt ihm dann den Helm vom Kopf, während er wild um sich schlägt.
 
 Kupferkopfs bitteres Klagen wird jäh unterbrochen und du siehst, wie die Rune auf seinem Kopf heller zu leuchten beginnt.</DefaultText>
       <FemaleText />

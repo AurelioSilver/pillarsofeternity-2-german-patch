@@ -76,7 +76,7 @@ Mit einer beiläufigen Handbewegung zeigt er auf die Kugel aus Energie am Fuß d
     </Entry>
     <Entry>
       <ID>20</ID>
-      <DefaultText>„Ac, fürwahr, anfangs hatte ich andere Ambitionen. Luca Rivan verlangte nach einer Armee für ihre Eroberungen. Eine Armee, die nicht durch Verletzung oder Krankheit dezimiert werden würde.“
+      <DefaultText>„Ac, fürwahr, anfangs hatte ich andere Ambitionen. Lucia Rivan verlangte nach einer Armee für ihre Eroberungen. Eine Armee, die nicht durch Verletzung oder Krankheit dezimiert werden würde.“
 
 „Das klingt ja gut, aber was soll man mit ihnen anstellen, wenn sie anfangen zu verrotten?“</DefaultText>
       <FemaleText />
@@ -259,7 +259,7 @@ Nur die Totenblässe seiner Haut und der kaum erträgliche Verwesungsgeruch lass
       <ID>97</ID>
       <DefaultText>„Interessant … Und wie willst du deinen Plan in die Tat umsetzen?“
 
-Menzzago lehnt sich nach vor und seine dunklen Augen glänzen vor Interesse.</DefaultText>
+Menzzago beugt sich vor; seine dunklen Augen glänzen vor Interesse.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -648,7 +648,7 @@ Menzzago streicht sich über sein Kinn, während er dich offen mustert.</Default
       <ID>173</ID>
       <DefaultText>„Merla, der Geschmack sagt mir nicht zu, aber …“
 
-Menzzago Worte weichen einem plötzlichen schmerzerfüllten Zischen. Er greift sich an seine Brust und seine Lippen verziehen sich, als er die Zähne fletscht.</DefaultText>
+Menzzagos Worte weichen einem plötzlichen schmerzerfüllten Zischen. Er greift sich an seine Brust und seine Lippen verziehen sich, als er die Zähne fletscht.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

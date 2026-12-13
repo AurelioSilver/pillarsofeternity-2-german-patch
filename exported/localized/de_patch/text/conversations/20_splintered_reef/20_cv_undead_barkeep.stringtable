@@ -157,7 +157,7 @@ Der Wirt schiebt dir den Kelch über den Tresen zu.</DefaultText>
     </Entry>
     <Entry>
       <ID>28</ID>
-      <DefaultText>„Bist mit ’nem Loch im Bauch hergekommen, wie? Na ja, wenn Zulka nicht bald mit Fischen ankommt, werde ich mich wirklich beherrschen müssen, dich nicht anzuknabbern.“
+      <DefaultText>„Bist mit Appetit angekommen, was? Na ja, wenn Zulka nicht bald mit den Fischen zurückkommt, muss ich mich wirklich beherrschen, dich nicht selbst anzuknabbern.“
 
 Er kichert über seinen kleinen Witz.</DefaultText>
       <FemaleText />
@@ -208,7 +208,7 @@ Er wischt sich genervt über die Vorderseite seines Hemds und dreht sich dann mi
     </Entry>
     <Entry>
       <ID>39</ID>
-      <DefaultText>„Ich trinke seit Jahren keinen Ale mehr. Ertrunkenenlunge.“</DefaultText>
+      <DefaultText>„Ich trinke seit Jahren kein Ale mehr. Ertrunkenenlunge.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -256,7 +256,7 @@ Gerade als du deine Waffe ziehst, fliegt die Tür der Schenke auf.</DefaultText>
     </Entry>
     <Entry>
       <ID>47</ID>
-      <DefaultText>„Aye, schlimmer geht nimmer. Absolut grauenhafte Art, den Löffel abzugeben. Als ob man an seinem eigenen Atem erstickt.“</DefaultText>
+      <DefaultText>„Aye, wirklich jammerschade – und noch viel schlimmer. Eine grauenhafte Art abzutreten, als würde man an seinem eigenen Atem ertrinken.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

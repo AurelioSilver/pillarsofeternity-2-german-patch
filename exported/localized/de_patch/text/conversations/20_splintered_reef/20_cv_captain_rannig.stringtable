@@ -6,10 +6,10 @@
   <Entries>
     <Entry>
       <ID>1</ID>
-      <DefaultText>„Nun gut. Wenn irgendjemand hier eines großen Empfanges würdig wäre …“
+      <DefaultText>„Nun gut. Wenn irgendjemand hier eines großen Empfangs würdig wäre …“
 
 „Die Wachen hier werden nicht zuhören. Werdet Ihr es, mein Herr?“</DefaultText>
-      <FemaleText>„Nun gut. Wenn irgendjemand hier eines großen Empfanges würdig wäre …“
+      <FemaleText>„Nun gut. Wenn irgendjemand hier eines großen Empfangs würdig wäre …“
 
 „Die Wachen hier werden nicht zuhören. Werdet Ihr es, meine Dame?“</FemaleText>
     </Entry>
@@ -49,7 +49,7 @@
       <ID>8</ID>
       <DefaultText>„Ich werde niemals eine bessere Besatzung als die der Antilope finden.“
 
-„Alle in den Nebel gezogen worden, als hätten die Götter sie von Deck gepflückt.“</DefaultText>
+„Alle wurden in den Nebel gezogen, als hätten die Götter sie vom Deck gepflückt.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -80,8 +80,8 @@
       <ID>13</ID>
       <DefaultText>„Ich habe meine Besatzung verloren – nur noch ich und der Bootsmann sind übrig. Und trotzdem hört uns niemand zu.“
 
-„Weder die Königin noch die Handelsgesellschaften … Sind zu beschäftigt damit, sich gegenseitig zu bekriegen, als dass sie einem ruderlosen Kapitän ihr Ohr leihen würden.“</DefaultText>
-      <FemaleText />
+„Weder die Königin noch die Handelsgesellschaften … Sie sind zu beschäftigt damit, sich gegenseitig zu bekriegen, als dass sie einem ruderlosen Kapitän Gehör schenken würden.“</DefaultText>
+      <FemaleText /> 
     </Entry>
     <Entry>
       <ID>14</ID>

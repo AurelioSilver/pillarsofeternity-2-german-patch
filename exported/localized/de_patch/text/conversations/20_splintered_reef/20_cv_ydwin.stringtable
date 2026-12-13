@@ -72,7 +72,7 @@ Tekēhu hebt eine Hand, um sein Grinsen zu verbergen.</DefaultText>
     </Entry>
     <Entry>
       <ID>23</ID>
-      <DefaultText>„Wenn ich dich erwische, dass du an meiner Laterne knabberst, dann bringe ich dich um, bis zu tot bist. Richtig tot.“</DefaultText>
+      <DefaultText>„Wenn ich dich dabei erwische, wie du an meiner Laterne knabberst, bist du sowas von tot. Wirklich mausetot.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -218,7 +218,7 @@ Sie lächelt schüchtern und sagt nichts weiter.</DefaultText>
     </Entry>
     <Entry>
       <ID>80</ID>
-      <DefaultText>„Ich weiß jetzt schon, dass wir beste Freundinnen sein werden.“ Xoti streckt ihre Hand aus, um Ydwins enthusiastisch zu schütteln.</DefaultText>
+      <DefaultText>„Ich weiß jetzt schon, dass wir beste Freundinnen sein werden.“ Xoti streckt begeistert die Hand aus, um Ydwin die Hand zu schütteln.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
