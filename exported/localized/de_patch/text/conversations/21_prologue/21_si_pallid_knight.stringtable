@@ -6,7 +6,7 @@
   <Entries>
     <Entry>
       <ID>1</ID>
-      <DefaultText>„Gut. Willkommen im &lt;link="glossary://GlossaryEntry_Beyond"&gt;Jenseits&lt;/link&gt; Ich bin Berath. Zumindest eine Hälfte.“
+      <DefaultText>„Gut. Willkommen im &lt;link="glossary://GlossaryEntry_Beyond"&gt;Jenseits&lt;/link&gt;. Ich bin Berath. Zumindest eine Hälfte.“
 
 Sie zeigt mit einem Finger in die Richtung des Zwergs, der dich hierhergeführt hat. Auch wenn die Bewegung geringfügig ist, so quietscht ihr Handschuh wie ein rostiges Scharnier.</DefaultText>
       <FemaleText />
@@ -18,7 +18,7 @@ Sie zeigt mit einem Finger in die Richtung des Zwergs, der dich hierhergeführt 
     </Entry>
     <Entry>
       <ID>4</ID>
-      <DefaultText>„Deine Begegnung mit dem Göttlichen hat dich deiner Kräfte entledigt, deine Erinnerungen zerbrochen. Sieh dir diese Karten an. Sie repräsentieren die Ströme deines Lebens. Du allein weißt am besten, wie sie geflossen sind. Arrangiere sie so, damit sie zu dem passen, an das du dich erinnerst.“</DefaultText>
+      <DefaultText>„Deine Begegnung mit dem Göttlichen hat dich deiner Kräfte entledigt, deine Erinnerungen zerbrochen. Sieh dir diese Karten an. Sie repräsentieren die Ströme deines Lebens. Du allein weißt am besten, wie sie geflossen sind. Ordne sie so an, dass sie zu deinen Erinnerungen passen.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -38,9 +38,9 @@ Sie zeigt mit einem Finger in die Richtung des Zwergs, der dich hierhergeführt 
     </Entry>
     <Entry>
       <ID>20</ID>
-      <DefaultText>„Bevor du nach Eora als mein Herold zurückkehrst, musst du dich erinnern, wer du warst, an das letzte Wispern des Lebens im Tod.“
+      <DefaultText>„Bevor du als mein Herold nach Eora zurückkehrst, musst du dich daran erinnern, wer du warst – an den letzten Hauch des Lebens im Tod.“
 
-Einen Moment lang verdunkeln sich ihre Augenhöhlen, es sieht so aus, als würden dich die Löcher eines Totenkopfes ansehen.</DefaultText>
+Einen Moment lang verdunkeln sich ihre Augenhöhlen, sodass dich die leeren Höhlen eines Totenschädels anzustarren scheinen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -135,7 +135,7 @@ Ihre Fingerspitzen werden langsam von der Karte weggezogen, sie knarren leicht, 
     </Entry>
     <Entry>
       <ID>40</ID>
-      <DefaultText>„Das Wesen, das Od Nuas Statue unterhalb deiner Burg eingenommen hatte, war der ‚tote Gott‘, Eothas. Wir sind uns dessen sicher. Was wir nicht wissen, ist welche Absicht er verfolgt.“</DefaultText>
+      <DefaultText>„Das Wesen, das Od Nuas Statue unterhalb deiner Burg eingenommen hatte, war der ‚tote Gott‘, Eothas. Wir sind uns dessen sicher. Was wir nicht wissen, ist, welche Absicht er verfolgt.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -145,7 +145,7 @@ Ihre Fingerspitzen werden langsam von der Karte weggezogen, sie knarren leicht, 
     </Entry>
     <Entry>
       <ID>42</ID>
-      <DefaultText>„Du und er sind immer noch verbunden. Er hat einen Körper gewählt, der aus lebendigem Adra besteht, der mit der Kraft tausender Seelen durchwachsen ist – inklusive der deinen. Es sollte einem erfahrenen Wächter keine großen Schwierigkeiten machen, ihn zu finden.“</DefaultText>
+      <DefaultText>„Du und er sind immer noch verbunden. Er hat einen Körper aus lebendigem Adra gewählt, der von der Kraft Tausender Seelen durchströmt wird – inklusive der deinen. Für einen erfahrenen Wächter sollte es nicht schwierig sein, ihn zu finden.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -223,7 +223,7 @@ Die Illustration zeigt ein großes Holzrad. Einige Seelen klammern sich an die S
     </Entry>
     <Entry>
       <ID>57</ID>
-      <DefaultText>„Bedauernswert. Dies erweist sich als schwieriger ohne jemanden mit deinen einzigartigen Talenten und Umständen.“
+      <DefaultText>„Bedauernswert. Ohne jemanden mit deinen einzigartigen Fähigkeiten und unter deinen besonderen Umständen wird sich das als deutlich schwieriger erweisen.“
 
 Sie erhebt ihre behandschuhte Hand und macht eine Geste hin zum Zwerg, der am Rand des Geschehens wartet.</DefaultText>
       <FemaleText />
@@ -245,7 +245,7 @@ Sie erhebt ihre behandschuhte Hand und macht eine Geste hin zum Zwerg, der am Ra
     </Entry>
     <Entry>
       <ID>61</ID>
-      <DefaultText>„Ihre Seelen verbleiben noch in Eothas. Du hast die Macht, sie zu retten. Diene mir, und ich werde dich in deinen Körper zurückschicken. Oder tue es nicht und kehre zum Rad zurück.“</DefaultText>
+      <DefaultText>„Ihre Seelen verweilen noch immer in Eothas. Du hast die Macht, sie zu retten. Diene mir, und ich werde dich in deinen Körper zurückschicken. Oder tue es nicht, und kehre zum Rad zurück.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -304,7 +304,7 @@ Die Dunkelheit verharrt dort, der Schmerz lässt jedoch nach und verschwindet na
     </Entry>
     <Entry>
       <ID>73</ID>
-      <DefaultText>„Ein Glockenspiel. Fürchte dich nicht, Herold. Es wird dich nicht verletzen, sofern du dich nicht entschließt, meine Pläne zu durchkreuzen. Ich vertraue darauf, dass es nicht soweit kommt.“
+      <DefaultText>„Ein Glockenspiel. Fürchte dich nicht, Herold. Es wird dich nicht verletzen, sofern du dich nicht entschließt, meine Pläne zu durchkreuzen. Ich vertraue darauf, dass es nicht so weit kommt.“
 
 Ihre behandschuhte Hand winkt dem Zwerg, der in der Nähe wartet.</DefaultText>
       <FemaleText />
@@ -321,7 +321,7 @@ Ihre behandschuhte Hand winkt dem Zwerg, der in der Nähe wartet.</DefaultText>
     </Entry>
     <Entry>
       <ID>78</ID>
-      <DefaultText>„Es scheint, als hättest du dann auch Probleme mit deinem Gedächtnis, als du entschlossen hattest, mir einen ähnlichen Schwur zu leisten.“</DefaultText>
+      <DefaultText>„Es scheint, als hättest du damals auch Probleme mit deinem Gedächtnis gehabt, als du beschlossen hast, mir einen ähnlichen Schwur zu leisten.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -355,7 +355,7 @@ Die Haut ihres Gesichts strafft sich, als sich ihre Mundwinkel zu einem makabere
       <ID>84</ID>
       <DefaultText>„Später wird die Zeit kommen, sich damit zu befassen.“
 
-Ihre schwarzen Augen starren durch dich hindurch ohne zu blinzeln, der Moment zieht sich, eine unbequeme Stimmung kommt auf.</DefaultText>
+Ihre schwarzen Augen starren, ohne zu blinzeln, unablässig durch dich hindurch. Ein langer, unangenehmer Moment verstreicht.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -367,14 +367,14 @@ Ihre Augenhöhlen verfinstern sich für einen Moment, ein Totenkopf blitzt in de
     </Entry>
     <Entry>
       <ID>91</ID>
-      <DefaultText>„Diejenigen, die durch Eothas gefallen sind, sind immer noch in ihm gefangen. Wenn du ihnen nicht hilfst, wer tut es dann?“</DefaultText>
+      <DefaultText>„Jene, die auf Eothas' Pfad gefallen sind, sind noch immer in ihm gefangen. Wenn du ihnen nicht hilfst, wer dann?“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>92</ID>
       <DefaultText>„Du bist ein Leuchtfeuer für alle Verlorenen, Wächter. Deine Seele strahlt so leuchtend für sie wie Adra selbst.“
 
-Einen Moment lang blitzt etwas in der Dunkelheit ihrer Augen auf, eine schnelle Erinnerung an etwas Wunderbares.</DefaultText>
+Einen Moment lang blitzt etwas in der Dunkelheit ihrer Augen auf – eine flüchtige Erinnerung an etwas Wunderbares.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
