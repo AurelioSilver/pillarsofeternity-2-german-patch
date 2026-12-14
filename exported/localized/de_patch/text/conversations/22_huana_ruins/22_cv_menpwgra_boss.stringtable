@@ -57,7 +57,7 @@ Ein Geruch der Fäulnis hängt über der Mênpŵgra. Sie zeigt mit einem krummen
     </Entry>
     <Entry>
       <ID>22</ID>
-      <DefaultText>Sie schürzt ihr Lippen und streckt knochige Ausstülpungen hervor, die vage an Zähne erinnern.</DefaultText>
+      <DefaultText>Sie zieht die Lippen zurück und zeigt knochige Auswüchse, die entfernt an Zähne erinnern.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -72,7 +72,7 @@ Ein Geruch der Fäulnis hängt über der Mênpŵgra. Sie zeigt mit einem krummen
     </Entry>
     <Entry>
       <ID>27</ID>
-      <DefaultText>„Der Hain ist unsere Wache! Es sind du und der Rest von Eora, der verfault!“</DefaultText>
+      <DefaultText>„Der Hain ist unsere Wacht! Du und der Rest Eoras, ihr seid es, die verfaulen!“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -121,7 +121,7 @@ Als sie ihre Hand zurückzieht, sind ihre Finger schwarz vor fauligem Saft.</Def
       <ID>55</ID>
       <DefaultText>„Deine tröstlichen LÜGEN sind hier nicht willkommen. Wir haben unsere Wurzeln niedergelegt, als der Archipel weich und ungeformt war. Jetzt sind wir &lt;i&gt;Perfektion.&lt;/i&gt;“
 
-Ihr Augen verengen sich, sie sind voller Hass und Ablehnung.</DefaultText>
+Ihre Augen verengen sich, und ihr Blick ist voller Hass und Ablehnung.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -172,7 +172,7 @@ Sie gestikuliert in Richtung des Hohlraums in ihrem Baum und schielt die Rinde a
     </Entry>
     <Entry>
       <ID>65</ID>
-      <DefaultText>„Die Arroganz der Gestandenen haben das Todesfeuer einmal zerschmettert. Wir haben uns an die Fäule, für die ihr steht, angepasst!“</DefaultText>
+      <DefaultText>„Die Arroganz der Gestandenen hat das Todesfeuer einst zerschmettert. Wir haben uns an die Fäule angepasst, für die ihr steht!“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -319,7 +319,7 @@ Sie sieht sich die verrottete Erde an und blinzelt.</DefaultText>
     </Entry>
     <Entry>
       <ID>112</ID>
-      <DefaultText>Ihre Augen verengen sich zu Schlitzen und sie zeigt zu den Bäumen.</DefaultText>
+      <DefaultText>Ihre Augen verengen sich zu Schlitzen und sie zeigt auf den Baum.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -356,7 +356,7 @@ Sie breitet beide Arme aus und lässt einen hohen Ruf ertönen. Reben lösen sic
     </Entry>
     <Entry>
       <ID>121</ID>
-      <DefaultText>[Angreifen] „Versuche, keinen Saft auf mich zu bluten. Der lässt sich unmöglich abwaschen.“</DefaultText>
+      <DefaultText>[Angreifen] „Blute mich bloß nicht mit deinem Saft voll. Der lässt sich unmöglich abwaschen.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -366,12 +366,12 @@ Sie breitet beide Arme aus und lässt einen hohen Ruf ertönen. Reben lösen sic
     </Entry>
     <Entry>
       <ID>125</ID>
-      <DefaultText>„Hm. Dann werden wir dir deinem Geplapper LAUSCHEN… fürs Erste.“ Sie kneift ihre Augen zusammen und wartet, sie schwankt wie eine Weide und reibt ihre trockenen Finger zusammen wie Zündholz.</DefaultText>
+      <DefaultText>„Hm. Dann werden wir deinem Geplapper LAUSCHEN … fürs Erste.“ Sie kneift ihre Augen zusammen und wartet. Dabei schwankt sie wie eine Weide und reibt ihre trockenen Finger aneinander wie Zunder.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>126</ID>
-      <DefaultText>„Dein Land verfault und das gleiche geschieht mit deinem Geist. Ist es möglich, dich zu heilen?“</DefaultText>
+      <DefaultText>„Dein Land ist verdorben, und dein Geist ebenso. Ist es möglich, dich zu heilen?“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -496,7 +496,7 @@ Sie breitet beide Arme aus und lässt einen hohen Ruf ertönen. Reben lösen sic
     </Entry>
     <Entry>
       <ID>161</ID>
-      <DefaultText>„Pah! Du bist blind für die Harmonie unseres Hain, Fremder!“</DefaultText>
+      <DefaultText>„Pah! Du bist blind für die Harmonie unseres Hains, Fremder!“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -636,7 +636,7 @@ Ein schwarzer Käfer kriecht aus ihren lüstern wirkenden Kiefern und in die ver
       <ID>203</ID>
       <DefaultText>„Kannst du nicht?“
 
-Ihr Mund öffnet sich zu einem schiefen Grinsen, als Verrücktheit und Hunger ihr Bisschen auftauchenden Verstandes auslöschen. Schwarzer Saft tropft an ihren Augen wie frische Tränen herunter.</DefaultText>
+Ihr Mund öffnet sich zu einem schiefen Grinsen, während Wahnsinn und Hunger den kurzen Anflug von Vernunft verdrängen. Schwarzer Saft tropft wie frische Tränen aus ihren Augen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -689,9 +689,9 @@ Sie fährt mit ihrem Zeigefinger durch die Rinnsale verfaultem Saft, der an ihre
       <ID>213</ID>
       <DefaultText>„Für das Heilen meiner Töchter und das Wiederherstellen meines Verstandes ernenne ich dich zum Freund des Hains.“
 
-Nach unten lehnend berührt sie mit ihrem Daumen deine Stirn und schließt die Augen.
+Sie beugt sich zu dir hinunter, berührt mit dem Daumen deine Stirn und schließt die Augen.
 
-Dir ist einen Moment lang schwindelig, aber das Gefühl ist so schnell wieder weg, wie es gekommen war.</DefaultText>
+Dir ist einen Moment lang schwindelig, doch das Gefühl vergeht so schnell, wie es gekommen ist.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

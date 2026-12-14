@@ -11,7 +11,7 @@
     </Entry>
     <Entry>
       <ID>2</ID>
-      <DefaultText>„Complanca … h-hilf mir!“ Dornenbedeckte Reben umschlingen diese vailianische Frau und quetschen sie immer mehr in einer tödlichen Umarmung ein.</DefaultText>
+      <DefaultText>„Complanca … h-hilf mir!“ Dornenbedeckte Reben umschlingen diese vailianische Frau und ziehen sich in einer tödlichen Umarmung immer enger um sie.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -61,7 +61,7 @@
     </Entry>
     <Entry>
       <ID>31</ID>
-      <DefaultText>„V-Vielen Dank. Es ist nur … Ich weiß nicht, wie wir das schaffen sollen …“ Sie zerrt an dem verwirrten Knoten aus Vegetation.</DefaultText>
+      <DefaultText>„V-Vielen Dank. Es ist nur … Ich weiß nicht, wie wir das schaffen sollen …“ Sie zerrt an dem verworrenen Geflecht aus Pflanzen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -106,7 +106,7 @@
     </Entry>
     <Entry>
       <ID>44</ID>
-      <DefaultText>„Ac, Casità! Wir sehen uns an Bord.“ Baltia salutiert schnell und zackig und schafft es, ein schmerzhaftes, aber echtes Grinsen sehen zu lassen.</DefaultText>
+      <DefaultText>„Ac, Casità! Wir sehen uns an Bord.“ Baltia salutiert zackig und bringt trotz ihrer Schmerzen ein echtes Grinsen zustande.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -131,7 +131,7 @@
     </Entry>
     <Entry>
       <ID>49</ID>
-      <DefaultText>„Ac, vielleicht. Diese Rebe quetscht mich so hart, dass es ohnehin schon unerträglich ist – Ich brauche jede Hilfe, die ich bekommen kann.“ Sie bietet dir ein ermutigendes Nicken an.</DefaultText>
+      <DefaultText>„Ac, vielleicht. Diese Rebe quetscht mich so stark, dass es ohnehin kaum auszuhalten ist. Ich brauche jede Hilfe, die ich bekommen kann.“ Sie bietet dir ein ermutigendes Nicken an.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -300,7 +300,7 @@ Binnen kürzester Zeit werden ihre Schreie immer erstickter und verstummen schli
     </Entry>
     <Entry>
       <ID>149</ID>
-      <DefaultText>„Und was schlägst du vor, was sollen wir mit dieser … verrotteten Königin anstellen?“</DefaultText>
+      <DefaultText>„Und was schlägst du vor? Was soll ich wegen dieser … verrotteten Königin unternehmen?“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -385,7 +385,7 @@ Binnen kürzester Zeit werden ihre Schreie immer erstickter und verstummen schli
     </Entry>
     <Entry>
       <ID>169</ID>
-      <DefaultText>„Nicht unbedingt. Aber es wäre ein netter Schmuck für das Hauptquartier der Gesellschaft gewesen.“ Ihre Mundwinkel zucken in einem nachdenklichen Lächeln.</DefaultText>
+      <DefaultText>„Nicht unbedingt. Aber es wäre ein hübscher Schreibtisch für das Hauptquartier der Gesellschaft geworden.“ Ihr Mundwinkel zuckt zu einem unwillkürlichen Lächeln.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -447,7 +447,7 @@ Sie beißt die Zähne zusammen, stemmt sich gegen die Ranken und versucht, genü
     </Entry>
     <Entry>
       <ID>201</ID>
-      <DefaultText>„Unser Schiff ist an der anderen Seite der Insel gelandet, aber … Ich bin der letzte der Mannschaft. Allein kann ich nicht segeln.“</DefaultText>
+      <DefaultText>„Unser Schiff ist auf der anderen Seite der Insel gelandet, aber … ich bin der Letzte der Mannschaft. Allein kann ich nicht segeln.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -563,19 +563,19 @@ Baltia blinzelt ihn einfach an.</DefaultText>
     </Entry>
     <Entry>
       <ID>229</ID>
-      <DefaultText>Die Ranken sind glitschig durch eine warme Substanz, die eher wie Verdauungssäfte und nicht wie Pflanzensäfte wirken. Derzeit sind sie zu sehr damit beschäftigt, Baltia dazu zu bezwingen, als auf dich zu achten.</DefaultText>
+      <DefaultText>Die Ranken sind glitschig von einer warmen Substanz, die sich eher wie Verdauungssäfte anfühlt als wie Pflanzensaft. Im Moment sind sie zu sehr damit beschäftigt, Baltia festzuhalten, um auf dich zu achten.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>230</ID>
       <DefaultText>Du spürst, wie die Anwesenheit der Verrotteten Dame zurückweicht. Durch deine Berührung wird der Ranke klar, dass ihre Herrin weg ist.
 
-Eine Mischung aus Leid und Erleichterung liebkost deinen Geist bevor sie schwindet.</DefaultText>
+Eine Mischung aus Leid und Erleichterung liebkost deinen Geist, bevor sie schwindet.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>231</ID>
-      <DefaultText>Von überall im Dschungel hörst du Flüstern. Die Natur ist hier wie ein uraltes Echo. Etwas Altes und Mächtiges hat es ersetzt, und was geblieben ist, schließt sich um jedem Störenfried wie eine festzupackende Faust.
+      <DefaultText>Von überall im Dschungel hörst du Flüstern. Die Natur fühlt sich hier an wie ein uraltes Echo. Etwas Altes und Mächtiges hat ihren Platz eingenommen, und was übrig geblieben ist, schließt sich wie eine eiserne Faust um jeden, der es stört.
 
 Baltia schaut dich hoffnungsvoll an.</DefaultText>
       <FemaleText />

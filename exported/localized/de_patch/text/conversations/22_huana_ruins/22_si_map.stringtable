@@ -85,7 +85,7 @@ Mit gerunzelter Stirn betrachtet Serafen den erhobenen Stein und kratzt sich am 
     </Entry>
     <Entry>
       <ID>34</ID>
-      <DefaultText>Mit Wucht senkst du den Stein herab. Er trifft auf die Scheibe, die in der Mitte auseinander splittert. Etwas, das darin verborgen war, schlüpft heraus und macht sich eilig davon.</DefaultText>
+      <DefaultText>Mit Wucht senkst du den Stein herab und reißt damit einen gewaltigen Spalt in das Mauerwerk. Etwas im Inneren löst sich und stürzt in die Tiefe.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -95,7 +95,7 @@ Mit gerunzelter Stirn betrachtet Serafen den erhobenen Stein und kratzt sich am 
     </Entry>
     <Entry>
       <ID>37</ID>
-      <DefaultText>Die Navigationskarte ist in ihrem derzeitigen Zustand weder zu erkennen, noch zu gebrauchen. Ihre Geheimnisse sind sicher.</DefaultText>
+      <DefaultText>Die Navigationskarte ist in ihrem derzeitigen Zustand weder zu erkennen noch zu gebrauchen. Ihre Geheimnisse sind sicher.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -105,7 +105,7 @@ Mit gerunzelter Stirn betrachtet Serafen den erhobenen Stein und kratzt sich am 
     </Entry>
     <Entry>
       <ID>40</ID>
-      <DefaultText>Die Navigationskarte ist zerstört. Was einst an die Lage der Insel erinnerte, ist jetzt nur noch eine bedeutungslose Zusammenstellung von vagen, zufälligen Symbolen.</DefaultText>
+      <DefaultText>Die Navigationskarte wurde zerstört. Was einst einer Anordnung von Inseln ähnelte, ist jetzt nur noch eine bedeutungslose Ansammlung vager, zufälliger Symbole.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -594,7 +594,7 @@ Es folgt eine lange Stille. Unruhig fragst du dich, ob du auch wirklich die korr
     </Entry>
     <Entry>
       <ID>355</ID>
-      <DefaultText>Etwas an der Insel zieht deine Aufmerksamkeit auf sich. Die Runen, die rundherum eingraviert wurden, sind ganz besonders sorgfältig ausgeformt, und jede Maßangabe nutzt diese Insel als Ausgangspunkt.</DefaultText>
+      <DefaultText>Etwas an der Insel weckt deine Aufmerksamkeit. Die Runen rund um die Insel sind besonders kunstvoll ausgearbeitet, und alle Maße beziehen sich auf sie als Ausgangspunkt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

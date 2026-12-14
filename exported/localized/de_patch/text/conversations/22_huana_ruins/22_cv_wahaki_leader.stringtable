@@ -53,7 +53,7 @@ Er öffnet den Mund weit und gähnt lange und laut.</DefaultText>
     </Entry>
     <Entry>
       <ID>17</ID>
-      <DefaultText>„Anscheinend hast du es darauf angelegt, dass die Insel uns unsere Arbeit abnimmt.“ Er senkt den Speer und gestikuliert seufzend den anderen, es ihm nachzutun.</DefaultText>
+      <DefaultText>„Anscheinend hast du es darauf angelegt, dass die Insel uns unsere Arbeit abnimmt.“ Er senkt seinen Speer, seufzt und deutet den anderen an, es ihm gleichzutun.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -102,7 +102,7 @@ Trotz seiner angriffslustigen Worte ist deutlich zu bemerken, dass den Wahaki-Kr
     </Entry>
     <Entry>
       <ID>28</ID>
-      <DefaultText>„Du kannst auf Motare o Kōzi nichts zu erledigen haben. Verschwinde, bevor ich deine Knochen an den Dschungel verfüttere!“ Mit einer abweisenden Handbewegung deutet er zurück auf dein Schiff.</DefaultText>
+      <DefaultText>„Du hast auf Motare o Kōzi nichts zu suchen. Verschwinde, bevor ich deine Knochen an den Dschungel verfüttere!“ Mit einer abweisenden Handbewegung deutet er zurück auf dein Schiff.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -122,7 +122,7 @@ Trotz seiner angriffslustigen Worte ist deutlich zu bemerken, dass den Wahaki-Kr
     </Entry>
     <Entry>
       <ID>32</ID>
-      <DefaultText>„Und wenn ich dich dafür an deinen Ohren hinaus schleifen muss – ich werde es tun. Diese Insel steht unter dem Schutz der Wahaki.“</DefaultText>
+      <DefaultText>„Und wenn ich dich dafür an deinen Ohren hinausschleifen muss – ich werde es tun. Diese Insel steht unter dem Schutz der Wahaki.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

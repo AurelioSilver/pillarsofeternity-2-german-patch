@@ -172,7 +172,7 @@ Heilende Magie ist in dem alten Wald entflammt.</DefaultText>
     </Entry>
     <Entry>
       <ID>33</ID>
-      <DefaultText>Heißer, zähflüssiger Saft läuft über deine Hand. Das Leben des alten Baumes schreit vor Schmerz, und fleht, dass du seinen Ruf hörst.
+      <DefaultText>Heißer, zähflüssiger Saft läuft über deine Hand. Das Leben des alten Baumes schreit vor Schmerz und fleht dich an, seinen Ruf zu erhören.
 
 Du glaubst, dass du den Baum von seinem Verderben im Inneren befreien kannst, aber das wird viel Kraft und Konzentration erfordern.</DefaultText>
       <FemaleText />
@@ -191,7 +191,7 @@ Du glaubst, dass du den Baum von seinem Verderben im Inneren befreien kannst, ab
       <ID>36</ID>
       <DefaultText>Dein Stab zuckt reflexartig in deiner Hand, das Holz fühlt sich plötzlich warm an und strotzt vor spitzen Dornen.
 
-Das Rückgrat des grünen Dickichts des grünen Dickichts pulsiert in einem gespenstischen weißen Licht, und zittert, als du es nah an den Baum hältst.</DefaultText>
+Das Rückgrat des grünen Dickichts pulsiert in einem gespenstischen weißen Licht, und zittert, als du es nah an den Baum hältst.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

@@ -86,12 +86,12 @@
     </Entry>
     <Entry>
       <ID>20</ID>
-      <DefaultText>„Als die Gestandenen die Götter erzürnten, breitete sich eine Fäule an ihren Händen aus. Mutter hat nur an unser Überleben gedacht.“</DefaultText>
+      <DefaultText>„Als die Gestandenen die Götter erzürnten, breitete sich eine Fäule in ihren Ländern aus. Mutter dachte nur an unser Überleben.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>21</ID>
-      <DefaultText>„Feuer, Asche und Wellen so hoch wie der Mond haben das Todesfeuer geplagt. Mutter … hat uns verschlungen, damit wir es aushalten können.“</DefaultText>
+      <DefaultText>„Feuer, Asche und Wellen so hoch wie der Mond haben das Todesfeuer geplagt. Mutter … hat uns verformt, damit wir standhalten konnten.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -137,7 +137,7 @@ Sie schließt die Augen und konzentriert sich. Der Dschungel um dich herum wird 
       <ID>30</ID>
       <DefaultText>„Unsere Mutter ist krank. Vielleicht sogar unheilbar krank, ich weiß es nicht. Aber du musst sie aufhalten.“
 
-Meine Schwestern und ich können dir in den kommenden Bemühungen helfen. „Verleihe anderen deine heilende Hand.“</DefaultText>
+„Meine Schwestern und ich können dich bei dem, was noch bevorsteht, unterstützen. Verleihe den anderen deine heilende Hand.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

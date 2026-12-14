@@ -6,7 +6,7 @@
   <Entries>
     <Entry>
       <ID>1</ID>
-      <DefaultText>Von dem Baum tropft ein dicker, zähflüssiger Sanft, von dem ein widerlicher Gestank ausgeht. Du siehst in der Rinde die Glieder toter Gestandener, vollkommen ausgesaugt, bis auf die Knochen.</DefaultText>
+      <DefaultText>Von dem Baum tropft ein dicker, zähflüssiger Saft, von dem ein widerlicher Gestank ausgeht. Du siehst in der Rinde die Glieder toter Gestandener, vollkommen ausgesaugt, bis auf die Knochen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -189,7 +189,7 @@ Du glaubst, dass du den Baum von seinem Verderben im Inneren befreien kannst, ab
       <ID>48</ID>
       <DefaultText>Dein Stab zuckt reflexartig in deiner Hand, das Holz fühlt sich plötzlich warm an und strotzt vor spitzen Dornen.
 
-Das Rückgrat des grünen Dickichts des grünen Dickichts pulsiert in einem gespenstischen weißen Licht, und zittert, als du es nah an den Baum hältst.</DefaultText>
+Das Rückgrat des grünen Dickichts pulsiert in einem gespenstischen weißen Licht, und zittert, als du es nah an den Baum hältst.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
