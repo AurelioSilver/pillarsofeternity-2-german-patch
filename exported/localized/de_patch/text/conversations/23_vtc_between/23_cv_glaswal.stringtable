@@ -35,7 +35,7 @@ Glasvahls langes Antlitz strahlt eine Ruhe aus, wie sie den meisten Sterblichen 
     </Entry>
     <Entry>
       <ID>7</ID>
-      <DefaultText>„Ich erwarte mein finales Ende mit heiligster Eifrigkeit. Endlich Ruhe, ohne die Qual einer Seele oder der Gefahr einer Wiedergeburt.“
+      <DefaultText>„Ich erwarte mein finales Ende mit heiligster Eifrigkeit. Endlich Ruhe, ohne die Qual einer Seele oder die Gefahr einer Wiedergeburt.“
 
 „Perfekte Einheit und Freiheit. Für immer.“
 
@@ -79,8 +79,8 @@ Seine blutleeren Lippen kräuseln sich zu einem wissenden Lächeln, als würde e
     </Entry>
     <Entry>
       <ID>15</ID>
-      <DefaultText>„Du könntest bleiben, Wächter. Bleibe und erwarte das Vergessen mit mir. Es wird sicherlich schön sein.“ Glasvahls Stimme wieder leise, fast schnurrt er.</DefaultText>
-      <FemaleText>„Du könntest bleiben, Wächterin. Bleibe und erwarte das Vergessen mit mir. Es wird sicherlich schön sein.“ Glasvahls Stimme wieder leise, fast schnurrt er.</FemaleText>
+      <DefaultText>„Du könntest bleiben, Wächter. Bleib und erwarte das Vergessen mit mir. Es wird sicherlich schön sein.“ Glasvahls Stimme wird leiser, fast wie ein Schnurren.</DefaultText>
+      <FemaleText>„Du könntest bleiben, Wächterin. Bleib und erwarte das Vergessen mit mir. Es wird sicherlich schön sein.“  Glasvahls Stimme wird leiser, fast wie ein Schnurren.</FemaleText>
     </Entry>
     <Entry>
       <ID>16</ID>
@@ -89,7 +89,7 @@ Seine blutleeren Lippen kräuseln sich zu einem wissenden Lächeln, als würde e
     </Entry>
     <Entry>
       <ID>17</ID>
-      <DefaultText>„Ich mag es vielleicht einst gemacht haben, als wir uns das erste Mal trafen, aber es war Rymrgands eigene Hand, die mich in die Welt geschickt hat, durch die du jetzt wandelst.“ Er schüttelt den Kopf und lächelt nur noch breiter, man sieht seine knochenweißen Zähne.</DefaultText>
+      <DefaultText>„Das mag einst so gewesen sein, als wir uns zum ersten Mal begegneten, doch es war Rymrgands eigene Hand, die mich in das Reich geleitet hat, durch das du nun wandelst.“ Er schüttelt den Kopf und lächelt nur noch breiter, wobei er knochenweiße Zähne entblößt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -104,10 +104,10 @@ Seine blutleeren Lippen kräuseln sich zu einem wissenden Lächeln, als würde e
     </Entry>
     <Entry>
       <ID>20</ID>
-      <DefaultText>„Ich fühle die Entropie der Kräfte in mir arbeiten, Wächter. Meine Zeit ist nahe.“ In seinen Worten liegt Staunen. Staunen und ein bisschen Furcht.
+      <DefaultText>„Ich spüre, wie die Kräfte der Entropie in mir wirken, Wächter. Meine Zeit ist nahe.“ In seinen Worten liegt Staunen. Staunen und ein bisschen Furcht.
 
 Dann wird der Wind stärker und wächst sich zu einem heulenden Sturm aus. Glasvahl zittert, aber sein Lächeln lässt nie nach.</DefaultText>
-      <FemaleText>„Ich fühle die Entropie der Kräfte in mir arbeiten, Wächterin. Meine Zeit ist nahe.“ In seinen Worten liegt Staunen. Staunen und ein bisschen Furcht.
+      <FemaleText>„Ich spüre, wie die Kräfte der Entropie in mir wirken, Wächterin. Meine Zeit ist nahe.“ In seinen Worten liegt Staunen. Staunen und ein bisschen Furcht.
 
 Dann wird der Wind stärker und wächst sich zu einem heulenden Sturm aus. Glasvahl zittert, aber sein Lächeln lässt nie nach.</FemaleText>
     </Entry>

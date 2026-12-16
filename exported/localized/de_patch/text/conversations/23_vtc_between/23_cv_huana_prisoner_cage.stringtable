@@ -21,7 +21,7 @@
     </Entry>
     <Entry>
       <ID>4</ID>
-      <DefaultText>„Werden sie davon geleitet? Sei vorsichtig. Die Xaurips gehorchen jedem seiner Befehle!“</DefaultText>
+      <DefaultText>„Der führt sie also an? Sei vorsichtig. Die Xaurips gehorchen jedem seiner Befehle!“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -63,7 +63,7 @@ Die Biester haben meine Freunde bereits aus dem Käfig geholt. Ich mag mir nicht
     </Entry>
     <Entry>
       <ID>12</ID>
-      <DefaultText>„Ekera, wohl nicht ohne den Schlüssel. Noch werde ich ohne die anderen gehen. Ich kann sie nicht dem Tod überlassen.“</DefaultText>
+      <DefaultText>„Ekera, ohne den Schlüssel wohl kaum. Aber ohne die anderen gehe ich nicht. Ich kann sie nicht dem Tod überlassen.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -159,7 +159,7 @@ Ich möchte diesen Ort hinter mir lassen, und zwar schnell.“</DefaultText>
     </Entry>
     <Entry>
       <ID>32</ID>
-      <DefaultText>„Ich habe Kämpfen gehört. Bist du verletzt? Und was ist mit den anderen?“</DefaultText>
+      <DefaultText>„Ich habe Kampfgeräusche gehört. Bist du verletzt? Und was ist mit den anderen?“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -179,7 +179,7 @@ Ich möchte diesen Ort hinter mir lassen, und zwar schnell.“</DefaultText>
     </Entry>
     <Entry>
       <ID>36</ID>
-      <DefaultText>„Bleibe für den Moment, wo du bist.“</DefaultText>
+      <DefaultText>„Bleib für den Moment, wo du bist.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -199,7 +199,7 @@ Ich möchte diesen Ort hinter mir lassen, und zwar schnell.“</DefaultText>
     </Entry>
     <Entry>
       <ID>41</ID>
-      <DefaultText>„Ich habe mich um die Eoten gekümmert. Du darfst gehen.“</DefaultText>
+      <DefaultText>„Ich habe mich um den Eoten gekümmert. Du darfst gehen.“</DefaultText>
       <FemaleText />
     </Entry>
   </Entries>

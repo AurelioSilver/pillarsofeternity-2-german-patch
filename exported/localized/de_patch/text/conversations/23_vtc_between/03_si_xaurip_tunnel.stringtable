@@ -6,7 +6,7 @@
   <Entries>
     <Entry>
       <ID>1</ID>
-      <DefaultText>Als du dich in den Mund der Statue lehnst, erblickst du einen krude in die Erde und das Gestein gehauenen Tunnel.</DefaultText>
+      <DefaultText>Als du dich in den Mund der Statue lehnst, erblickst du einen grob ausgehobenen Tunnel aus Erde und Gestein.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -99,7 +99,7 @@ Kleine Lichtstrahlen von hoch oben beleuchten die Höhle und bringen das schwarz
     </Entry>
     <Entry>
       <ID>18</ID>
-      <DefaultText>Du bahnst dir langsam deinen Weg zurück durch den Tunnel. Es fällt dir schwer, auf der matschigen Rampe Halt finden.</DefaultText>
+      <DefaultText>Du bahnst dir langsam deinen Weg zurück durch den Tunnel. Es fällt dir schwer, auf der matschigen Rampe Halt zu finden.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -148,12 +148,12 @@ Nach Westen hin scheint der Tunnel schnell enger zu werden.</DefaultText>
     </Entry>
     <Entry>
       <ID>28</ID>
-      <DefaultText>Der Tunnel wird deutlich enger und zwingt dich dazu, zu kriechen und um jeden Zentimeter zu kämpfen.</DefaultText>
+      <DefaultText>Der Tunnel verengt sich erheblich und zwingt dich dazu, zu kriechen und um jeden Zentimeter zu kämpfen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>29</ID>
-      <DefaultText>Du kämpfst dich weiter nach vor. Als du dich durch den Ausgang des Tunnels ziehst, siehst du das schwache Leuchten von Fackeln.</DefaultText>
+      <DefaultText>Du kämpfst dich weiter nach vorn. Als du dich durch den Ausgang des Tunnels zwängst, siehst du das schwache Flackern von Fackellicht.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

@@ -11,7 +11,7 @@
     </Entry>
     <Entry>
       <ID>34</ID>
-      <DefaultText>Mit einem Blick meinst du zu erkennen, dass dieser Mann einer der Huana ist. Sein Gesicht nimmt einen betrübten Ausdruck an, als du dich näherst, und er sackt in seinen Fesseln zusammen, wobei er wiederholt Dankbarkeitsschwüre murmelt.</DefaultText>
+      <DefaultText>Auf den ersten Blick hältst du den Mann für einen der Huana. Sein Gesicht verzieht sich, als du dich ihm näherst, und er sackt in seinen Fesseln zusammen, während er immer wieder Worte der Dankbarkeit murmelt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -25,7 +25,7 @@ Bitte, hilf ihr. Ich … Ich glaube, ich muss mich übergeben.“</DefaultText>
       <ID>36</ID>
       <DefaultText>„Möge Ngati dich in ruhigere Gewässer geleiten.“
 
-Er wankt strauchelnd Richtung Eingang.</DefaultText>
+Er taumelt auf den Eingang zu.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -45,19 +45,19 @@ Er wankt strauchelnd Richtung Eingang.</DefaultText>
     </Entry>
     <Entry>
       <ID>40</ID>
-      <DefaultText>„Bleibe für den Moment, wo du bist.“</DefaultText>
+      <DefaultText>„Bleib vorerst hier.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>44</ID>
-      <DefaultText>„Bitte, schneide mich los! Lasse mich nicht hier zurück!“</DefaultText>
+      <DefaultText>„Bitte, schneide mich los! Lass mich nicht hier zurück!“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>50</ID>
       <DefaultText>„Ich glaubte meinen Augen nicht… Ekera, Ngati hat meine Gebete beantwortet.“
 
-Mit einem Blick meinst du zu erkennen, dass dieser Mann einer der Huana ist. Sein Gesicht nimmt einen betrübten Ausdruck an, als du dich näherst und er sackt in seinen Fesseln zusammen, wobei er wiederholt Dankbarkeitsschwüre murmelt.</DefaultText>
+Auf den ersten Blick hältst du den Mann für einen der Huana. Sein Gesicht verzieht sich, als du dich ihm näherst, und er sackt in seinen Fesseln zusammen, während er immer wieder Worte der Dankbarkeit murmelt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -72,7 +72,7 @@ Mit einem Blick meinst du zu erkennen, dass dieser Mann einer der Huana ist. Sei
     </Entry>
     <Entry>
       <ID>54</ID>
-      <DefaultText>„Du bist einer von diesen Rauatai? Vielleicht stimmt es dann doch, wenn sie sagen, dass sie uns schützen können.“</DefaultText>
+      <DefaultText>„Du gehörst zu jenen aus Rauatai? Vielleicht stimmt es dann doch, wenn sie sagen, dass sie uns schützen können.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -121,7 +121,7 @@ Der Mann reibt sich seine wundgescheuerten Handgelenke.</DefaultText>
     </Entry>
     <Entry>
       <ID>64</ID>
-      <DefaultText>„Und &lt;i&gt;dies&lt;/i&gt; betrachten die Beseeler als Wissenschaft? Ich bin nicht beeindruckt. Er verschränkt die Arme.“</DefaultText>
+      <DefaultText>„Und &lt;i&gt;das&lt;/i&gt; halten die Beseeler für Wissenschaft? Ich bin nicht beeindruckt. Er verschränkt die Arme.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -131,7 +131,7 @@ Der Mann reibt sich seine wundgescheuerten Handgelenke.</DefaultText>
     </Entry>
     <Entry>
       <ID>72</ID>
-      <DefaultText>„Bitte, schneide mich los! Lasse mich nicht hier zurück!“</DefaultText>
+      <DefaultText>„Bitte, schneide mich los! Lass mich nicht hier zurück!“</DefaultText>
       <FemaleText />
     </Entry>
   </Entries>
