@@ -67,12 +67,12 @@ Auch wenn du überlebst, lässt dich dieser Vorfall erschöpft zurück.</Default
       <ID>13</ID>
       <DefaultText>Deine Lungen brennen und dir wird schwarz vor Augen. Mit dem Mut der Verzweiflung sammelst du deine letzten verbliebenen Kräfte und schießt zur Oberfläche hoch.
 
-Du ziehst dich auf festes Land und hustet eklig schmeckendes Moorwasser hoch.</DefaultText>
+Du ziehst dich auf festes Land und hustest eklig schmeckendes Moorwasser hoch.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>14</ID>
-      <DefaultText>Mit Hilfe schafft es [Specified 0], sich auf trockenes Land zu rollen, wo [Specified 0] Moorwasser aushustet. Dank deines schnellen Zugreifens ist nichts weiter passiert, außer ein paar durchnässten Kleidern.</DefaultText>
+      <DefaultText>Mit deiner Hilfe erreicht [Specified 0] die Oberfläche, rollt sich ans trockene Ufer und hustet Moorwasser aus. Dank deiner schnellen Rettung bleibt [Specified 0] unverletzt, wenn auch durchnässt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -200,7 +200,7 @@ Einige angespannte Momente vergehen, dann steigt ein Schwall von Luftblasen an d
     </Entry>
     <Entry>
       <ID>53</ID>
-      <DefaultText>Der Mann starrt dich eine Weile an, bevor er spricht, seine Augenbrauen kräuseln sich. Dann knurrt er, mehr aus Verdruss als aus Zorn, und verschränkt die Arme.</DefaultText>
+      <DefaultText>Der Mann starrt dich eine Weile an, bevor er spricht, die Stirn in tiefe Falten gelegt. Dann knurrt er, mehr aus Verdruss als aus Zorn, und verschränkt die Arme.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -215,7 +215,7 @@ Einige angespannte Momente vergehen, dann steigt ein Schwall von Luftblasen an d
     </Entry>
     <Entry>
       <ID>56</ID>
-      <DefaultText>„Du bist einer von Galawain Berührter! Vergib mir, bitte – das wusste ich nicht. Natürlich kannst du durch diesen Sumpf reisen wie es dir beliebt, Gesegneter.“</DefaultText>
+      <DefaultText>„Du wurdest von Galawain berührt! Vergib mir, bitte – das wusste ich nicht. Natürlich kannst du durch diesen Sumpf reisen wie es dir beliebt, Gesegneter.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

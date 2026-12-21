@@ -8,7 +8,7 @@
       <ID>1</ID>
       <DefaultText>Sengend heiße Winde stürmen über die Sanddünen. Du versuchst, dein Gesicht vor dem Ansturm zu schützen, doch es hat wenig Sinn. Der Sand bohrt sich in jeden winzigen Spalt, den er finden kann.
 
-Vor dir erkennst du ein Gebäude oder so etwas.</DefaultText>
+Vor dir erkennst du ein Bauwerk.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -18,7 +18,7 @@ Vor dir erkennst du ein Gebäude oder so etwas.</DefaultText>
     </Entry>
     <Entry>
       <ID>5</ID>
-      <DefaultText>Von Nahem erkennst du, dass es die Ruinen eines uralten Gebäudes der Huana sind, vielleicht eines Tempels. Ein merkwürdiger Eingang führt zu einem mit Sand bedeckten Hügel.</DefaultText>
+      <DefaultText>Von Nahem erkennst du, dass es die Ruinen eines uralten Gebäudes der Huana sind, vielleicht eines Tempels. Ein verdeckter Eingang führt zu einem mit Sand bedeckten Hügel.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

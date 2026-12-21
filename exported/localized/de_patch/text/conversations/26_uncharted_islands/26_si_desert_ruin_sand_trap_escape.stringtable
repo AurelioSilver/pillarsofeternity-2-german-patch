@@ -81,7 +81,7 @@
     </Entry>
     <Entry>
       <ID>35</ID>
-      <DefaultText>Der Zauberspruch kracht gegen die Tür und umgibt sie mit einer zersetzenden Flüssigkeit, doch das ruft nur leichte Schäden an der Tür hervor.</DefaultText>
+      <DefaultText>Der Zauberspruch kracht gegen die Tür und überzieht sie mit einer ätzenden Flüssigkeit, doch sie wird nur leicht beschädigt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -173,7 +173,7 @@
       <ID>58</ID>
       <DefaultText>Du versuchst, die Bombe scharf zu machen, um sie zu werfen. Doch der Sand steigt zu schnell zu hoch. Du nimmst deinen letzten Atemzug. Dabei steht dir das enttäuschte Gesicht der bleichen Ritterin vor Augen.
 
-Du wirst lebendig begraben</DefaultText>
+Du wirst lebendig begraben.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -190,7 +190,7 @@ Du wirst lebendig begraben</DefaultText>
       <ID>61</ID>
       <DefaultText>Du versuchst, die Bombe scharf zu machen, um sie zu werfen. Doch der Sand steigt zu schnell zu hoch. Du nimmst deinen letzten Atemzug. Dabei steht dir das enttäuschte Gesicht der bleichen Ritterin vor Augen.
 
-Du wirst lebendig begraben</DefaultText>
+Du wirst lebendig begraben.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -207,7 +207,7 @@ Du wirst lebendig begraben</DefaultText>
       <ID>64</ID>
       <DefaultText>Du versuchst, die Bombe scharf zu machen, um sie zu werfen. Doch der Sand steigt zu schnell zu hoch. Du nimmst deinen letzten Atemzug. Dabei steht dir das enttäuschte Gesicht der bleichen Ritterin vor Augen.
 
-Du wirst lebendig begraben</DefaultText>
+Du wirst lebendig begraben.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -224,7 +224,7 @@ Du wirst lebendig begraben</DefaultText>
       <ID>67</ID>
       <DefaultText>Du versuchst, die Bombe scharf zu machen, um sie zu werfen. Doch der Sand steigt zu schnell zu hoch. Du nimmst deinen letzten Atemzug. Dabei steht dir das enttäuschte Gesicht der bleichen Ritterin vor Augen.
 
-Du wirst lebendig begraben</DefaultText>
+Du wirst lebendig begraben.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -239,14 +239,14 @@ Du wirst lebendig begraben</DefaultText>
     </Entry>
     <Entry>
       <ID>70</ID>
-      <DefaultText>[Specified 0] versucht, den Sand mit einem Zauberspruch zu belegen, doch er steigt zu schnell zu hoch. Du nimmst deinen letzten Atemzug. Dabei steht dir das enttäuschte Gesicht der bleichen Ritterin vor Augen.
+      <DefaultText>[Specified 0] versucht, den Zauberspruch zu wirken, doch der Sand steigt zu schnell zu hoch. Du nimmst deinen letzten Atemzug. Dabei steht dir das enttäuschte Gesicht der bleichen Ritterin vor Augen.
 
-Du wirst lebendig begraben</DefaultText>
+Du wirst lebendig begraben.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>71</ID>
-      <DefaultText>Es gelingt [Specified 0], den Sand mit einem Zauberspruch zu belegen, als er bereits bis auf Brusthöhe angestiegen ist.</DefaultText>
+      <DefaultText>[Specified 0] gelingt es, einen Zauberspruch zu wirken, während der Sand weiter bis auf Brusthöhe steigt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -260,7 +260,7 @@ Du wirst lebendig begraben</DefaultText>
 
 Der Sand steigt weiter an und bedeckt deinen Mund. Als du deinen letzten Atemzug nimmst, siehst du in deinem Geist das enttäuschte Gesicht der bleichen Ritterin vor dir.
 
-Du wirst lebendig begraben</DefaultText>
+Du wirst lebendig begraben.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -279,7 +279,7 @@ Du wirst lebendig begraben</DefaultText>
 
 Der Sand steigt weiter an, bedeckt deinen Mund. Du nimmst deinen letzten Atemzug. Dabei steht dir das enttäuschte Gesicht der bleichen Ritterin vor Augen.
 
-Du wirst lebendig begraben</DefaultText>
+Du wirst lebendig begraben.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -309,7 +309,7 @@ Du wirst lebendig begraben</DefaultText>
     </Entry>
     <Entry>
       <ID>82</ID>
-      <DefaultText>Die Explosion beschädigt kaum die Oberfläche der Tür, und hinterlässt nur einen kleinen schwarzen Fleck.</DefaultText>
+      <DefaultText>Die Explosion beschädigt kaum die Oberfläche der Tür und hinterlässt nur einen kleinen schwarzen Fleck.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -323,7 +323,7 @@ Du wirst lebendig begraben</DefaultText>
 
 Der Sand steigt weiter an, bedeckt deinen Mund. Als du deinen letzten Atemzug nimmst, siehst du in deinem Geist das enttäuschte Gesicht der Bleichen Ritterin vor dir.
 
-Du wirst lebendig begraben</DefaultText>
+Du wirst lebendig begraben.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -352,7 +352,7 @@ Du wirst lebendig begraben</DefaultText>
 
 Der Sand steigt weiter an, bedeckt deinen Mund. Als du deinen letzten Atemzug nimmst, siehst du in deinem Geist das enttäuschte Gesicht der Bleichen Ritterin vor dir.
 
-Du wirst lebendig begraben</DefaultText>
+Du wirst lebendig begraben.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

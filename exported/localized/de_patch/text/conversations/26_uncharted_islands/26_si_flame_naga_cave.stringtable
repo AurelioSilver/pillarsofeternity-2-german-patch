@@ -55,7 +55,7 @@ Der Nāga beginnt zu zischen und zaubert mit Bewegungen seiner Arme aus den Scha
     </Entry>
     <Entry>
       <ID>13</ID>
-      <DefaultText>Von diesem Berg hast du jetzt endgültig genug. Du kletterst auf demselben Weg wieder hinab, auf dem du aufgestiegen bist, und setzt seine Erkundung der Insel fort.</DefaultText>
+      <DefaultText>Von diesem Berg hast du jetzt endgültig genug. Du kletterst auf demselben Weg wieder hinab, auf dem du aufgestiegen bist, und setzt deine Erkundung der Insel fort.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -109,7 +109,7 @@ Der Nāga erblickt dich und weicht mit einem langgezogenen, schrillen &lt;i&gt;Z
     </Entry>
     <Entry>
       <ID>27</ID>
-      <DefaultText>[Sprengstoff auf die Bestie werfen.]</DefaultText>
+      <DefaultText>[Sprengstoff auf das Totem werfen.]</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -138,7 +138,7 @@ Ein schrilles Kreischen hallt über den Berghang.</DefaultText>
     </Entry>
     <Entry>
       <ID>32</ID>
-      <DefaultText>Du wirfst den Sprengstoff auf das Totem, aber du hast ihn nicht schnell genug geworfen, er explodiert noch in der Luft.
+      <DefaultText>Du wirfst den Sprengstoff auf das Totem, aber nicht schnell genug. Er explodiert noch in der Luft.
 
 Ein schrilles Kreischen hallt über den Berghang.</DefaultText>
       <FemaleText />
@@ -155,7 +155,7 @@ Ein schrilles Kreischen hallt über den Berghang.</DefaultText>
     </Entry>
     <Entry>
       <ID>36</ID>
-      <DefaultText>Du wirfst den Sprengstoff auf das Totem, aber du hast ihn nicht schnell genug geworfen, er explodiert noch in der Luft.
+      <DefaultText>[Specified 1] wirft den Sprengstoff auf das Totem, aber nicht schnell genug. Er explodiert noch in der Luft.
 
 Ein schrilles Kreischen hallt über den Berghang.</DefaultText>
       <FemaleText />

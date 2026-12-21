@@ -6,7 +6,7 @@
   <Entries>
     <Entry>
       <ID>1</ID>
-      <DefaultText>Die Statue von Woedica trägt in der Hand eine exquisit geformte Keule. Eine Anwesenheit in der Keule breitet sich aus und berührt deinen Verstand. Es ist dieselbe Anwesenheit, die du beim Betreten der Ruinen zuerst gespürt hast.</DefaultText>
+      <DefaultText>Die Statue von Woedica trägt in der Hand einen exquisit geformten Streitkolben. Eine Anwesenheit in dem Streitkolben breitet sich aus und berührt deinen Verstand. Es ist dieselbe Anwesenheit, die du beim Betreten der Ruinen zuerst gespürt hast.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -16,12 +16,12 @@
     </Entry>
     <Entry>
       <ID>3</ID>
-      <DefaultText>[Die Keule fortfahren lassen.]</DefaultText>
+      <DefaultText>[Den Streitkolben fortfahren lassen.]</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>4</ID>
-      <DefaultText>[Die Keule loslassen.]</DefaultText>
+      <DefaultText>[Den Streitkolben loslassen.]</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -31,32 +31,32 @@
     </Entry>
     <Entry>
       <ID>6</ID>
-      <DefaultText>Du richtest deine gesamte Aufmerksamkeit darauf, die Anstrengungen der Keule zurückzuschlagen, sich in deinen Gedanken festzusetzen.</DefaultText>
+      <DefaultText>Du konzentrierst dich mit aller Kraft darauf, zu verhindern, dass sich der Streitkolben in deinem Geist festsetzt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>7</ID>
-      <DefaultText>Du spürst, dass die Keule den Wunsch hat, du mögest dableiben und sie beschützen.</DefaultText>
+      <DefaultText>Du spürst, dass der Streitkolben den Wunsch hat, du mögest dableiben und ihn beschützen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>14</ID>
-      <DefaultText>Doch so sehr sie es auch versucht – die Keule ist nicht imstande, dich dazu zu bringen, in den Ruinen zu bleiben. Du entreißt der Statue die Keule. Es hat keinerlei nachteilige Folgen.</DefaultText>
+      <DefaultText>Doch so sehr sie es auch versucht – der Streitkolben ist nicht imstande, dich dazu zu bringen, in den Ruinen zu bleiben. Du entreißt der Statue den Streitkolben. Es hat keinerlei nachteilige Folgen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>15</ID>
-      <DefaultText>Die Keule fühlt sich, als du sie berührst, geradezu schmerzhaft kalt an. Die Anwesenheit, die in der Keule lebt, sondiert tastend die Grenzen deines Verstandes, auf der Suche nach einer Schwäche in deiner geistigen Abwehr.</DefaultText>
+      <DefaultText>Der Streitkolben fühlt sich, als du sie berührst, geradezu schmerzhaft kalt an. Die Anwesenheit, die in dem Streitkolben lebt, sondiert tastend die Grenzen deines Verstandes, auf der Suche nach einer Schwäche in deiner geistigen Abwehr.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>16</ID>
-      <DefaultText>[Die Keule untersuchen.]</DefaultText>
+      <DefaultText>[Den Streitkolben untersuchen.]</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>17</ID>
-      <DefaultText>[Dir die Keule greifen.]</DefaultText>
+      <DefaultText>[Dir den Streitkolben greifen.]</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -71,7 +71,7 @@
     </Entry>
     <Entry>
       <ID>20</ID>
-      <DefaultText>Der in Leder gewickelte Griff der Keule ist vom Alter merkwürdig unberührt geblieben. Der obere Teil wurde aus einem dunklen Metall geschmiedet. Er strahlt eine grausame, beißende Kälte aus.</DefaultText>
+      <DefaultText>Der in Leder gewickelte Griff des Streitkolbens ist vom Alter merkwürdig unberührt geblieben. Der obere Teil wurde aus einem dunklen Metall geschmiedet. Er strahlt eine grausame, beißende Kälte aus.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -91,49 +91,49 @@
     </Entry>
     <Entry>
       <ID>24</ID>
-      <DefaultText>Du versuchst, dich gegen die Präsenz in der Keule zu wappnen, doch die lässt sich nicht abschrecken. Die Präsenz saugt sich wie ein Blutegel in deinem Verstand fest.
+      <DefaultText>Du versuchst, dich gegen die Präsenz in dem Streitkolben zu wappnen, doch die lässt sich nicht abschrecken. Die Präsenz saugt sich wie ein Blutegel in deinem Verstand fest.
 
-Die Keule überflutet dich mit dem Verlangen, in der Nähe der Statue zu bleiben und diese zu beschützen – selbst auf Kosten deines Lebens.</DefaultText>
+Der Streitkolben überflutet dich mit dem Verlangen, in der Nähe der Statue zu bleiben und diese zu beschützen – selbst auf Kosten deines Lebens.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>28</ID>
-      <DefaultText>[Die Keule nehmen.]</DefaultText>
+      <DefaultText>[Den Streitkolben nehmen.]</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>30</ID>
-      <DefaultText>Du greifst nach der Keule. Eine Welle von Energie zwingt dich dazu, die Keule dort zu lassen, wo sie liegt. Du bist hilflos und nicht in der Lage zu widerstehen.</DefaultText>
+      <DefaultText>Du greifst nach dem Streitkolben. Eine Welle von Energie zwingt dich dazu, den Streitkolben dort zu lassen, wo er liegt. Du bist hilflos und nicht in der Lage zu widerstehen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>32</ID>
-      <DefaultText>[Die Keule nehmen.]</DefaultText>
+      <DefaultText>[Den Streitkolben nehmen.]</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>34</ID>
-      <DefaultText>Du spürst, dass die Präsenz in der Keule sich in deiner Nähe wohlfühlt. Wahrscheinlich wegen deiner früheren Zusammentreffen mit Woedica. Sie wird nicht widerstehen, wenn du versuchst, sie mitzunehmen, fort aus den Ruinen.</DefaultText>
+      <DefaultText>Du spürst, dass die Präsenz in dem Streitkolben sich in deiner Nähe wohlfühlt. Wahrscheinlich wegen deiner früheren Zusammentreffen mit Woedica. Er wird nicht widerstehen, wenn du versuchst, ihn mitzunehmen, fort aus den Ruinen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>35</ID>
-      <DefaultText>[Die Keule nehmen.]</DefaultText>
+      <DefaultText>[Den Streitkolben nehmen.]</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>36</ID>
-      <DefaultText>[Die Keule loslassen.]</DefaultText>
+      <DefaultText>[Den Streitkolben loslassen.]</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>37</ID>
-      <DefaultText>Du lässt die Keule los und trittst von der Statue von Woedica zurück. Die Energieranken der Präsenz ziehen sich aus deinen Gedanken zurück. Sie hinterlassen nichts als eine formlose, losgelöste Trauer.</DefaultText>
+      <DefaultText>Du lässt den Streitkolben los und trittst von der Statue von Woedica zurück. Die Energieranken der Präsenz ziehen sich aus deinen Gedanken zurück. Sie hinterlassen nichts als eine formlose, losgelöste Trauer.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>38</ID>
-      <DefaultText>Als du nach der Keule greifst, breitet sich eine Welle von Freude und Hochgefühl in dir aus. Diese Gefühle sammeln sich in deiner Brust. Sie leuchten warm wie eine Laterne.</DefaultText>
+      <DefaultText>Als du nach dem Streitkolben greifst, breitet sich eine Welle von Freude und Hochgefühl in dir aus. Diese Gefühle sammeln sich in deiner Brust. Sie leuchten warm wie eine Laterne.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -143,17 +143,17 @@ Die Keule überflutet dich mit dem Verlangen, in der Nähe der Statue zu bleiben
     </Entry>
     <Entry>
       <ID>40</ID>
-      <DefaultText>[Die Keule nehmen.]</DefaultText>
+      <DefaultText>[Den Streitkolben nehmen.]</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>41</ID>
-      <DefaultText>Du zerstörst, was vom Willen der Keule noch übrig ist, und nimmst sie der Statue aus den Händen. Eine letzte zitternde Emotion strahlt von der Keule aus und dringt in dich ein – Verzweiflung.</DefaultText>
+      <DefaultText>Du zerstörst, was vom Willen des Streitkolbens noch übrig ist, und nimmst ihn der Statue aus den Händen. Eine letzte zitternde Emotion strahlt von dem Streitkolben aus und dringt in dich ein – Verzweiflung.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>42</ID>
-      <DefaultText>Du hast zwar verhindert, dass die Keule deine Gedanken kontrolliert. Ihren Willen konntest du jedoch nicht zerstören. Eine Welle von Energie bricht aus der Keule heraus und zwingt dich, sie dort zu lassen, wo sie liegt. Du bist hilflos und nicht in der Lage zu widerstehen.</DefaultText>
+      <DefaultText>Du hast zwar verhindert, dass der Streitkolben deine Gedanken kontrolliert. Seinen Willen konntest du jedoch nicht zerstören. Eine Welle von Energie bricht aus dem Streitkolben heraus und zwingt dich, ihn dort zu lassen, wo er liegt. Du bist hilflos und nicht in der Lage zu widerstehen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -185,7 +185,7 @@ Die Keule überflutet dich mit dem Verlangen, in der Nähe der Statue zu bleiben
       <ID>54</ID>
       <DefaultText>„Dieses Ding, was immer es auch ist, es ist … es ist dumm. Wirklich absolut strohdumm. Und ekelhaft.“
 
-Modwyrs Griff wird heiß, er schämt sich.</DefaultText>
+Modwyrs Griff wird heiß.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

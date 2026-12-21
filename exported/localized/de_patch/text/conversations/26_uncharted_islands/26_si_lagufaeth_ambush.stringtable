@@ -31,7 +31,7 @@
     </Entry>
     <Entry>
       <ID>6</ID>
-      <DefaultText>Du drehst dich um, um zu flüchten, und vor dir steht ein Lagufaeth-Krieger, sein Blasrohr direkt auf dich gerichtet. Noch bevor du reagieren kannst, feuert der Krieger einen Pfeil ab, der dich mitten in der Brust trifft.</DefaultText>
+      <DefaultText>Du drehst dich um, um zu flüchten, und vor dir steht ein Lagufaeth-Krieger, sein Blasrohr direkt auf dich gerichtet. Noch bevor du reagieren kannst, feuert der Krieger einen Blasrohrpfeil ab, der dich mitten in der Brust trifft.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -51,7 +51,7 @@
     </Entry>
     <Entry>
       <ID>10</ID>
-      <DefaultText>Du kriechst unbemerkt von den Wilden auf dem Weg zurück, auf dem du gekommen bist</DefaultText>
+      <DefaultText>Du kriechst unbemerkt von den Wilden auf dem Weg zurück, auf dem du gekommen bist.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

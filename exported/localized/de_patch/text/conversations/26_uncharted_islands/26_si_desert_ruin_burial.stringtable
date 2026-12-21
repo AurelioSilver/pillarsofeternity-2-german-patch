@@ -117,7 +117,7 @@ Um dieses zentrale Stück herum befinden sich drei Steinplaketten. Jede zeigt ei
     </Entry>
     <Entry>
       <ID>34</ID>
-      <DefaultText>Du presst deine Finger in eine griffige Stelle, und versuchst mit all deiner Stärke, den Deckel zu heben. Er rührt sich nicht.</DefaultText>
+      <DefaultText>Du presst deine Finger in eine griffige Stelle und versuchst mit all deiner Kraft, den Deckel zu heben. Er rührt sich nicht.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -144,9 +144,9 @@ Du schiebst zwei Brecheisen unter die Kante des Deckels des Sarkophags. Das eine
     </Entry>
     <Entry>
       <ID>43</ID>
-      <DefaultText>Jetzt ist das Innere des Sarkophags freigegeben. Es enthält die Überreste eines uralten Leichnams, der schon seit ewigen Zeiten tot sein muss. Er ist von Kopf bis Fuß in die Insignien eines Häuptlings der Huana gekleidet.
+      <DefaultText>Der Sarkophag gibt die längst verwesten Überreste eines uralten Leichnams preis, der von Kopf bis Fuß in die farbenprächtigen Insignien eines Huana-Häuptlings gekleidet ist.
 
-Die Leiche liegt auf einer Schicht von Adra. Darunter kannst du die ineinander greifenden Zahnräder und die uralte Maschine des Schlosses des Sarkophags sehen.</DefaultText>
+Die Leiche liegt auf einer Platte aus Adra, hinter der die ineinandergreifenden Zahnräder und die antike Mechanik des Sarkophag-Schlosses zu sehen sind.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -234,7 +234,7 @@ Der Zeiger schnellt in eine neutrale Position zurück.</DefaultText>
       <ID>66</ID>
       <DefaultText>Der Sand, der aus den Statuen hervordringt, verlangsamt seinen Fluss, bis es nur noch ein Tröpfeln ist. Der Sand, der sich bereits auf dem Boden gesammelt hat, fließt durch eine Reihe von Gittern aus der Kammer.
 
-Die Tür hinter dir öffnet sich</DefaultText>
+Die Tür hinter dir öffnet sich.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -414,9 +414,9 @@ Pallegina betrachtet die Hand mit morbider Neugier.</DefaultText>
     </Entry>
     <Entry>
       <ID>129</ID>
-      <DefaultText>„Danke, Käpt’n. ich habe mich schon verzweifelt gefragt, wo ich das wohl habe liegenlassen …“
+      <DefaultText>„Danke, Käpt’n. Ich habe mich schon gefragt, wo ich den gelassen habe …“
 
-Dein grimmiger Preis lässt Serafen die Nase rümpfen.</DefaultText>
+Serafen rümpft die Nase über deinen makabren Fund.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -787,7 +787,7 @@ Aus Tekēhus Haaren läuft ein schwarzer Tropfen Tinte langsam über seine Stirn
     </Entry>
     <Entry>
       <ID>208</ID>
-      <DefaultText>„Du … du willst du mich auf den Arm nehmen, Bazzo?“
+      <DefaultText>„Du … du willst mich auf den Arm nehmen, Bazzo?“
 
 Fassina stürzt sich auf dich, doch als der Sand sofort erneut einzuströmen beginnt, ist sie gezwungen, wieder nach dem Schalter zu greifen. Sie beißt sich auf die Unterlippe.</DefaultText>
       <FemaleText />

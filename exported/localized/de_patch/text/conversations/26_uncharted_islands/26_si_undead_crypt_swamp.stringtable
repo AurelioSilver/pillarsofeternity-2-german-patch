@@ -51,12 +51,12 @@
     </Entry>
     <Entry>
       <ID>12</ID>
-      <DefaultText>Durch die Bäume entdeckst du einen schmalen, von Rehen geschaffenen Wildpfad. Möglicherweise kannst du dich auf diesem Weg aus dem Sumpf befreien. Allerdings vermag niemand zu sehen, wohin dieser Pfad führt.</DefaultText>
+      <DefaultText>Durch die Bäume entdeckst du einen schmalen, von Rehen geschaffenen Wildpfad. Vielleicht führt dich der Pfad aus dem Sumpf, doch es ist unklar, wohin er führt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>13</ID>
-      <DefaultText>Du bahnst dir vorsichtig deinen Weg über den schmalen Pfad. Doch dieser bietet keinen Ausweg – das Stöhnen wird lauter, klingt immer näher. Schon bald ist es alles, das du noch hören kannst. Du bist umzingelt.</DefaultText>
+      <DefaultText>Du bahnst dir vorsichtig deinen Weg über den schmalen Pfad. Doch dieser bietet keinen Ausweg – das Stöhnen wird lauter, klingt immer näher. Schon bald ist das Stöhnen das Einzige, was du noch hörst. Du bist umzingelt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -118,7 +118,7 @@ Du hast jeglichen Orientierungssinn verloren und bewegst dich im Kreis, verloren
     </Entry>
     <Entry>
       <ID>26</ID>
-      <DefaultText>Heftig treten du und die anderen nach den gierigen Händen, doch [SkillCheck 0] kann ihnen nicht ausweichen und stürzt mit einem lauten Platschen ins Wasser. Dort, wo [SkillCheck 0] ins Wasser gefallen ist, erheben sich Skelette.</DefaultText>
+      <DefaultText>Du und die anderen tretet heftig nach den gierigen Händen, doch [SkillCheck 0] kann ihnen nicht ausweichen und stürzt mit einem lauten Platschen ins Wasser. Dort, wo [SkillCheck 0] ins Wasser gefallen ist, erheben sich Skelette.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -160,7 +160,7 @@ Die Skelette halten in ihrem Angriff inne und taumeln zurück ins Wasser, eine k
     </Entry>
     <Entry>
       <ID>34</ID>
-      <DefaultText>Du taumelst zurück von den Skeletten und nimmst eine Bestandsaufnahme deiner Situation vor. Alle sind anwesend und unverletzt, doch die Horde der Skelette droht aufzuschließen.</DefaultText>
+      <DefaultText>Du taumelst vor den Skeletten zurück und nimmst eine Bestandsaufnahme deiner Situation vor. Alle sind anwesend und unverletzt, doch die Horde rückt näher.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

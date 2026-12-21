@@ -21,7 +21,7 @@
     </Entry>
     <Entry>
       <ID>4</ID>
-      <DefaultText>Vor einer Mauer liegt ein ungeordneter Haufen menschlicher Überreste in verschiedenen Stadien der Verwesung. Einige der Knochen sind erkennbar – Oberschenkel, Kiefer, Rippen. Andere hingegen sind zerbrochen oder gesplittert, und das Mark wurde herausgesaugt. Du spürst, das mitten in all den Überresten noch eine Seele verweilt.</DefaultText>
+      <DefaultText>Vor einer Mauer liegt ein ungeordneter Haufen menschlicher Überreste in verschiedenen Stadien der Verwesung. Einige der Knochen sind erkennbar – Oberschenkel, Kiefer, Rippen. Andere hingegen sind zerbrochen oder gesplittert, und das Mark wurde herausgesaugt. Du spürst, dass mitten in all den Überresten noch eine Seele verweilt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -46,7 +46,7 @@
     </Entry>
     <Entry>
       <ID>9</ID>
-      <DefaultText>Xoti stößt ihre Laterne aus und das Licht darin flackert, als eine weitere Seele geerntet wurde.</DefaultText>
+      <DefaultText>Xoti stößt ihre Laterne aus und das Licht darin flackert, als eine weitere Seele geerntet wird.</DefaultText>
       <FemaleText />
     </Entry>
   </Entries>

@@ -146,7 +146,7 @@ Du kannst nichts außer Blätter sehen.</DefaultText>
       <ID>46</ID>
       <DefaultText>Du gehst hinter einem Baum in Deckung und deutest [Specified 0], er soll die Bäume nach Angreifern durchsuchen.
 
-[Specified 0] zeigt wohin und du verfolgst die Geste mit deinen Augen. Du siehst auf einem Seitenweg eine schnelle Bewegung durch das Laubwerk.</DefaultText>
+[Specified 0] zeigt wohin und du verfolgst die Geste mit deinen Augen. Du siehst auf einem Wildpfad eine schnelle Bewegung durch das Laubwerk.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -172,14 +172,14 @@ Sie grinst und Ishiza hebt ab, stürzt sich in die Zweige darüber. Einige Momen
       <ID>50</ID>
       <DefaultText>Leicht höhnisch grinsend nickt [Specified 0]. Das Medium schließt die Augen und die Suche nach einem anderen Geist beginnt.
 
-Einige Momente später zeigt dir [Specified 0] einen kleinen Waldweg, auf dem du eine Bewegung ausmachst.</DefaultText>
+Einige Momente später zeigt dir [Specified 0] einen schmalen Wildpfad, auf dem du eine Bewegung ausmachst.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>51</ID>
-      <DefaultText>Du schließt die Augen und öffnest deinen Geist, und die feindlichen Absichten deiner Angreifer zeichnen sich deutlich im Wald ab – gleich auf einem kleinen Waldweg.
+      <DefaultText>Du schließt die Augen und öffnest deinen Geist, und die feindlichen Absichten deiner Angreifer zeichnen sich deutlich im Wald ab – gleich unten auf einem schmalen Wildpfad.
 
-Du spürst aber noch etwas Anderes, das unter dem Zorn und Entschlossenheit lauert … elendiger Terror.</DefaultText>
+Du spürst aber noch etwas Anderes, das unter dem Zorn und der Entschlossenheit lauert … blankes Entsetzen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -213,9 +213,9 @@ Maia hält den Atem an und zielt mit ihrem Gewehr auf eine Stelle in den Bäumen
     </Entry>
     <Entry>
       <ID>58</ID>
-      <DefaultText>Pallegina steht da und zeigt auf den nächstgelegenen Bogenschützen. Ihre goldenen Augen blitzen als sich fünf vertraute Flammenbälle um ihre ausgestreckte Hand herum bilden.
+      <DefaultText>Pallegina steht da und zeigt auf den nächstgelegenen Bogenschützen. Ihre goldenen Augen blitzen, als sich fünf vertraute Flammenbälle um ihre ausgestreckte Hand herum bilden.
 
-„Hör auf und lebe oder bleib hartnäckig und sterbe!“</DefaultText>
+„Hör auf und bleib am Leben – oder mach weiter und stirb!“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -294,7 +294,7 @@ Eine Dyrwälder-Stimme ertönt …</DefaultText>
     </Entry>
     <Entry>
       <ID>71</ID>
-      <DefaultText>„Du siehst nicht gerade wie ein Retter aus … bist du nicht aus Krummsporn?“</DefaultText>
+      <DefaultText>„Du siehst nicht gerade wie ein Sklavenhändler aus … bist du nicht aus Krummsporn?“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -372,7 +372,7 @@ Bewegung ist in den umliegenden Bäumen zu sehen …</DefaultText>
     </Entry>
     <Entry>
       <ID>88</ID>
-      <DefaultText>[Specified 1] schaut dich mit gerunzelter Stirn an als wollte er fragen: „Wirklich? Ich?“ bevor er mit den Achseln zuckt.</DefaultText>
+      <DefaultText>[Specified 1] schaut dich mit gerunzelter Stirn an, als wollte er fragen: „Wirklich? Ich?“, bevor er mit den Achseln zuckt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -382,7 +382,7 @@ Bewegung ist in den umliegenden Bäumen zu sehen …</DefaultText>
     </Entry>
     <Entry>
       <ID>90</ID>
-      <DefaultText>[Specified 1] nickt auf deine Anweisung hin, und schaut [SkillCheck 0] mit einem Ausdruck an, der Besorgnis und Verdruss vermengt.</DefaultText>
+      <DefaultText>[Specified 1] nickt auf deine Anweisung hin und wirft [SkillCheck 0] einen besorgten und zugleich verärgerten Blick zu.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -392,7 +392,7 @@ Bewegung ist in den umliegenden Bäumen zu sehen …</DefaultText>
     </Entry>
     <Entry>
       <ID>92</ID>
-      <DefaultText>Während du deinen Weg durch die Bäume suchst, bemerkst du ein Trio Gestandene, die zwischen den Bäumen lauern, begleitet von böse aussehenden Tieren.
+      <DefaultText>Während du deinen Weg durch die Bäume suchst, bemerkst du ein Trio von Gestandenen, das zwischen den Bäumen lauert, begleitet von böse aussehenden Tieren.
 
 Bisher scheinen sie dich nicht entdeckt zu haben.</DefaultText>
       <FemaleText />

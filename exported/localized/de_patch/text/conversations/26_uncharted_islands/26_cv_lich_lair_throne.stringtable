@@ -16,7 +16,7 @@
     </Entry>
     <Entry>
       <ID>3</ID>
-      <DefaultText>Eine Kreatur, die kaum mehr als ein Skelett ist, kriecht auf einen Thron, der ziemlich mitgenommen und zerbrechlich aussieht. Die Kreatur richtet sich taumelnd auf. Dabei erklingt das Geräusch von Knochen, die auf Knochen mahlen.
+      <DefaultText>Eine skelettartige Kreatur liegt ausgestreckt auf einem bröckelnden Thron. Sie richtet sich taumelnd auf. Dabei erklingt das Geräusch von Knochen, die auf Knochen mahlen.
 
 Ihre Kleidung ist zerrissen und ungepflegt. Die Bewegungen der Kreatur kommen dir seltsam vertraut vor. Die Kleidung rutscht beiseite, und Flecken von verwesender Haut werden sichtbar.</DefaultText>
       <FemaleText />
@@ -151,7 +151,7 @@ Concelhaut schnaubt hochmütig. Für eine unsterbliche Kreatur, die nicht länge
     </Entry>
     <Entry>
       <ID>31</ID>
-      <DefaultText>„Oh, Ich &lt;i&gt;zittere&lt;/i&gt; schon vor Erwartung!“</DefaultText>
+      <DefaultText>„Oh, ich &lt;i&gt;zittere&lt;/i&gt; schon vor Erwartung!“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
