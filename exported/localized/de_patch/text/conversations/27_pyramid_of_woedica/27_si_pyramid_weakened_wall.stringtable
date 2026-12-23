@@ -31,7 +31,7 @@
     </Entry>
     <Entry>
       <ID>8</ID>
-      <DefaultText>[Specified 0] schmeißt sich gegen die Wand, die sich aber nicht bewegt. [Specified 0] taumelt zurück und zieht vor Schmerz eine Grimasse.
+      <DefaultText>[Specified 0] stürmt auf die Wand zu, die sich aber nicht bewegt. [Specified 0] taumelt zurück und zieht vor Schmerz eine Grimasse.
 </DefaultText>
       <FemaleText />
     </Entry>
@@ -47,12 +47,12 @@
     </Entry>
     <Entry>
       <ID>13</ID>
-      <DefaultText>Du versuchst, Kraft auf das Brecheisen auszuüben und die Wand beginnt zu zittern. Wenn du so weitermachst, gibt es keine Möglichkeit, das Weite zu suchen, bevor die Wand auf dich fällt.</DefaultText>
+      <DefaultText>Du stemmst dich gegen das Brecheisen, und die Wand beginnt zu zittern. Wenn du weitermachst, kannst du nicht mehr ausweichen, bevor die Wand auf dich stürzt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>14</ID>
-      <DefaultText>[Weiter daran ziehen.]</DefaultText>
+      <DefaultText>[Weiter stemmen.]</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

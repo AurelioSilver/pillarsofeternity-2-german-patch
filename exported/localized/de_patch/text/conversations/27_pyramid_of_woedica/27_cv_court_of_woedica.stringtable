@@ -6,7 +6,7 @@
   <Entries>
     <Entry>
       <ID>1</ID>
-      <DefaultText>„Beim Dekret der Königin, Die Einst War und dem Willen der Stahlgarrotte, du wirst deiner gerechten Strafe zugeführt werden.“</DefaultText>
+      <DefaultText>„Auf Erlass der Königin, Die Einst War, und nach dem Willen der Stahlgarrotte wirst du der Gerechtigkeit zugeführt.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -21,7 +21,7 @@
     </Entry>
     <Entry>
       <ID>7</ID>
-      <DefaultText>„Dann bekennst du dein Verbrechen freimütig!“</DefaultText>
+      <DefaultText>„Dann gibst du dein Verbrechen also offen zu!“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -76,7 +76,7 @@
     </Entry>
     <Entry>
       <ID>21</ID>
-      <DefaultText>„Möge deine Seelen aus den Fehlern dieses Lebens lernen, während sie in das nächste Leben übergeht.“</DefaultText>
+      <DefaultText>„Möge deine Seele aus den Fehlern dieses Lebens lernen, während sie in das nächste Leben übergeht.“</DefaultText>
       <FemaleText />
     </Entry>
   </Entries>

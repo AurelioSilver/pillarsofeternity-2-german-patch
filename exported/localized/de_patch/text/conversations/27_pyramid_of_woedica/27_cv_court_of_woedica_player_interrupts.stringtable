@@ -23,7 +23,7 @@ Inmitten der Gruppe kniet ein Mann, der an den Handgelenken gefesselt ist. Er si
     </Entry>
     <Entry>
       <ID>56</ID>
-      <DefaultText>„Eindringlinge! Töte sie!“</DefaultText>
+      <DefaultText>„Eindringlinge! Tötet sie!“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -38,7 +38,7 @@ Inmitten der Gruppe kniet ein Mann, der an den Handgelenken gefesselt ist. Er si
     </Entry>
     <Entry>
       <ID>70</ID>
-      <DefaultText>„Sei still oder ich bringe dich dazu!“ Die Inquisitorin knurrt Oswald an.</DefaultText>
+      <DefaultText>„Sei still, sonst bringe ich dich zum Schweigen!“ Die Inquisitorin knurrt Oswald an.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -58,7 +58,7 @@ Inmitten der Gruppe kniet ein Mann, der an den Handgelenken gefesselt ist. Er si
     </Entry>
     <Entry>
       <ID>108</ID>
-      <DefaultText>[Deine Arme verschränken und einen mürrischen Gesichtsausdruck machen.]</DefaultText>
+      <DefaultText>[Die Arme verschränken und finster dreinblicken.]</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -88,12 +88,12 @@ Inmitten der Gruppe kniet ein Mann, der an den Handgelenken gefesselt ist. Er si
     </Entry>
     <Entry>
       <ID>137</ID>
-      <DefaultText>„Verdammst du die Unschuldigen aus Trotz… Oder aus Unvermögen?“</DefaultText>
+      <DefaultText>„Verdammst du Unschuldige aus Trotz … oder aus bloßem Unvermögen?“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>141</ID>
-      <DefaultText>„Erkläre dich.“ Leder kracht, als die Hand der Inquisitorin ihren Schwertknauf fester umfasst.</DefaultText>
+      <DefaultText>„Erkläre dich.“ Leder knarzt, als die Hand der Inquisitorin ihren Schwertknauf fester umfasst.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -123,12 +123,12 @@ Inmitten der Gruppe kniet ein Mann, der an den Handgelenken gefesselt ist. Er si
     </Entry>
     <Entry>
       <ID>147</ID>
-      <DefaultText>„Ah, der Wächter von Caed Nua beehrt uns mit seiner Anwesenheit. Deine Taten sind diesem Hof wohlbekannt.“ Ihr Tonfall ist gefährlich kurz.</DefaultText>
-      <FemaleText>„Ah, die Wächterin von Caed Nua beehrt uns mit ihrer Anwesenheit. Deine Taten sind diesem Hof wohlbekannt.“ Ihr Tonfall ist gefährlich kurz.</FemaleText>
+      <DefaultText>„Ah, der Wächter von Caed Nua beehrt uns mit seiner Anwesenheit. Deine Taten sind diesem Hof wohlbekannt.“ Ihr Tonfall ist gefährlich schroff.</DefaultText>
+      <FemaleText>„Ah, die Wächterin von Caed Nua beehrt uns mit ihrer Anwesenheit. Deine Taten sind diesem Hof wohlbekannt.“ Ihr Tonfall ist gefährlich schroff.</FemaleText>
     </Entry>
     <Entry>
       <ID>148</ID>
-      <DefaultText>Die Inquisitorin missbilligt deine impertinente Frage. Sie greift ihren Schwertknauf und beginnt nach vorn zu gehen, hält aber plötzlich an. Sie ist unsicher geworden.
+      <DefaultText>Die Inquisitorin missbilligt deine impertinente Frage. Sie greift ihren Schwertknauf und macht einen Schritt nach vorn, hält aber plötzlich an. Sie ist unsicher geworden.
 
 Ihre Gefolgsleute tauschen spitze Blicke aus und sagen nichts, um sie herauszufordern oder zu verteidigen.</DefaultText>
       <FemaleText />
@@ -180,7 +180,7 @@ Ihre Gefolgsleute tauschen spitze Blicke aus und sagen nichts, um sie herauszufo
     </Entry>
     <Entry>
       <ID>160</ID>
-      <DefaultText>„Auch wenn du die Wahrheit sagen solltest, müsstest du die Weisheit dieses Verfahrens erkennen. Stelle dir das Gemeinwohl vor, das durch das Zugestehen der Strafe erreicht wird, die diese schmutzige Kreatur verdient.“</DefaultText>
+      <DefaultText>„Selbst wenn du die Wahrheit sagst, müsstest du die Weisheit dieses Verfahrens erkennen. Stell dir vor, welch größeres Wohl dadurch erreicht würde, wenn wir diesem Pack die verdiente Strafe zukommen ließen.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -195,7 +195,7 @@ Ihre Gefolgsleute tauschen spitze Blicke aus und sagen nichts, um sie herauszufo
     </Entry>
     <Entry>
       <ID>163</ID>
-      <DefaultText>„Ich sehe nur Selbstjustiz. Jeder Fehler in deinem Urteil beweist meine Argumente.“</DefaultText>
+      <DefaultText>„Ich sehe nur Selbstjustiz. Jeder Fehler in deinem Urteil beweist meine These.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -220,12 +220,12 @@ Ihre Gefolgsleute tauschen spitze Blicke aus und sagen nichts, um sie herauszufo
     </Entry>
     <Entry>
       <ID>168</ID>
-      <DefaultText>„Eidbrecher sind der Fluch der Mecwyn, meine Königin. Ein wohlmeinendes Verbrechen auf der Oberfläche, aber ein gebrochener Eid sät den Samen für weitaus größere Grausamkeiten.“</DefaultText>
+      <DefaultText>„Eidbrecher sind der Fluch der Mecwyn, meine Königin. Ein oberflächlich betrachtet harmloses Vergehen, doch ein gebrochener Eid pflanzt den Samen für weit größere Gräueltaten.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>169</ID>
-      <DefaultText>„Familien werden durch einen gebrochenen Schwur auseinander gerissen. Städte verfallen aufgrund von aufgekündigten Versprechen. Welcher Krieg wurde nicht durch Verrat geboren?“</DefaultText>
+      <DefaultText>„Familien werden durch einen gebrochenen Schwur auseinandergerissen. Städte verfallen aufgrund von aufgekündigten Versprechen. Welcher Krieg wurde nicht durch Verrat geboren?“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -267,12 +267,12 @@ Er blickt den Inquisitor wütend an.</DefaultText>
     </Entry>
     <Entry>
       <ID>178</ID>
-      <DefaultText>„Oswald von Aedyr. Du bist für schuldig befunden, Eidbruch und Verrat begangen zu haben, die beide mit dem Tod bestraft werden. Unter den Blicken von Woedica ist der Moment deiner Strafe gekommen.“</DefaultText>
+      <DefaultText>„Oswald von Aedyr. Du wurdest des Eidbruchs und des Verrats für schuldig befunden, Verbrechen, die mit dem Tod bestraft werden. Unter den Blicken von Woedica ist der Moment deiner Strafe gekommen.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>179</ID>
-      <DefaultText>„Gehe in Frieden, [Player Name], und nimm dies als Belohnung für deinen Glauben. Aber sei gewarnt… Du kehrst unter Androhung der Todesstrafe zu diesem heiligen Gericht zurück.“
+      <DefaultText>„Gehe in Frieden, [Player Name], und nimm dies als Belohnung für deinen Glauben. Aber sei gewarnt… Solltest du jemals wieder an diesen heiligen Gerichtshof zurückkehren, droht dir der Tod.“
 
 „Möge die Eidbinderin dich führen.“</DefaultText>
       <FemaleText />
@@ -284,7 +284,7 @@ Er blickt den Inquisitor wütend an.</DefaultText>
     </Entry>
     <Entry>
       <ID>185</ID>
-      <DefaultText>„Ich spüre… keine Täuschung in deinen Worten. Kann es sein, dass wir so vielen Unrecht getan haben?“
+      <DefaultText>„Ich spüre … keine Täuschung in deinen Worten. Kann es sein, dass wir so vielen Unrecht getan haben?“
 
 Sie schließt ihre Augen unter der Maske einige Herzschläge lang.</DefaultText>
       <FemaleText />
@@ -301,12 +301,12 @@ Sie schließt ihre Augen unter der Maske einige Herzschläge lang.</DefaultText>
     </Entry>
     <Entry>
       <ID>193</ID>
-      <DefaultText>„Die Methoden dieses Gerichts mögen nicht perfekt sein, aber wenn sie diejenigen, die sich vor Gerechtigkeit drücken, eben jener zuführen können, dann sollten wir ihnen nicht im Weg stehen.“ Er nickt der maskierten Frau zu.</DefaultText>
+      <DefaultText>„Die Methoden dieses Gerichts mögen nicht perfekt sein, aber wenn es damit diejenigen zur Rechenschaft ziehen kann, die der Gerechtigkeit entgehen, sollten wir ihm nicht im Weg stehen.“ Er nickt der maskierten Frau zu.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>195</ID>
-      <DefaultText>„Thaos hat ebenfalls geglaubt, dass er seine ganz eigene Autorität vertritt. Und er hat diese Autorität zum Nachteil sehr vieler Personen eingesetzt.“</DefaultText>
+      <DefaultText>„Thaos hielt sich obendrein für eine Autorität aus eigenem Recht. Und er setzte diese Autorität zum Unheil sehr, sehr vieler ein.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -321,7 +321,7 @@ Sie schließt ihre Augen unter der Maske einige Herzschläge lang.</DefaultText>
     </Entry>
     <Entry>
       <ID>199</ID>
-      <DefaultText>„Oh, ich will hier nur die Show durchziehen. Mach schon und töte ihn.“</DefaultText>
+      <DefaultText>„Oh, ich bin nur wegen des Spektakels hier. Mach ruhig weiter und töte ihn.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

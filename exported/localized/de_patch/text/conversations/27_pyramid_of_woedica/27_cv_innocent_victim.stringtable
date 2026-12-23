@@ -26,12 +26,12 @@
     </Entry>
     <Entry>
       <ID>6</ID>
-      <DefaultText>Als deine Gedanken sich hin zur verwirrten Seele ziehen, beginnt die Anwesenheit anderer Geister sich am Rand deines Bewusstseins bemerkbar zu machen. Du spürst, dass sich ihre Wut nicht nur auf die helle Seele richtet, sondern gegen dein Eindringen.</DefaultText>
+      <DefaultText>Als deine Gedanken sich hin zur verwirrten Seele ziehen, beginnt die Anwesenheit anderer Geister sich am Rand deines Bewusstseins bemerkbar zu machen. Du spürst, dass sich ihre Wut nicht nur auf die strahlende Seele richtet, sondern gegen dein Eindringen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>10</ID>
-      <DefaultText>Du schreckst aus dem Schlaf auf und kannst nicht atmen. Jemand hält dir mit der Hand den Mund zu, ihr Griff ist so fest, dass du das Salz in dem Schweiß dieser Person schmecken kannst. Du wirst von zwei, nein, drei dunklen Gestalten aus deinem Bett gezerrt. Sie schleppen dich schreiend die Treppe hinunter und schmeißen dich auf die Straße.</DefaultText>
+      <DefaultText>Du schreckst aus dem Schlaf auf und kannst nicht atmen. Jemand presst dir eine Hand so fest auf den Mund, dass du das Salz im Schweiß dieser Person schmeckst. Du wirst von zwei, nein, drei dunklen Gestalten aus deinem Bett gezerrt. Sie schleppen dich schreiend die Treppe hinunter und werfen dich auf die Straße.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -46,7 +46,7 @@
     </Entry>
     <Entry>
       <ID>14</ID>
-      <DefaultText>Die maskierte Figur verlangt „Gerechtigkeit“. Ein Schwert wird geschwungen und du spürst den heißen Biss von Stahl an deinem Nacken. Das Vergessen rollt über dich wie die Gezeiten.</DefaultText>
+      <DefaultText>Die maskierte Figur verlangt „Gerechtigkeit“. Ein Schwert wird geschwungen und du spürst den heißen Biss von Stahl an deinem Nacken. Das Vergessen überrollt dich wie eine Flutwelle.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -58,12 +58,12 @@ Der verwirrte Geist bittet dich ohne Worte, sein schimmerndes Leuchten ist fast 
     </Entry>
     <Entry>
       <ID>21</ID>
-      <DefaultText>Grauenhafte Bilder ziehen blitzartig an dir vorbei: sadistische Mörder, gewaltsame Folter und Schlimmeres. Ein Dröhnen von gehässigen Flüstereien überwältigt deinen Geist, als die verdorbenen Seelen ihre grausamen Verbrechen berichten. Sie erfreuen sich an der Angst ihrer Opfer.</DefaultText>
+      <DefaultText>Grauenhafte Bilder ziehen blitzartig an dir vorbei: sadistische Morde, brutale Folter und Schlimmeres. Ein Dröhnen von gehässigen Flüstereien überwältigt deinen Geist, als die verdorbenen Seelen ihre grausamen Verbrechen erneut durchleben. Sie erfreuen sich an der Angst ihrer Opfer.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>22</ID>
-      <DefaultText>Die Verwirrung der hellen Seele nimmt ab. Sie wird gestärkt durch deine Anwesenheit und scheint mit einem stetigen, azurblauen Leuchten. Die flüsternden Seelen ziehen sich in die Schatten zurück. Dein Geist hellt sich auf. Du richtest deine Wahrnehmung auf die helle Seele aus und sie versucht ebenfalls, mit dir Kontakt aufzunehmen.</DefaultText>
+      <DefaultText>Die Verwirrung der strahlenden Seele schwindet. Durch deine Gegenwart ermutigt, erstrahlt sie in einem beständigen, azurblauen Glanz. Die flüsternden Seelen ziehen sich in die Schatten zurück. Dein Geist klärt sich. Du richtest deine Wahrnehmung auf die strahlende Seele aus und sie versucht ebenfalls, mit dir Kontakt aufzunehmen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -100,7 +100,7 @@ Xoti hebt eifrig ihre Lampe. Das Licht streift ihr Gesicht etwas geisterhaft.</D
     </Entry>
     <Entry>
       <ID>29</ID>
-      <DefaultText>Die Seele flackert kurz. Du fühlst, wie sie ihren Griff auf diesen Ort lockert, als sie sich mit dir verbindet. Ihr Glühen verlöscht, die Kammer wird in Dunkelheit getaucht.</DefaultText>
+      <DefaultText>Die Seele flackert kurz auf. Du spürst, wie sie ihren Griff um diesen Ort lockert, während sie sich an dich bindet. Ihr Glühen verlöscht, die Kammer wird in Dunkelheit getaucht.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -115,7 +115,7 @@ Xoti hebt eifrig ihre Lampe. Das Licht streift ihr Gesicht etwas geisterhaft.</D
     </Entry>
     <Entry>
       <ID>32</ID>
-      <DefaultText>Eifersüchtiges Flüstern kehrt mit neuer Bosheit zurück. Die Schuld der Verdammten lässt sich auf dir nieder, eine unheilige Kälte, die tief in deine Knochen sinkt und dein Knochenmark in einen Strom aus Eis verwandelt.</DefaultText>
+      <DefaultText>Eifersüchtiges Flüstern kehrt mit neuer Bosheit zurück. Die Schuld der Verdammten lastet schwer auf dir. Eine unheilige Kälte dringt tief in deine Knochen, bis dein Mark zu Eis gefriert.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -162,16 +162,16 @@ Maia richtet einen besorgten Blick auf ihren zitternden Vogel.</DefaultText>
     </Entry>
     <Entry>
       <ID>43</ID>
-      <DefaultText>„Deine Grausamkeit sollte schwerer auf dir lasten. Es ist nichts, dass man stolz tragen sollte, selbst hier.“
+      <DefaultText>„Deine Grausamkeit sollte schwerer auf dir lasten. Es ist nichts, was man mit Stolz trägt – selbst hier nicht.“
 
 Pallegina kräuselt ihre Lippe vor Abscheu.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>44</ID>
-      <DefaultText>„Ein weiterer Raum, der durch deine prachtvolle Persönlichkeit gereinigt werden sollte, Kapitän Wächter.“
+      <DefaultText>„Schon wieder hast du einen Raum mit deiner strahlenden Persönlichkeit leergefegt, Kapitän Wächter.“
 
-Trotz seines sardonischen Tonfalls sieht dich Serafen wachsam an.</DefaultText>
+Trotz seines sardonischen Tonfalls wirft Serafen dir einen misstrauischen Blick zu.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -188,12 +188,12 @@ Trotz seines sardonischen Tonfalls sieht dich Serafen wachsam an.</DefaultText>
     </Entry>
     <Entry>
       <ID>48</ID>
-      <DefaultText>„Ich habe eine Berufung, Wächter! Du kannst mich nicht abhalten von …“ Xoti beißt sich auf die Lippe, um die Beschwerde nicht zu vollenden. Mit einem Seufzen stellt sie ihre Laterne zur Seite.</DefaultText>
+      <DefaultText>„Ich habe eine Berufung, Wächter! Du kannst mich nicht abhalten von …“ Xoti beißt sich auf die Lippe, um sich den Rest der Beschwerde zu verkneifen. Mit einem Seufzen stellt sie ihre Laterne zur Seite.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>50</ID>
-      <DefaultText>Mit einem klappernden Beben flackert die jenseitige Flamme der Laterne auf und die Seele wird hineingesaugt. Ein kräftiges Schauern reißt Xoti nach vorn und sie stöhnt, Schweiß perlt auf ihrer Stirn.</DefaultText>
+      <DefaultText>Mit einem klappernden Beben flackert die jenseitige Flamme der Laterne auf und die Seele wird hineingesaugt. Ein heftiges Schaudern reißt Xoti nach vorn; sie stöhnt, und Schweiß perlt auf ihrer Stirn.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
