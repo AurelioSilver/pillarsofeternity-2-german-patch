@@ -11,7 +11,7 @@
     </Entry>
     <Entry>
       <ID>2</ID>
-      <DefaultText>„Tinte muss durch den Schädel von Anniq getropft sein, wenn sie glaubt, dass ich untätig dabei stehe…“
+      <DefaultText>„Anniq muss wohl Tinte im Kopf haben, wenn sie glaubt, dass ich untätig dabei stehe…“
 
 Tatok murmelt vor sich hin, als er einen feinen Meißel in seinen Brustharnisch drückt und Runen in das Metall eingraviert, eine schwungvolle Kurve nach der anderen.</DefaultText>
       <FemaleText />
@@ -23,7 +23,7 @@ Tatok murmelt vor sich hin, als er einen feinen Meißel in seinen Brustharnisch 
     </Entry>
     <Entry>
       <ID>4</ID>
-      <DefaultText>„Um was ging es in diesem Streit?“</DefaultText>
+      <DefaultText>„Worum ging es in diesem Streit?“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -116,7 +116,7 @@ Zuerst wirft er dir einen Münzbeutel zu. Dann grunzt er und schüttelt seinen B
 
 „Was möchtest du, Fremder?“
 
-Tatok wirft dir einen Blick zu und beginnt mit seiner Faust wütend auf dem Eisen herumzuhämmern.</DefaultText>
+Tatok wirft dir einen flüchtigen Blick zu und beginnt, das Metall energisch mit der Handkante zu polieren.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -133,7 +133,7 @@ Ein Muskel an Tatoks Auge zuckt.</DefaultText>
     </Entry>
     <Entry>
       <ID>45</ID>
-      <DefaultText>Die Runen sind fein eingeritzt, jede einzelne das Ergebnis einer großen Detailliebe.</DefaultText>
+      <DefaultText>Die Runen sind kunstvoll gefertigt; jede zeugt von großer Liebe zum Detail.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -148,7 +148,7 @@ Ein Muskel an Tatoks Auge zuckt.</DefaultText>
     </Entry>
     <Entry>
       <ID>49</ID>
-      <DefaultText>„Was?!“ Er salutiert schnell.</DefaultText>
+      <DefaultText>„Was?!“ Er richtet sich blitzschnell stramm auf.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -182,7 +182,7 @@ Er nickt in Richtung des nördlichen Horizonts.</DefaultText>
     </Entry>
     <Entry>
       <ID>66</ID>
-      <DefaultText>„Befindet sich seit Generation im Stamm. Eine gute Rüstung erinnert sich.“</DefaultText>
+      <DefaultText>„Sie gehört seit Generationen zum Stamm. Eine gute Rüstung erinnert sich.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -197,7 +197,7 @@ Er nickt in Richtung des nördlichen Horizonts.</DefaultText>
     </Entry>
     <Entry>
       <ID>72</ID>
-      <DefaultText>„Ich könnte ein Auge nach Kaali aufhalten.“</DefaultText>
+      <DefaultText>„Ich könnte nach Kaali Ausschau halten.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

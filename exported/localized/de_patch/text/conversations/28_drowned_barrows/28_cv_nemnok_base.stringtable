@@ -94,7 +94,7 @@ Nemnok macht eine abweisende Geste in Richtung der drei Truhen, seine Aufmerksam
       <ID>31</ID>
       <DefaultText>„NIMM VON DEM SCHATZHAUFEN, ABER NIMM NUR EINE BELOHNUNG.“
 
-Nemnok hält einen einfachen langen Fang nach oben.</DefaultText>
+Nemnok hält eine einzelne lange Klaue hoch.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -116,7 +116,7 @@ Nemnok hält einen einfachen langen Fang nach oben.</DefaultText>
       <ID>36</ID>
       <DefaultText>„EINE BELOHNUNG REICHT, KIND. STELLST DU MICH INFRAGE?“
 
-Nemnok lehnt sich näher heran, sein warmer und ranziger Atem wabbert über den Spalt.</DefaultText>
+Nemnok lehnt sich näher heran; sein heißer, ranziger Atem schlägt dir entgegen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -162,23 +162,23 @@ Eines der großen Augen von Nemnok schwillt vor Interesse an.</DefaultText>
     </Entry>
     <Entry>
       <ID>48</ID>
-      <DefaultText>„EINFACHE ANWEISUNGEN FÜR EINFACHE GEISTER.“
+      <DefaultText>„EINFACHE ANWEISUNGEN FÜR EINFACHE GEMÜTER.“
 
-„KEHRE ZURÜCK MIT DEN BÜCHERN, DIE ICH ANGEGEBEN HABE, UND DU KANNST DEINE BELOHNUNG AUS DEM STAPEL AUSSUCHEN.“
+„KEHRE MIT DEN BÜCHERN ZURÜCK, DIE ICH BESCHRIEBEN HABE, UND DU DARFST DIR DEINE BELOHNUNG AUS DEM STAPEL AUSWÄHLEN.“
 
-Nemnok macht eine Geste hin zu den Truhen zu Füßen der großen Statue. Mit einem Schnippen seiner Klauen taucht das Pergament in deiner Hand auf.</DefaultText>
+Nemnok deutet hinüber zu den Truhen am Fuß der gewaltigen Statue. Mit einem Schnippen seiner Klauen taucht das Pergament in deiner Hand auf.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>49</ID>
-      <DefaultText>„JETZT GEH. VERSCHWENDE MEINE ZEIT NICHT LÄNGER.“</DefaultText>
+      <DefaultText>„JETZT GEH. VERSCHWENDE NICHT LÄNGER MEINE ZEIT.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>51</ID>
       <DefaultText>„Wie viele Imps musste er deiner Meinung nach fressen, um so groß zu werden?“
 
-Der große Imp prustet und starrt Edér misstrauisch ab, scheint ihn aber nicht gehört zu haben.</DefaultText>
+Der große Imp prustet und starrt Edér misstrauisch an, scheint ihn aber nicht gehört zu haben.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -279,7 +279,7 @@ Der Gesang der Akolythen nimmt an Lautstärke zu und hallt durch den Raum.</Defa
     </Entry>
     <Entry>
       <ID>75</ID>
-      <DefaultText>„KEINE WEITEREN FRAGEN. SOGAR MEINE GEDULD HAST GRENZEN.“</DefaultText>
+      <DefaultText>„KEINE WEITEREN FRAGEN. SOGAR MEINE GEDULD HAT GRENZEN.“</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

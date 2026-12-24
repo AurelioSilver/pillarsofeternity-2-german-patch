@@ -26,7 +26,7 @@
     </Entry>
     <Entry>
       <ID>5</ID>
-      <DefaultText>Als du dich dem Fuß des Berges näherst, hallt Trommeln aus dem aufgerissenen Mund und den leeren Augenhöhlen des Schädels.</DefaultText>
+      <DefaultText>Als du dich dem Fuß des Berges näherst, hallt das Trommeln aus dem aufgerissenen Mund und den leeren Augenhöhlen des Schädels.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -58,7 +58,7 @@ Das Widerhallen der Trommeln löst den ein oder anderen Stein.</DefaultText>
     </Entry>
     <Entry>
       <ID>11</ID>
-      <DefaultText>[Zum linken Augen klettern.]</DefaultText>
+      <DefaultText>[Zum linken Auge klettern.]</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -73,9 +73,9 @@ Das Widerhallen der Trommeln löst den ein oder anderen Stein.</DefaultText>
     </Entry>
     <Entry>
       <ID>14</ID>
-      <DefaultText>Du bahnst dir deinen Weg zum Rand der orbitalen Gelenkpfanne. Ein steiler Abhang führt in die Schädelhöhle hinab.
+      <DefaultText>Du bahnst dir deinen Weg zum Rand der Augenhöhle. Ein steiler Abhang führt hinunter in die Schädelhöhle.
 
-Licht funkelt in den Schatten darunter und Stimmen ertönen aus einer nicht sichtbaren Quelle. Man bräuchte das richtige Werkzeug oder einen agilen Sprung, um nach unten zu gelangen.</DefaultText>
+Tief unten im Schatten funkeln Lichter, und Stimmen hallen aus einer nicht sichtbaren Quelle herauf. Es bräuchte das richtige Werkzeug oder einen geschickten Sprung nach unten, um hinabzugelangen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -100,7 +100,7 @@ Licht funkelt in den Schatten darunter und Stimmen ertönen aus einer nicht sich
     </Entry>
     <Entry>
       <ID>19</ID>
-      <DefaultText>Du kommst rollend auf dem Boden auf und springst auf deine Füße, um deinen Atem zurückzugelangen.</DefaultText>
+      <DefaultText>Du kommst abrollend auf dem Boden auf und springst wieder auf die Beine, um zu Atem zu kommen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -135,12 +135,12 @@ Licht funkelt in den Schatten darunter und Stimmen ertönen aus einer nicht sich
     </Entry>
     <Entry>
       <ID>27</ID>
-      <DefaultText>Du kommst hart auf dem Boden auf, dein Knöchel fängt die Wucht des Sturzes mit einem lauten Knacken ab. Du beißt deine Zähne angesichts des Schmerzes zusammen.</DefaultText>
+      <DefaultText>Du kommst hart auf dem Boden auf, dein Knöchel fängt die Wucht des Sturzes mit einem lauten Knacken ab. Vor Schmerz beißt du die Zähne zusammen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
       <ID>28</ID>
-      <DefaultText>Du gehst in deinen Spuren zurück und überdenkst deine Optionen.</DefaultText>
+      <DefaultText>Du gehst denselben Weg zurück und wägst deine Optionen ab.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>

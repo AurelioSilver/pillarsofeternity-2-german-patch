@@ -26,8 +26,8 @@
     </Entry>
     <Entry>
       <ID>8</ID>
-      <DefaultText>„Weide deine Augen an ihm, Fremder. An Nemnoks wunderschönen Reich!“</DefaultText>
-      <FemaleText />
+      <DefaultText>„Sieh her, Fremder. Nemnoks wunderschönes Reich!“</DefaultText>
+      <FemaleText>„Sieh her, Fremde. Nemnoks wunderschönes Reich!“</FemaleText>
     </Entry>
   </Entries>
 </StringTableFile>

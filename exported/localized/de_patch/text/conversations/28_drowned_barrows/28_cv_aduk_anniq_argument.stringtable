@@ -15,7 +15,7 @@ Eine ältere Zwergin verschränkt ihre Arme, ihr missbilligender Blick verzerrt 
       <ID>2</ID>
       <DefaultText>„Nemnok wird meinen Sohn freigeben oder … oder sterben.“
 
-Tatok flüstert das Wort mit einem solchen Hass, dass Anniq durch ihre Zähne zischt.</DefaultText>
+Tatok flüstert die Worte mit einem solchen Hass, dass Anniq durch ihre Zähne zischt.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -32,7 +32,7 @@ Tatok flüstert das Wort mit einem solchen Hass, dass Anniq durch ihre Zähne zi
       <ID>5</ID>
       <DefaultText>„Wenn du Nemnoks Abkommen ablehnst, bist du wirklich verloren. Möge Kaali Frieden finden in der Umarmung des Mächtigen.“
 
-Anniq beißt ihre Zähne zusammen und marschiert durch die Siedlung, ihr Blick richtet sich auf die Umrisse des in weiter Ferne liegenden Berges.</DefaultText>
+Anniq beißt die Zähne zusammen und marschiert durch die Siedlung. Ihr Blick bleibt an den Umrissen des weit entfernten Berges hängen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
@@ -77,7 +77,7 @@ Anniq beißt ihre Zähne zusammen und marschiert durch die Siedlung, ihr Blick r
     </Entry>
     <Entry>
       <ID>17</ID>
-      <DefaultText>„Tatok, du wirst &lt;i&gt;nicht&lt;/i&gt; mit Fremden sprechen, wenn sie unsere Gebräuche verlachen!“ Sie hebt einen mahnenden Finger und lässt dich am Rand stehen.</DefaultText>
+      <DefaultText>„Tatok, du wirst &lt;i&gt;nicht&lt;/i&gt; mit Fremden sprechen, wenn sie unsere Gebräuche verlachen!“ Sie hebt einen mahnenden Finger und lässt dich links liegen.</DefaultText>
       <FemaleText />
     </Entry>
     <Entry>
